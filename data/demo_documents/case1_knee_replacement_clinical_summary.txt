@@ -1,0 +1,40 @@
+# SYNTHETIC CLINICAL ADMISSION NOTE & PRE-AUTH DOSSIER
+# JURISDICTION: INDIA | STRICTLY NON-PHI SYNTHETIC PATIENT
+
+PATIENT NAME: [SYNTHETIC] Ramesh Kumar
+AGE / GENDER: 63 Y / Male
+HOSPITAL: Apex Multispeciality Hospital, New Delhi
+ADMISSION TYPE: Planned Inpatient
+ADMISSION DATE: 2026-11-10
+INSURER: Star Health and Allied Insurance Co.
+POLICY NUMBER: SH-IND-992104-SYN
+POLICY INCEPTION: 2023-08-15 (Continuous coverage: 39 months)
+
+CHIEF COMPLAINTS:
+- Severe bilateral knee pain, right > left, progressively worsening over 3 years.
+- Inability to walk more than 80 meters without severe pain.
+- Pain disturbs sleep; difficulty in climbing stairs and standing from seated position.
+
+CLINICAL EXAMINATION:
+- Bilateral varus deformity of right knee.
+- Moderate joint effusion, joint line tenderness over medial and lateral compartments.
+- Range of motion restricted: Flexion 0 to 85 degrees with painful crepitus.
+- Ligamentous stability intact.
+
+PRIOR CONSERVATIVE TREATMENT HISTORY:
+- Continuous supervised physiotherapy sessions attended for 7 months.
+- Regular oral analgesics (NSAIDs, paracetamol) taken with diminishing relief and GI intolerance.
+- Intra-articular hyaluronic acid injection administered in right knee 8 months ago without lasting benefit.
+
+INVESTIGATIONS & RADIOLOGY:
+- Standing Weight-Bearing Knee Radiograph (AP & Lateral):
+  * Severe medial compartment joint space obliteration.
+  * Marked subchondral sclerosis and prominent marginal osteophytes.
+  * Subchondral cyst formation.
+  * Kellgren-Lawrence (KL) Grade 4 severe osteoarthritis of right knee.
+- Baseline Labs: CBC normal, Serum Creatinine 1.0 mg/dL, HbA1c 6.2%, ECG normal sinus rhythm.
+
+PROPOSED SURGICAL PROCEDURE:
+- Right Unilateral Total Knee Arthroplasty (TKA) with cemented tri-compartmental implant.
+- Procedure Code: SB040 / M17.1
+- Estimated Inpatient Cost: Rs. 1,65,000 (Package rate including implant per NPPA guidelines).

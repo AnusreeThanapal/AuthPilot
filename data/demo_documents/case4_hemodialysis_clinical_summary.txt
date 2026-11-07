@@ -1,0 +1,33 @@
+# SYNTHETIC CLINICAL ADMISSION NOTE & PRE-AUTH DOSSIER
+# JURISDICTION: INDIA | STRICTLY NON-PHI SYNTHETIC PATIENT
+
+PATIENT NAME: [SYNTHETIC] Gurpreet Singh
+AGE / GENDER: 49 Y / Male
+HOSPITAL: Sanjeevani Nephrology & Dialysis Center, Ludhiana
+ADMISSION TYPE: Day Care (Recurring Maintenance Hemodialysis)
+ADMISSION DATE: 2026-11-08
+SCHEME: Ayushman Bharat PM-JAY
+AYUSHMAN CARD ID: AB-PMJAY-PB-332901-SYN
+
+CLINICAL HISTORY & DIAGNOSIS:
+- Known patient with Type 2 Diabetes Mellitus (16 years) and Systemic Hypertension (12 years).
+- Chronic Kidney Disease Stage 5 / End-Stage Renal Disease (ESRD) secondary to Diabetic Kidney Disease.
+- Undergoing regular outpatient maintenance hemodialysis twice weekly via left radiocephalic arteriovenous (AV) fistula.
+
+CURRENT CLINICAL STATUS:
+- Presents for scheduled hemodialysis pre-authorization renewal.
+- Mild bilateral pedal edema, no acute respiratory distress or pulmonary rales.
+- Left radiocephalic AV fistula functioning well with palpable thrill and continuous bruit.
+
+LABORATORY INVESTIGATIONS:
+- Serum Creatinine: 7.8 mg/dL
+- Blood Urea: 135 mg/dL
+- Estimated GFR (CKD-EPI): 6.8 mL/min/1.73m2
+- Serum Potassium: 5.4 mEq/L
+- Hemoglobin: 8.9 g/dL
+- Viral Screening (Quarterly Mandate): HBsAg Non-reactive, Anti-HCV Non-reactive, HIV 1&2 Non-reactive.
+
+PROPOSED TREATMENT:
+- Maintenance Hemodialysis Sessions (Package SN001).
+- Frequency: 3 sessions per week (12 sessions per monthly pre-authorization approval).
+- Package Rate: Rs. 1,500 per session under PM-JAY. Total monthly pre-auth: Rs. 18,000.

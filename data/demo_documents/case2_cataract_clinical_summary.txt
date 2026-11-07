@@ -1,0 +1,36 @@
+# SYNTHETIC CLINICAL ADMISSION NOTE & PRE-AUTH DOSSIER
+# JURISDICTION: INDIA | STRICTLY NON-PHI SYNTHETIC PATIENT
+
+PATIENT NAME: [SYNTHETIC] Meenakshi Sundaram
+AGE / GENDER: 58 Y / Female
+HOSPITAL: Netralaya Eye Care Institute, Chennai
+ADMISSION TYPE: Day Care Surgery
+ADMISSION DATE: 2026-11-12
+SCHEME: Ayushman Bharat PM-JAY
+AYUSHMAN BHARAT CARD ID: AB-PMJAY-TN-554109-SYN
+
+CHIEF COMPLAINTS:
+- Painless, progressive blurring of vision in left eye for the past 9 months.
+- Frequent glare and halos around light sources during nighttime.
+
+OPHTHALMIC EXAMINATION:
+- Best Corrected Visual Acuity (BCVA):
+  * Right Eye: 6/9 with refractive correction
+  * Left Eye: 6/36 with pinhole no improvement
+- Slit Lamp Biomicroscopy (Left Eye):
+  * Cornea clear, anterior chamber normal depth.
+  * Pupil regular and reacting briskly to light.
+  * Nuclear sclerosis Grade 3 with posterior subcapsular cataract (LOCS III NS3 P2).
+- Intraocular Pressure (IOP): RE 14 mmHg, LE 15 mmHg (Normal).
+- Fundus Examination (LE): Hazy media, disc and macula appear grossly normal.
+
+INVESTIGATIONS:
+- Optical Biometry & A-Scan Ultrasound (Left Eye):
+  * Axial Length: 23.42 mm, Keratometry K1: 43.50 D, K2: 44.00 D.
+  * Recommended Intraocular Lens (IOL) Power: +21.5 D (Hydrophobic Acrylic Foldable IOL).
+- Blood Glucose Fasting: 110 mg/dL, Viral markers (HIV/HBsAg/HCV): Non-reactive.
+
+PROPOSED PROCEDURE:
+- Left Eye Phacoemulsification with Foldable Posterior Chamber IOL Implantation (Day Care).
+- PM-JAY Package Code: SE020A (Cataract surgery with foldable IOL).
+- Package Tariff: Rs. 10,000 (All-inclusive PM-JAY ceiling).

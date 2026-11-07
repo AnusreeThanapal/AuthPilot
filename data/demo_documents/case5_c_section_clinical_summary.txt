@@ -1,0 +1,26 @@
+# SYNTHETIC CLINICAL ADMISSION NOTE & PRE-AUTH DOSSIER
+# JURISDICTION: INDIA | STRICTLY NON-PHI SYNTHETIC PATIENT
+
+PATIENT NAME: [SYNTHETIC] Ananya Sen
+AGE / GENDER: 31 Y / Female
+HOSPITAL: Matritva Women & Child Hospital, Kolkata
+ADMISSION TYPE: Emergency / Urgent Inpatient
+ADMISSION DATE: 2026-11-08
+INSURER: Star Health and Allied Insurance Co.
+POLICY NUMBER: SH-IND-440219-SYN
+POLICY INCEPTION: 2024-01-10 (Continuous coverage: 34 months)
+
+OBSTETRIC PRESENTATION & CLINICAL SUMMARY:
+- Gravida 2, Para 1, Living 1 at 38 weeks 4 days gestational age.
+- History of previous Lower Segment Caesarean Section (LSCS) 3 years ago for deep transverse arrest.
+- Presents in active labor with persistent uterine contractions and spontaneous rupture of membranes (clear liquor).
+
+INTRA-PARTUM MONITORING & COMPLICATION:
+- Cardiotocography (CTG) shows recurrent late decelerations and persistent fetal bradycardia (FHR dipping to 95-100 bpm) not responsive to maternal left lateral positioning or supplemental oxygen.
+- Cervical dilatation 4 cm, station -2, scarred uterus with patient experiencing intense tenderness over previous lower uterine segment scar.
+- Clinical Impression: Non-reassuring fetal status (fetal distress) with impending uterine scar dehiscence in active labor.
+
+PROPOSED SURGICAL PROCEDURE:
+- Emergency Repeat Lower Segment Caesarean Section (LSCS) with neonatal standby.
+- Procedure Code: SG022 / O82.0
+- Estimated Hospitalization Cost: Rs. 65,000 (inclusive of 4-day stay, nursery care, and anaesthetist fees).

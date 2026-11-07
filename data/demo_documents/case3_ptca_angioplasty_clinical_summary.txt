@@ -1,0 +1,37 @@
+# SYNTHETIC CLINICAL ADMISSION NOTE & PRE-AUTH DOSSIER
+# JURISDICTION: INDIA | STRICTLY NON-PHI SYNTHETIC PATIENT
+
+PATIENT NAME: [SYNTHETIC] Rajesh Verma
+AGE / GENDER: 54 Y / Male
+HOSPITAL: Care Heart & Vascular Hospital, Mumbai
+ADMISSION TYPE: Emergency Hospitalization
+ADMISSION DATE: 2026-11-09
+INSURER: HDFC ERGO General Insurance Co.
+POLICY NUMBER: HDFC-IND-771923-SYN
+POLICY INCEPTION: 2021-04-10 (Continuous coverage: 55 months)
+
+CHIEF COMPLAINTS & EMERGENCY PRESENTATION:
+- Acute onset retrosternal crushing chest pain radiating to left shoulder and jaw for 3 hours.
+- Associated with diaphoresis, shortness of breath (NYHA Class III), and nausea.
+
+CLINICAL EXAMINATION:
+- Pulse: 98 bpm regular, BP: 154/92 mmHg, SpO2: 96% on room air.
+- Heart sounds: S1, S2 heard, no murmurs or gallops. Lungs clear to auscultation bilaterally.
+
+EMERGENCY INVESTIGATIONS:
+- 12-Lead Electrocardiogram (ECG):
+  * Marked ST-segment depression (2.5 mm) with T-wave inversions across V4-V6 and lead I, aVL.
+- Cardiac Biomarkers:
+  * High-sensitivity Troponin I: 480 ng/L (Significantly elevated, reference < 14 ng/L).
+  * CK-MB: 48 U/L (Elevated).
+- 2D Echocardiography:
+  * Hypokinesia of mid and apical anterior wall and anterior septum. LVEF: 45%.
+- Digital Coronary Angiography (CAG):
+  * Left Anterior Descending (LAD) artery: Severe 90% discrete tubular stenosis in mid-segment with TIMI-2 flow.
+  * Left Circumflex (LCx): Minor 30% irregularities.
+  * Right Coronary Artery (RCA): Dominant, no critical obstructive disease.
+
+PROPOSED SURGICAL PROCEDURE:
+- Emergency Percutaneous Transluminal Coronary Angioplasty (PTCA) with single Drug Eluting Stent (DES) to mid-LAD.
+- Procedure Code: SC012 / I21.4
+- Estimated Package Cost: Rs. 1,45,000 (inclusive of DES billed at NPPA ceiling price).

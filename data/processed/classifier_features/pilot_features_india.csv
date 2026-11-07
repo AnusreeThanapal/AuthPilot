@@ -1,0 +1,161 @@
+case_id,scheme_type,insurer,procedure,procedure_code,urgency,documents_complete_ratio,estimate_to_package_ratio,requested_los,policy_tenure_months,outcome,synthetic
+CASE_IND_0001,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,0.508,1.155,5,25,query,true
+CASE_IND_0002,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,1.0,0.96,1,59,approved,true
+CASE_IND_0003,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,0.992,5,26,approved,true
+CASE_IND_0004,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,1.0,0.973,1,26,approved,true
+CASE_IND_0005,COMMERCIAL,Star Health,Caesarean Section,SG022,planned,1.0,1.022,3,59,approved,true
+CASE_IND_0006,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,1.0,0.995,5,42,approved,true
+CASE_IND_0007,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,0.502,1.261,1,31,query,true
+CASE_IND_0008,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,1.0,0.966,5,46,approved,true
+CASE_IND_0009,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,1.0,0.988,1,47,approved,true
+CASE_IND_0010,PM_JAY,PM-JAY,Caesarean Section,SG022,emergency,0.681,1.261,3,32,query,true
+CASE_IND_0011,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,1.0,1.047,5,49,approved,true
+CASE_IND_0012,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,1.0,0.979,1,48,approved,true
+CASE_IND_0013,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,1.02,5,27,approved,true
+CASE_IND_0014,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,0.732,1.297,1,25,query,true
+CASE_IND_0015,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,planned,0.383,1.636,3,37,rejected,true
+CASE_IND_0016,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,1.0,0.987,5,38,approved,true
+CASE_IND_0017,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,0.711,1.237,1,20,query,true
+CASE_IND_0018,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,0.551,1.246,5,23,query,true
+CASE_IND_0019,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,1.0,0.977,1,60,approved,true
+CASE_IND_0020,COMMERCIAL,Star Health,Caesarean Section,SG022,emergency,1.0,0.982,3,28,approved,true
+CASE_IND_0021,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,1.0,0.953,5,45,approved,true
+CASE_IND_0022,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,1.0,0.957,1,45,approved,true
+CASE_IND_0023,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,1.0,5,54,approved,true
+CASE_IND_0024,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,1.0,0.964,1,60,approved,true
+CASE_IND_0025,PM_JAY,PM-JAY,Caesarean Section,SG022,planned,1.0,1.025,3,52,approved,true
+CASE_IND_0026,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,0.409,1.799,5,15,rejected,true
+CASE_IND_0027,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,1.0,0.999,1,28,approved,true
+CASE_IND_0028,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,0.488,1.706,5,29,rejected,true
+CASE_IND_0029,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,1.0,0.956,1,49,approved,true
+CASE_IND_0030,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,emergency,1.0,0.997,3,41,approved,true
+CASE_IND_0031,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,0.504,1.402,5,25,rejected,true
+CASE_IND_0032,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,0.531,1.503,1,11,rejected,true
+CASE_IND_0033,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,0.966,5,25,approved,true
+CASE_IND_0034,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,0.379,1.575,1,48,rejected,true
+CASE_IND_0035,COMMERCIAL,Star Health,Caesarean Section,SG022,planned,1.0,1.041,3,44,approved,true
+CASE_IND_0036,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,0.652,1.14,5,29,query,true
+CASE_IND_0037,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,0.662,1.256,1,34,query,true
+CASE_IND_0038,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,0.397,1.359,5,44,rejected,true
+CASE_IND_0039,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,0.372,1.458,1,34,rejected,true
+CASE_IND_0040,PM_JAY,PM-JAY,Caesarean Section,SG022,emergency,1.0,0.958,3,56,approved,true
+CASE_IND_0041,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,0.793,1.207,5,22,query,true
+CASE_IND_0042,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,1.0,0.998,1,60,approved,true
+CASE_IND_0043,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,1.003,5,52,approved,true
+CASE_IND_0044,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,0.527,1.66,1,42,rejected,true
+CASE_IND_0045,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,planned,0.62,1.234,3,29,query,true
+CASE_IND_0046,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,1.0,1.002,5,32,approved,true
+CASE_IND_0047,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,1.0,0.956,1,26,approved,true
+CASE_IND_0048,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,1.0,0.973,5,39,approved,true
+CASE_IND_0049,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,1.0,1.021,1,28,approved,true
+CASE_IND_0050,COMMERCIAL,Star Health,Caesarean Section,SG022,emergency,1.0,1.041,3,46,approved,true
+CASE_IND_0051,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,1.0,0.974,5,56,approved,true
+CASE_IND_0052,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,1.0,0.963,1,55,approved,true
+CASE_IND_0053,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,0.997,5,51,approved,true
+CASE_IND_0054,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,1.0,0.96,1,52,approved,true
+CASE_IND_0055,PM_JAY,PM-JAY,Caesarean Section,SG022,planned,1.0,0.991,3,28,approved,true
+CASE_IND_0056,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,0.795,1.12,5,30,query,true
+CASE_IND_0057,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,0.74,1.122,1,24,query,true
+CASE_IND_0058,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,1.0,0.995,5,52,approved,true
+CASE_IND_0059,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,1.0,0.996,1,29,approved,true
+CASE_IND_0060,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,emergency,1.0,1.036,3,60,approved,true
+CASE_IND_0061,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,1.0,1.015,5,59,approved,true
+CASE_IND_0062,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,0.791,1.285,1,25,query,true
+CASE_IND_0063,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,0.999,5,38,approved,true
+CASE_IND_0064,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,0.349,1.351,1,26,rejected,true
+CASE_IND_0065,COMMERCIAL,Star Health,Caesarean Section,SG022,planned,1.0,1.043,3,54,approved,true
+CASE_IND_0066,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,1.0,1.02,5,60,approved,true
+CASE_IND_0067,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,0.646,1.138,1,24,query,true
+CASE_IND_0068,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,0.521,1.377,5,43,rejected,true
+CASE_IND_0069,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,1.0,0.955,1,55,approved,true
+CASE_IND_0070,PM_JAY,PM-JAY,Caesarean Section,SG022,emergency,1.0,1.035,3,35,approved,true
+CASE_IND_0071,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,1.0,1.001,5,36,approved,true
+CASE_IND_0072,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,1.0,0.957,1,40,approved,true
+CASE_IND_0073,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,1.044,5,40,approved,true
+CASE_IND_0074,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,1.0,0.954,1,30,approved,true
+CASE_IND_0075,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,planned,1.0,1.008,3,58,approved,true
+CASE_IND_0076,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,1.0,0.976,5,45,approved,true
+CASE_IND_0077,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,1.0,0.99,1,44,approved,true
+CASE_IND_0078,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,1.0,1.043,5,29,approved,true
+CASE_IND_0079,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,1.0,1.012,1,31,approved,true
+CASE_IND_0080,COMMERCIAL,Star Health,Caesarean Section,SG022,emergency,1.0,0.971,3,41,approved,true
+CASE_IND_0081,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,1.0,0.985,5,29,approved,true
+CASE_IND_0082,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,0.385,1.547,1,36,rejected,true
+CASE_IND_0083,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,0.98,5,58,approved,true
+CASE_IND_0084,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,1.0,1.032,1,44,approved,true
+CASE_IND_0085,PM_JAY,PM-JAY,Caesarean Section,SG022,planned,0.582,1.41,3,28,rejected,true
+CASE_IND_0086,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,1.0,0.961,5,60,approved,true
+CASE_IND_0087,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,1.0,0.978,1,38,approved,true
+CASE_IND_0088,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,0.561,1.227,5,26,query,true
+CASE_IND_0089,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,1.0,0.975,1,28,approved,true
+CASE_IND_0090,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,emergency,1.0,0.992,3,42,approved,true
+CASE_IND_0091,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,1.0,0.983,5,33,approved,true
+CASE_IND_0092,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,0.579,1.248,1,35,query,true
+CASE_IND_0093,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,0.668,1.122,5,22,query,true
+CASE_IND_0094,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,1.0,1.033,1,60,approved,true
+CASE_IND_0095,COMMERCIAL,Star Health,Caesarean Section,SG022,planned,1.0,0.963,3,44,approved,true
+CASE_IND_0096,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,1.0,1.043,5,27,approved,true
+CASE_IND_0097,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,0.505,1.65,1,31,rejected,true
+CASE_IND_0098,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,1.0,1.006,5,51,approved,true
+CASE_IND_0099,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,0.346,1.768,1,48,rejected,true
+CASE_IND_0100,PM_JAY,PM-JAY,Caesarean Section,SG022,emergency,0.564,1.361,3,30,rejected,true
+CASE_IND_0101,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,0.6,1.286,5,25,query,true
+CASE_IND_0102,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,1.0,1.029,1,31,approved,true
+CASE_IND_0103,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,0.954,5,55,approved,true
+CASE_IND_0104,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,1.0,1.032,1,54,approved,true
+CASE_IND_0105,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,planned,1.0,1.032,3,39,approved,true
+CASE_IND_0106,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,1.0,1.016,5,50,approved,true
+CASE_IND_0107,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,1.0,1.036,1,42,approved,true
+CASE_IND_0108,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,1.0,1.001,5,59,approved,true
+CASE_IND_0109,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,1.0,0.953,1,41,approved,true
+CASE_IND_0110,COMMERCIAL,Star Health,Caesarean Section,SG022,emergency,1.0,1.046,3,41,approved,true
+CASE_IND_0111,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,1.0,1.01,5,47,approved,true
+CASE_IND_0112,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,0.594,1.221,1,34,query,true
+CASE_IND_0113,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,1.04,5,37,approved,true
+CASE_IND_0114,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,1.0,1.021,1,25,approved,true
+CASE_IND_0115,PM_JAY,PM-JAY,Caesarean Section,SG022,planned,1.0,1.031,3,37,approved,true
+CASE_IND_0116,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,1.0,0.957,5,46,approved,true
+CASE_IND_0117,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,0.699,1.125,1,27,query,true
+CASE_IND_0118,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,1.0,1.017,5,45,approved,true
+CASE_IND_0119,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,1.0,0.98,1,33,approved,true
+CASE_IND_0120,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,emergency,1.0,1.016,3,49,approved,true
+CASE_IND_0121,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,0.771,1.223,5,27,query,true
+CASE_IND_0122,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,1.0,1.033,1,44,approved,true
+CASE_IND_0123,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,0.993,5,45,approved,true
+CASE_IND_0124,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,1.0,0.994,1,38,approved,true
+CASE_IND_0125,COMMERCIAL,Star Health,Caesarean Section,SG022,planned,1.0,1.029,3,35,approved,true
+CASE_IND_0126,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,0.585,1.233,5,28,query,true
+CASE_IND_0127,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,1.0,1.045,1,40,approved,true
+CASE_IND_0128,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,0.567,1.14,5,18,query,true
+CASE_IND_0129,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,1.0,1.048,1,29,approved,true
+CASE_IND_0130,PM_JAY,PM-JAY,Caesarean Section,SG022,emergency,1.0,1.039,3,37,approved,true
+CASE_IND_0131,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,0.615,1.18,5,22,query,true
+CASE_IND_0132,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,0.502,1.25,1,21,query,true
+CASE_IND_0133,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,0.566,1.261,5,34,query,true
+CASE_IND_0134,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,1.0,1.006,1,32,approved,true
+CASE_IND_0135,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,planned,1.0,1.03,3,58,approved,true
+CASE_IND_0136,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,0.395,1.69,5,44,rejected,true
+CASE_IND_0137,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,1.0,1.032,1,57,approved,true
+CASE_IND_0138,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,1.0,1.041,5,53,approved,true
+CASE_IND_0139,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,0.558,1.553,1,48,rejected,true
+CASE_IND_0140,COMMERCIAL,Star Health,Caesarean Section,SG022,emergency,0.752,1.155,3,34,query,true
+CASE_IND_0141,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,1.0,0.974,5,53,approved,true
+CASE_IND_0142,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,1.0,0.979,1,42,approved,true
+CASE_IND_0143,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,1.0,1.039,5,30,approved,true
+CASE_IND_0144,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,1.0,0.973,1,34,approved,true
+CASE_IND_0145,PM_JAY,PM-JAY,Caesarean Section,SG022,planned,0.519,1.182,3,35,query,true
+CASE_IND_0146,COMMERCIAL,Star Health,Total Knee Replacement,SB040,planned,1.0,0.956,5,51,approved,true
+CASE_IND_0147,COMMERCIAL,HDFC ERGO,Cataract Surgery,SE020A,planned,1.0,1.027,1,26,approved,true
+CASE_IND_0148,PM_JAY,PM-JAY,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,0.414,1.353,5,43,rejected,true
+CASE_IND_0149,COMMERCIAL,Star Health,Maintenance Hemodialysis,SN001,planned,1.0,1.025,1,51,approved,true
+CASE_IND_0150,COMMERCIAL,HDFC ERGO,Caesarean Section,SG022,emergency,1.0,1.023,3,39,approved,true
+CASE_IND_0151,PM_JAY,PM-JAY,Total Knee Replacement,SB040,planned,1.0,0.977,5,56,approved,true
+CASE_IND_0152,COMMERCIAL,Star Health,Cataract Surgery,SE020A,planned,1.0,0.984,1,50,approved,true
+CASE_IND_0153,COMMERCIAL,HDFC ERGO,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,planned,0.752,1.284,5,35,query,true
+CASE_IND_0154,PM_JAY,PM-JAY,Maintenance Hemodialysis,SN001,planned,1.0,0.989,1,26,approved,true
+CASE_IND_0155,COMMERCIAL,Star Health,Caesarean Section,SG022,planned,1.0,0.993,3,54,approved,true
+CASE_IND_0156,COMMERCIAL,HDFC ERGO,Total Knee Replacement,SB040,planned,1.0,0.976,5,45,approved,true
+CASE_IND_0157,PM_JAY,PM-JAY,Cataract Surgery,SE020A,planned,1.0,0.983,1,49,approved,true
+CASE_IND_0158,COMMERCIAL,Star Health,Percutaneous Transluminal Coronary Angioplasty (PTCA),SC012,emergency,1.0,1.045,5,51,approved,true
+CASE_IND_0159,COMMERCIAL,HDFC ERGO,Maintenance Hemodialysis,SN001,planned,1.0,0.958,1,26,approved,true
+CASE_IND_0160,PM_JAY,PM-JAY,Caesarean Section,SG022,emergency,0.516,1.29,3,25,query,true
