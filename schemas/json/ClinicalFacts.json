@@ -1,0 +1,176 @@
+{
+  "$defs": {
+    "ClinicalDiagnosis": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "icd10_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Icd10 Code"
+        },
+        "source_span": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "ClinicalDiagnosis",
+      "type": "object"
+    },
+    "ClinicalProcedure": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Code"
+        },
+        "source_span": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceSpan"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "ClinicalProcedure",
+      "type": "object"
+    },
+    "SourceSpan": {
+      "properties": {
+        "document_id": {
+          "title": "Document Id",
+          "type": "string"
+        },
+        "page_number": {
+          "title": "Page Number",
+          "type": "integer"
+        },
+        "text_snippet": {
+          "title": "Text Snippet",
+          "type": "string"
+        },
+        "start_char": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start Char"
+        },
+        "end_char": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End Char"
+        }
+      },
+      "required": [
+        "document_id",
+        "page_number",
+        "text_snippet"
+      ],
+      "title": "SourceSpan",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "diagnosis": {
+      "$ref": "#/$defs/ClinicalDiagnosis"
+    },
+    "procedure": {
+      "$ref": "#/$defs/ClinicalProcedure"
+    },
+    "urgency": {
+      "description": "planned | urgent | emergency",
+      "title": "Urgency",
+      "type": "string"
+    },
+    "comorbidities": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Comorbidities",
+      "type": "array"
+    },
+    "investigations": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Investigations",
+      "type": "array"
+    },
+    "conservative_treatment_history": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Conservative Treatment History"
+    },
+    "source_spans": {
+      "items": {
+        "$ref": "#/$defs/SourceSpan"
+      },
+      "title": "Source Spans",
+      "type": "array"
+    }
+  },
+  "required": [
+    "diagnosis",
+    "procedure",
+    "urgency"
+  ],
+  "title": "ClinicalFacts",
+  "type": "object"
+}

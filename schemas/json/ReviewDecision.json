@@ -1,0 +1,133 @@
+{
+  "$defs": {
+    "DraftRequest": {
+      "properties": {
+        "case_id": {
+          "title": "Case Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "summary_sentences": {
+          "items": {
+            "$ref": "#/$defs/DraftSentence"
+          },
+          "title": "Summary Sentences",
+          "type": "array"
+        },
+        "clinical_justification": {
+          "items": {
+            "$ref": "#/$defs/DraftSentence"
+          },
+          "title": "Clinical Justification",
+          "type": "array"
+        },
+        "policy_alignment_notes": {
+          "items": {
+            "$ref": "#/$defs/DraftSentence"
+          },
+          "title": "Policy Alignment Notes",
+          "type": "array"
+        },
+        "total_estimated_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Total Estimated Amount"
+        }
+      },
+      "required": [
+        "case_id",
+        "title"
+      ],
+      "title": "DraftRequest",
+      "type": "object"
+    },
+    "DraftSentence": {
+      "properties": {
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        },
+        "citation_ids": {
+          "description": "IDs of supporting facts or policy clauses",
+          "items": {
+            "type": "string"
+          },
+          "title": "Citation Ids",
+          "type": "array"
+        },
+        "is_verified": {
+          "default": true,
+          "title": "Is Verified",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "sentence"
+      ],
+      "title": "DraftSentence",
+      "type": "object"
+    },
+    "ReviewActionEnum": {
+      "enum": [
+        "approve",
+        "edit",
+        "reject"
+      ],
+      "title": "ReviewActionEnum",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "action": {
+      "$ref": "#/$defs/ReviewActionEnum"
+    },
+    "reviewer_id": {
+      "title": "Reviewer Id",
+      "type": "string"
+    },
+    "comments": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Comments"
+    },
+    "edited_draft": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/DraftRequest"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "timestamp": {
+      "format": "date-time",
+      "title": "Timestamp",
+      "type": "string"
+    }
+  },
+  "required": [
+    "action",
+    "reviewer_id"
+  ],
+  "title": "ReviewDecision",
+  "type": "object"
+}

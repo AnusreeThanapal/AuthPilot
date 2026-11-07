@@ -1,0 +1,35 @@
+{
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "category": {
+      "description": "missing_document | missing_clinical_justification | policy_waiting_period",
+      "title": "Category",
+      "type": "string"
+    },
+    "description": {
+      "title": "Description",
+      "type": "string"
+    },
+    "impact": {
+      "description": "high | medium | low",
+      "title": "Impact",
+      "type": "string"
+    },
+    "action_required": {
+      "title": "Action Required",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "category",
+    "description",
+    "impact",
+    "action_required"
+  ],
+  "title": "GapItem",
+  "type": "object"
+}

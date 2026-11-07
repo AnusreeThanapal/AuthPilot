@@ -1,0 +1,99 @@
+{
+  "$defs": {
+    "AdmissionTypeEnum": {
+      "enum": [
+        "planned",
+        "emergency",
+        "day_care"
+      ],
+      "title": "AdmissionTypeEnum",
+      "type": "string"
+    },
+    "CaseStatusEnum": {
+      "enum": [
+        "draft",
+        "processing",
+        "awaiting_review",
+        "approved",
+        "rejected"
+      ],
+      "title": "CaseStatusEnum",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "patient_reference": {
+      "title": "Patient Reference",
+      "type": "string"
+    },
+    "insurer_or_scheme": {
+      "title": "Insurer Or Scheme",
+      "type": "string"
+    },
+    "scheme_type": {
+      "default": "COMMERCIAL",
+      "description": "COMMERCIAL | PM_JAY | STATE_SCHEME",
+      "title": "Scheme Type",
+      "type": "string"
+    },
+    "procedure_name": {
+      "title": "Procedure Name",
+      "type": "string"
+    },
+    "procedure_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Procedure Code"
+    },
+    "admission_type": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/AdmissionTypeEnum"
+        }
+      ],
+      "default": "planned"
+    },
+    "requested_amount": {
+      "default": 0.0,
+      "title": "Requested Amount",
+      "type": "number"
+    },
+    "status": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/CaseStatusEnum"
+        }
+      ],
+      "default": "draft"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "synthetic": {
+      "default": false,
+      "title": "Synthetic",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "patient_reference",
+    "insurer_or_scheme",
+    "procedure_name"
+  ],
+  "title": "Case",
+  "type": "object"
+}

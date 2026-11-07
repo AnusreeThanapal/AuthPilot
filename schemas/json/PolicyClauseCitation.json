@@ -1,0 +1,48 @@
+{
+  "properties": {
+    "clause_id": {
+      "title": "Clause Id",
+      "type": "string"
+    },
+    "source_id": {
+      "title": "Source Id",
+      "type": "string"
+    },
+    "issuer": {
+      "title": "Issuer",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "section": {
+      "title": "Section",
+      "type": "string"
+    },
+    "page": {
+      "title": "Page",
+      "type": "integer"
+    },
+    "text": {
+      "title": "Text",
+      "type": "string"
+    },
+    "jurisdiction": {
+      "default": "IN",
+      "title": "Jurisdiction",
+      "type": "string"
+    }
+  },
+  "required": [
+    "clause_id",
+    "source_id",
+    "issuer",
+    "title",
+    "section",
+    "page",
+    "text"
+  ],
+  "title": "PolicyClauseCitation",
+  "type": "object"
+}

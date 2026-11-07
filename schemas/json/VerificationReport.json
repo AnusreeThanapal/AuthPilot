@@ -1,0 +1,60 @@
+{
+  "$defs": {
+    "VerificationWarning": {
+      "properties": {
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        },
+        "issue": {
+          "title": "Issue",
+          "type": "string"
+        },
+        "severity": {
+          "default": "warning",
+          "title": "Severity",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sentence",
+        "issue"
+      ],
+      "title": "VerificationWarning",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "is_fully_grounded": {
+      "title": "Is Fully Grounded",
+      "type": "boolean"
+    },
+    "unsupported_sentences": {
+      "items": {
+        "$ref": "#/$defs/VerificationWarning"
+      },
+      "title": "Unsupported Sentences",
+      "type": "array"
+    },
+    "hallucination_score": {
+      "default": 0.0,
+      "title": "Hallucination Score",
+      "type": "number"
+    },
+    "consistency_passed": {
+      "default": true,
+      "title": "Consistency Passed",
+      "type": "boolean"
+    },
+    "audit_notes": {
+      "default": "",
+      "title": "Audit Notes",
+      "type": "string"
+    }
+  },
+  "required": [
+    "is_fully_grounded"
+  ],
+  "title": "VerificationReport",
+  "type": "object"
+}

@@ -1,0 +1,79 @@
+{
+  "$defs": {
+    "DraftSentence": {
+      "properties": {
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        },
+        "citation_ids": {
+          "description": "IDs of supporting facts or policy clauses",
+          "items": {
+            "type": "string"
+          },
+          "title": "Citation Ids",
+          "type": "array"
+        },
+        "is_verified": {
+          "default": true,
+          "title": "Is Verified",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "sentence"
+      ],
+      "title": "DraftSentence",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "summary_sentences": {
+      "items": {
+        "$ref": "#/$defs/DraftSentence"
+      },
+      "title": "Summary Sentences",
+      "type": "array"
+    },
+    "clinical_justification": {
+      "items": {
+        "$ref": "#/$defs/DraftSentence"
+      },
+      "title": "Clinical Justification",
+      "type": "array"
+    },
+    "policy_alignment_notes": {
+      "items": {
+        "$ref": "#/$defs/DraftSentence"
+      },
+      "title": "Policy Alignment Notes",
+      "type": "array"
+    },
+    "total_estimated_amount": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Total Estimated Amount"
+    }
+  },
+  "required": [
+    "case_id",
+    "title"
+  ],
+  "title": "DraftRequest",
+  "type": "object"
+}

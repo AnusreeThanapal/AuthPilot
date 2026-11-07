@@ -1,0 +1,92 @@
+{
+  "$defs": {
+    "CriterionStatusEnum": {
+      "enum": [
+        "met",
+        "not_met",
+        "unknown"
+      ],
+      "title": "CriterionStatusEnum",
+      "type": "string"
+    },
+    "PolicyClauseCitation": {
+      "properties": {
+        "clause_id": {
+          "title": "Clause Id",
+          "type": "string"
+        },
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "issuer": {
+          "title": "Issuer",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "section": {
+          "title": "Section",
+          "type": "string"
+        },
+        "page": {
+          "title": "Page",
+          "type": "integer"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "jurisdiction": {
+          "default": "IN",
+          "title": "Jurisdiction",
+          "type": "string"
+        }
+      },
+      "required": [
+        "clause_id",
+        "source_id",
+        "issuer",
+        "title",
+        "section",
+        "page",
+        "text"
+      ],
+      "title": "PolicyClauseCitation",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "criterion_name": {
+      "title": "Criterion Name",
+      "type": "string"
+    },
+    "status": {
+      "$ref": "#/$defs/CriterionStatusEnum"
+    },
+    "reason": {
+      "title": "Reason",
+      "type": "string"
+    },
+    "clause_citation": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PolicyClauseCitation"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "criterion_name",
+    "status",
+    "reason"
+  ],
+  "title": "CoverageCriterionResult",
+  "type": "object"
+}

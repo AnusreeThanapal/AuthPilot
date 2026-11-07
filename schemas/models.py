@@ -1,134 +1,157 @@
-from pydantic import BaseModel, Field, model_validator
-from typing import List, Optional
-from datetime import date, datetime
+from datetime import datetime, date
 from enum import Enum
+from typing import List, Optional, Dict, Any
+from pydantic import BaseModel, Field
+from typing_extensions import TypedDict
 
-class StatusEnum(str, Enum):
-    SATISFIED = "SATISFIED"
-    NOT_SATISFIED = "NOT_SATISFIED"
-    UNKNOWN = "UNKNOWN"
+# --- Enums ---
 
-class TransactionTypeEnum(str, Enum):
-    PRE_AUTHORIZATION = "PRE_AUTHORIZATION"
-    CASHLESS_AUTHORIZATION = "CASHLESS_AUTHORIZATION"
-    CLAIM_SUBMISSION = "CLAIM_SUBMISSION"
-    CLAIM_ADJUDICATION = "CLAIM_ADJUDICATION"
-    REIMBURSEMENT = "REIMBURSEMENT"
-    COVERAGE_DETERMINATION = "COVERAGE_DETERMINATION"
+class CriterionStatusEnum(str, Enum):
+    MET = "met"
+    NOT_MET = "not_met"
+    UNKNOWN = "unknown"
 
-# 1. Policies & Criteria
-class Policy(BaseModel):
-    id: str
-    source: str
-    country: str
-    jurisdiction: Optional[str] = None
-    payer_type: str
-    scheme_type: str
-    policy_id: str
-    effective_date: date
-    raw_text: str
+class ReviewActionEnum(str, Enum):
+    APPROVE = "approve"
+    EDIT = "edit"
+    REJECT = "reject"
 
-class PolicyCriterion(BaseModel):
-    id: str
-    policy_id: str
-    description: str
-    criterion_type: str
-    is_exclusion: bool = False
+class CaseStatusEnum(str, Enum):
+    DRAFT = "draft"
+    PROCESSING = "processing"
+    AWAITING_REVIEW = "awaiting_review"
+    APPROVED = "approved"
+    REJECTED = "rejected"
 
-class PolicyEvidence(BaseModel):
-    id: str
-    criterion_id: str
-    required_document_type: str
+class AdmissionTypeEnum(str, Enum):
+    PLANNED = "planned"
+    EMERGENCY = "emergency"
+    DAY_CARE = "day_care"
 
-# 2. Clinical Data
-class ClinicalCase(BaseModel):
-    id: str
-    patient_id: str
-    country: str
-    jurisdiction: Optional[str] = None
-    payer_type: str
-    scheme_type: str
-    is_synthetic: bool
+# --- Models ---
 
-    @model_validator(mode='after')
-    def enforce_synthetic(self) -> 'ClinicalCase':
-        if not self.is_synthetic:
-            raise ValueError("All ClinicalCases must be marked as synthetic per Blueprint Part 8 rules.")
-        return self
+class SourceSpan(BaseModel):
+    document_id: str
+    page_number: int
+    text_snippet: str
+    start_char: Optional[int] = None
+    end_char: Optional[int] = None
 
-class ClinicalEvidence(BaseModel):
-    id: str
-    case_id: str
-    evidence_type: str
-    extracted_text: str
-    source_document_path: Optional[str] = None
+class ClinicalDiagnosis(BaseModel):
+    name: str
+    icd10_code: Optional[str] = None
+    source_span: Optional[SourceSpan] = None
 
-# 3. Transactions
-class AuthorizationRequest(BaseModel):
-    id: str
-    case_id: str
-    policy_id: str
-    procedure_codes: List[str]
-    status: str
+class ClinicalProcedure(BaseModel):
+    name: str
+    code: Optional[str] = None
+    source_span: Optional[SourceSpan] = None
 
-class Claim(BaseModel):
-    id: str
-    case_id: str
-    authorization_id: Optional[str] = None
-    billed_amount: float
+class ClinicalFacts(BaseModel):
+    diagnosis: ClinicalDiagnosis
+    procedure: ClinicalProcedure
+    urgency: str = Field(description="planned | urgent | emergency")
+    comorbidities: List[str] = Field(default_factory=list)
+    investigations: List[str] = Field(default_factory=list)
+    conservative_treatment_history: Optional[str] = None
+    source_spans: List[SourceSpan] = Field(default_factory=list)
 
-# 4. Reasoning & Verification
-class EligibilityAssessment(BaseModel):
-    id: str
-    case_id: str
-    criterion_id: str
-    status: StatusEnum
-    supporting_evidence_ids: List[str] = Field(default_factory=list)
+class PolicyClauseCitation(BaseModel):
+    clause_id: str
+    source_id: str
+    issuer: str
+    title: str
+    section: str
+    page: int
+    text: str
+    jurisdiction: str = "IN"
 
-    @model_validator(mode='after')
-    def validate_supporting_evidence(self) -> 'EligibilityAssessment':
-        if self.status in (StatusEnum.SATISFIED, StatusEnum.NOT_SATISFIED) and not self.supporting_evidence_ids:
-            raise ValueError("supporting_evidence_ids must be non-empty when status is SATISFIED or NOT_SATISFIED.")
-        return self
-
-class DraftAuthorization(BaseModel):
-    id: str
-    request_id: str
-    draft_rationale: str
-    recommended_status: str
-
-class VerificationResult(BaseModel):
-    id: str
-    draft_id: str
-    is_grounded: bool
-    hallucination_detected: bool
-    feedback: Optional[str] = None
-
-# 5. Machine Learning
-class ClassifierFeatures(BaseModel):
-    id: str
-    case_id: str
-    transaction_type: TransactionTypeEnum
-    policy_match_count: int
-    exclusion_flags: int
-    waiting_period_flags: int
+class CoverageCriterionResult(BaseModel):
+    criterion_name: str
+    status: CriterionStatusEnum
+    reason: str
+    clause_citation: Optional[PolicyClauseCitation] = None
 
 class ApprovalPrediction(BaseModel):
-    id: str
-    case_id: str
-    probability_score: float = Field(ge=0.0, le=1.0)
-    predicted_status: str
+    score: float = Field(ge=0.0, le=1.0, description="Approval likelihood between 0.0 and 1.0")
+    top_factors: List[str] = Field(default_factory=list)
+    model_version: str = "rules_v1"
 
-# 6. Operations
-class HumanReviewCase(BaseModel):
+class GapItem(BaseModel):
     id: str
+    category: str = Field(description="missing_document | missing_clinical_justification | policy_waiting_period")
+    description: str
+    impact: str = Field(description="high | medium | low")
+    action_required: str
+
+class DraftSentence(BaseModel):
+    sentence: str
+    citation_ids: List[str] = Field(default_factory=list, description="IDs of supporting facts or policy clauses")
+    is_verified: bool = True
+
+class DraftRequest(BaseModel):
     case_id: str
-    reason_for_review: str
-    reviewer_notes: Optional[str] = None
+    title: str
+    summary_sentences: List[DraftSentence] = Field(default_factory=list)
+    clinical_justification: List[DraftSentence] = Field(default_factory=list)
+    policy_alignment_notes: List[DraftSentence] = Field(default_factory=list)
+    total_estimated_amount: Optional[float] = None
+
+class VerificationWarning(BaseModel):
+    sentence: str
+    issue: str
+    severity: str = "warning"
+
+class VerificationReport(BaseModel):
+    is_fully_grounded: bool
+    unsupported_sentences: List[VerificationWarning] = Field(default_factory=list)
+    hallucination_score: float = 0.0
+    consistency_passed: bool = True
+    audit_notes: str = ""
+
+class ReviewDecision(BaseModel):
+    action: ReviewActionEnum
+    reviewer_id: str
+    comments: Optional[str] = None
+    edited_draft: Optional[DraftRequest] = None
+    timestamp: datetime = Field(default_factory=datetime.utcnow)
+
+class Case(BaseModel):
+    id: str
+    patient_reference: str
+    insurer_or_scheme: str
+    scheme_type: str = Field(default="COMMERCIAL", description="COMMERCIAL | PM_JAY | STATE_SCHEME")
+    procedure_name: str
+    procedure_code: Optional[str] = None
+    admission_type: AdmissionTypeEnum = AdmissionTypeEnum.PLANNED
+    requested_amount: float = 0.0
+    status: CaseStatusEnum = CaseStatusEnum.DRAFT
+    created_at: datetime = Field(default_factory=datetime.utcnow)
+    synthetic: bool = False
 
 class AuditEvent(BaseModel):
     id: str
-    entity_type: str
-    entity_id: str
+    case_id: str
+    run_id: Optional[str] = None
     event_type: str
-    timestamp: datetime
+    actor: str
+    details: Dict[str, Any] = Field(default_factory=dict)
+    timestamp: datetime = Field(default_factory=datetime.utcnow)
+
+# --- LangGraph State Contract ---
+
+class AuthPilotState(TypedDict, total=False):
+    case_id: str
+    run_id: str
+    documents: List[Dict[str, Any]]
+    clinical_facts: Optional[Dict[str, Any]]
+    retrieved_clauses: List[Dict[str, Any]]
+    coverage_assessment: List[Dict[str, Any]]
+    prediction: Optional[Dict[str, Any]]
+    gaps: List[Dict[str, Any]]
+    draft: Optional[Dict[str, Any]]
+    verification_report: Optional[Dict[str, Any]]
+    review: Optional[Dict[str, Any]]
+    errors: List[str]
+    retries: int
+    trace: List[Dict[str, Any]]

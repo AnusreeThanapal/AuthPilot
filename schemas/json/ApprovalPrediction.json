@@ -1,0 +1,28 @@
+{
+  "properties": {
+    "score": {
+      "description": "Approval likelihood between 0.0 and 1.0",
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Score",
+      "type": "number"
+    },
+    "top_factors": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Top Factors",
+      "type": "array"
+    },
+    "model_version": {
+      "default": "rules_v1",
+      "title": "Model Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "score"
+  ],
+  "title": "ApprovalPrediction",
+  "type": "object"
+}
