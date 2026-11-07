@@ -1,0 +1,74 @@
+[
+  {
+    "id": "WHO_ICD10_CODES",
+    "title": "ICD-10 Diagnostic Codes Dataset",
+    "issuer": "WHO / Public Medical Coding Repository",
+    "url": "https://raw.githubusercontent.com/k4m1113/ICD-10-CSV/master/codes.csv",
+    "download_date": "2026-11-07",
+    "licence_or_terms": "Open Database / Public Domain",
+    "sha256": "f0259b9fdbe7bdea3de57801736e1188102be708cfdfcae051dcf4f4650be21a",
+    "purpose": "Diagnosis classification and code validation for clinical extraction",
+    "status": "downloaded",
+    "target_filename": "icd10_codes.csv"
+  },
+  {
+    "id": "PMJAY_HBP_2022",
+    "title": "AB PM-JAY Health Benefit Package Master 2022",
+    "issuer": "National Health Authority (NHA)",
+    "url": "https://pmjay.gov.in/sites/default/files/2022-04/HBP%202022%20..pdf",
+    "download_date": "2026-11-07",
+    "licence_or_terms": "Government Open Data / Public Domain NHA",
+    "sha256": "",
+    "purpose": "Package codes, pre-auth requirements, tariffs, and document checklists for Indian public scheme",
+    "status": "manual",
+    "target_filename": "pmjay_hbp_2022.pdf"
+  },
+  {
+    "id": "IRDAI_MASTER_CIRCULAR_2024",
+    "title": "IRDAI Master Circular on Operations and Allied Matters of Insurers 2024",
+    "issuer": "Insurance Regulatory and Development Authority of India (IRDAI)",
+    "url": "https://irdai.gov.in/document-detail?documentId=5014389",
+    "download_date": "2026-11-07",
+    "licence_or_terms": "IRDAI Regulatory Public Domain",
+    "sha256": "",
+    "purpose": "Regulatory cashless pre-auth turnaround times (1 hr / 3 hr) and policyholder protections",
+    "status": "manual",
+    "target_filename": "irdai_master_circular_2024.pdf"
+  },
+  {
+    "id": "STAR_HEALTH_POLICY_WORDING",
+    "title": "Star Comprehensive Insurance Policy Clauses & Conditions",
+    "issuer": "Star Health and Allied Insurance Co. Ltd.",
+    "url": "https://www.starhealth.in/sites/default/files/StarComprehensiveInsurancePolicyWordings.pdf",
+    "download_date": "2026-11-07",
+    "licence_or_terms": "Public Policy Prospectus / Contract Wordings",
+    "sha256": "",
+    "purpose": "Commercial cashless pre-authorization, specific disease waiting periods, and exclusions",
+    "status": "manual",
+    "target_filename": "star_comprehensive_policy.pdf"
+  },
+  {
+    "id": "HDFC_ERGO_OPTIMA_SECURE",
+    "title": "HDFC ERGO Optima Secure Policy Wordings",
+    "issuer": "HDFC ERGO General Insurance Co. Ltd.",
+    "url": "https://www.hdfcergo.com/docs/default-source/downloads/policy-wordings/optima-secure-policy-wordings.pdf",
+    "download_date": "2026-11-07",
+    "licence_or_terms": "Public Policy Prospectus / Contract Wordings",
+    "sha256": "",
+    "purpose": "Commercial cashless pre-auth clauses, room rent capping, pre/post hospitalization terms",
+    "status": "manual",
+    "target_filename": "hdfc_ergo_optima_secure.pdf"
+  },
+  {
+    "id": "ICMR_STW_PILOT",
+    "title": "ICMR Standard Treatment Workflows - Select Specialties",
+    "issuer": "Indian Council of Medical Research (ICMR)",
+    "url": "https://main.icmr.nic.in/content/standard-treatment-workflows",
+    "download_date": "2026-11-07",
+    "licence_or_terms": "ICMR Public Clinical Guidance",
+    "sha256": "",
+    "purpose": "Evidence-based clinical guidelines for cataract, knee replacement, PTCA, dialysis, c-section",
+    "status": "manual",
+    "target_filename": "icmr_treatment_workflows.pdf"
+  }
+]
