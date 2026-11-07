@@ -8,7 +8,14 @@
     "text": "CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS)\nLOCAL COVERAGE DETERMINATION (LCD)\nLCD Title: Lumbar Spinal Fusion\nLCD ID: L34330\nContractor: Noridian Healthcare Solutions (MAC - Part A/B)\nEffective Date: 01/01/2024",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "4fff1f2250099af45fdfb805a24d12c593cb308001ad8f4e8b500c41a817264f"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -19,7 +26,14 @@
     "text": "Lumbar spinal fusion (CPT 22612, 22630, 22633) is considered medically reasonable and necessary only when ALL of the following criteria (1.1 through 1.5) are documented in the medical record:",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "3886e8485ea6cb0d5c652205bdc7852414115dd11cb5b04f86519e599945e249"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -30,7 +44,14 @@
     "text": "1.1 Spondylolisthesis / Instability: Objective radiographic confirmation of Meyerding Grade II or higher spondylolisthesis, OR documented dynamic instability demonstrated by >= 3 mm of translational motion or >= 10 degrees of angular motion on flexion-extension lateral lumbar radiographs.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "9344bffdc23efd7ddeb8863b4cbf097b0b795ddc17c55c511c446534d2fd4e96"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -41,7 +62,14 @@
     "text": "1.2 Neurological Deficit or Severe Functional Impairment: Severe radicular pain and/or progressive motor neurological deficit correlated with neural compression on MRI or CT.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "b6c8a97921f879cdb889717bded4f85122cf2e3e83ba470b642c3d1ae7f71555"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -52,7 +80,14 @@
     "text": "1.3 Conservative Therapy Trial: Failure of at least six (6) consecutive months of structured, active conservative medical therapy (including supervised physical therapy, NSAIDs/analgesics, and/or activity modification) unless progressive motor loss (e.g., foot drop) or cauda equina syndrome necessitates urgent surgical decompression.",
     "criterion_type": "prior_treatment",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "5d18f86cac3a53556609693b5c4e7f2875237b67e1f6b58431d0fc9d4b893efb"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -63,7 +98,14 @@
     "text": "1.4 Multilevel Limitations: Arthrodesis is limited to a maximum of two (2) contiguous vertebral motion segments unless severe adult spinal deformity / scoliosis (Cobb angle > 30 degrees) is documented by standing full-spine radiographs.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "34a0684c0b607d83338c11ffb02dd0a351c83772104876f2dcfee5b3299cebd8"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -74,7 +116,14 @@
     "text": "1.5 Diagnostic Imaging: Advanced imaging (MRI or CT myelogram) performed within the preceding 12 months confirming nerve root or thecal sac compression corresponding to the patient's neurological symptoms.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "25f1a59c57a8bbdc2458b699d796f510479ca1af1cf1076c33608112e31f0708"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -85,7 +134,14 @@
     "text": "Lumbar fusion is considered investigational, experimental, or not medically necessary for:",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "520bfbf4cda7da3eee060c788af399d30b174a2c5e8fd10c0bceac70e42afb4e"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -96,7 +152,14 @@
     "text": "2.1 Uncomplicated chronic axial low back pain without radiographic instability, facet arthropathy alone, or degenerative disc disease without neural compromise.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "25c8754c89c232e000dce1a7d1149300c5a77c7e7ec261ae75f1d4cca0aea5a4"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -107,7 +170,14 @@
     "text": "2.2 Initial surgical treatment without completion and documentation of the prerequisite 6-month conservative trial.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "b5eee892f87f79947d55692db5328a30b457dc7223fe2dcb0dcd0c2ec46db230"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -118,7 +188,14 @@
     "text": "2.3 Active systemic or localized spinal infection (e.g., discitis, osteomyelitis) or untreated active substance abuse.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "5a0117aa2fff23bdb5538526600f5cf62ebe65d57db7f13793c8477dfb014da2"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -129,7 +206,14 @@
     "text": "Prior authorization requests must include:",
     "criterion_type": "documentation",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "cdde0cf22ed713d6021844eb3a488e6aa0897719644c0d7f763afb14754b8c24"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -140,7 +224,14 @@
     "text": "3.1 Comprehensive neuro-orthopedic physical examination notes dated within 60 days of submission.",
     "criterion_type": "documentation",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "aee03bd141f8291299a60ebe19f41983d37d76d5232c9de8c45f38ffdb238adb"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -151,7 +242,14 @@
     "text": "3.2 Official radiologist report and imaging dates for dynamic lumbar flexion/extension radiographs and lumbar spine MRI/CT.",
     "criterion_type": "documentation",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "6bedde75eddccf182d56e86455fc4865cf445fe15589b32bd66ea4f45210d8ef"
   },
   {
     "policy_id": "POL_001_CMS_L34330",
@@ -162,7 +260,14 @@
     "text": "3.3 Physical therapy progress notes documenting dates, exercise modalities, duration, and patient response/failure over the minimum 6-month period.",
     "criterion_type": "documentation",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_001_CMS_L34330",
+    "procedure_codes": [],
+    "chunk_hash": "96e5d7776aa341e4d6d796f7898def9c59b3b8ea2e639d5ee5397b32e7758cb4"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -173,7 +278,14 @@
     "text": "AETNA CLINICAL POLICY BULLETIN\nNumber: 0016\nTitle: Back Pain - Invasive Procedures and Lumbar Fusion\nEffective Date: 03/01/2024",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "0d7fbb615ba6774f68b221d93e6ac5286d84851e80ba4152da245742f3ccbac4"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -184,7 +296,14 @@
     "text": "Aetna considers single-level or two-level lumbar spinal fusion medically necessary when the member meets ANY of the following specific clinical indications (A, B, or C) AND satisfies general prerequisite requirements (Section 2):",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "c52bfd0a1ce511668687694134dbc911a0d662db6efb75c42dd994c8792622f8"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -195,7 +314,14 @@
     "text": "A. Spondylolisthesis: Documented degenerative spondylolisthesis (Meyerding Grade I or II) associated with symptomatic spinal stenosis, persistent neurogenic claudication, or radiculopathy.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "3b759d89f400d47c4aafba37d0590203920393be51cb3f292c7d9933ebf902f1"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -206,7 +332,14 @@
     "text": "B. Post-Laminectomy Instability: Documented iatrogenic instability following previous wide decompressive laminectomy (> 50% facetectomy).",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "7c95b3faae1f6cb88cff1f86ca5c2941f81483ca366ca980bcdf67a523d4232c"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -217,7 +350,14 @@
     "text": "C. Lumbar Pseudarthrosis: Radiographically confirmed failure of prior fusion at the same motion segment at least 12 months after previous surgery.",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "22cd40bb0022b6a107db0f5f24d7940e7106fed46d0e8e6f9c579558a868f774"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -228,7 +368,14 @@
     "text": "2.1 Member must have failed a minimum of 3 consecutive months of physician-directed conservative management including structured physical therapy, anti-inflammatory medications, and/or epidural steroid injections within the last 12 months.",
     "criterion_type": "prior_treatment",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "8497507684d9b36dc2609afa79819766838b58e099cea1197d288bb2cf8cb031"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -239,7 +386,14 @@
     "text": "2.2 Advanced imaging (MRI or CT) within the past 12 months demonstrating significant nerve root compromise or canal stenosis correlating with clinical symptoms.",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "80413ae7e0780d59e63937f7dcff6e9460c87143a197412740a934010de483c5"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -250,7 +404,14 @@
     "text": "2.3 Cessation of nicotine products / active smoking cessation counseling documented for at least 6 weeks prior to elective fusion.",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "c0448b8a892003039fb7c9fbb1067d71ae5fa60643f46ade12c14a3a6444fcd7"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -261,7 +422,14 @@
     "text": "Aetna considers lumbar fusion experimental and investigational for:",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "7cba79898109dbe51a1a06032056217c41e045386d35bc59a5f48f29fe314ee3"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -272,7 +440,14 @@
     "text": "3.1 Isolated annular tears, disc herniations without instability, or isolated discogenic back pain without spondylolisthesis.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "d14b9c618dd7d7ef9597975651a1a70fdfb3f8344f75e9b2ecb1df23304dd528"
   },
   {
     "policy_id": "POL_002_AETNA_CPB0016",
@@ -283,7 +458,14 @@
     "text": "3.2 Lumbar fusion exceeding two vertebral levels for degenerative disc disease without spinal deformity.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_002_AETNA_CPB0016",
+    "procedure_codes": [],
+    "chunk_hash": "d6cf00595a902072c7edf7147ceab4ecdf0fcb3d7d7de008ca4faa2b2491ca24"
   },
   {
     "policy_id": "POL_003_CIGNA_0132",
@@ -294,7 +476,14 @@
     "text": "CIGNA MEDICAL COVERAGE POLICY\nPolicy Number: 0132\nTitle: Lumbar Spine Surgery: Arthrodesis and Decompression\nEffective Date: 02/15/2024",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_003_CIGNA_0132",
+    "procedure_codes": [],
+    "chunk_hash": "9950aa738dec2c467c13c17d5a454c2bb60e7442e2ea61ba23d1db1ad0fb8439"
   },
   {
     "policy_id": "POL_003_CIGNA_0132",
@@ -305,7 +494,14 @@
     "text": "Cigna covers lumbar spine arthrodesis as medically necessary when ALL of the following criteria are satisfied:",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_003_CIGNA_0132",
+    "procedure_codes": [],
+    "chunk_hash": "07a63ee7a38bbd580be47d537cc85fc69b6cf42946dcb773bc0cdba34876bba4"
   },
   {
     "policy_id": "POL_003_CIGNA_0132",
@@ -316,7 +512,14 @@
     "text": "1.1 Clinical Symptoms: Intractable radicular pain or neurogenic claudication causing severe functional disability (e.g., Oswestry Disability Index score >= 40% or equivalent functional scale).",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_003_CIGNA_0132",
+    "procedure_codes": [],
+    "chunk_hash": "1ca1967584b5136f902977e5941b735cae8478c66f320e9f1711796cf48c0f77"
   },
   {
     "policy_id": "POL_003_CIGNA_0132",
@@ -327,7 +530,14 @@
     "text": "1.2 Radiographic Pathology: Flexion/extension dynamic X-rays demonstrating >= 4 mm vertebral translation or >= 10 degrees angulation, OR MRI/CT confirming spinal canal or neuroforaminal stenosis correlating with physical exam.",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_003_CIGNA_0132",
+    "procedure_codes": [],
+    "chunk_hash": "0d6fd702718cc1c7aa30a9cbbd0e35b62cecceeec173fabd8943bd5177c54382"
   },
   {
     "policy_id": "POL_003_CIGNA_0132",
@@ -338,7 +548,14 @@
     "text": "1.3 Conservative Treatment: Documentation of at least six (6) weeks of active conservative therapy under supervision of a licensed physical therapist within the prior 6 months, plus pharmacological treatment.\nException: Progressive, severe neurological deficit (e.g., motor weakness grade <= 3/5, cauda equina syndrome) waives the conservative trial.",
     "criterion_type": "prior_treatment",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_003_CIGNA_0132",
+    "procedure_codes": [],
+    "chunk_hash": "17e29e3d3d60f4dc90cc47614885817bbb79bfdf5e151b8fd2f749146b7d28c8"
   },
   {
     "policy_id": "POL_003_CIGNA_0132",
@@ -349,7 +566,14 @@
     "text": "1.4 Bone Quality Assessment: In individuals >= 65 years or high fracture risk, DEXA scan within 12 months with T-score >= -2.5 (or documented active treatment for osteoporosis).",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_003_CIGNA_0132",
+    "procedure_codes": [],
+    "chunk_hash": "c5f8f44afcb9b3cc65bc5f3cd9ffebb82a39173466a55056d9e7053df074995a"
   },
   {
     "policy_id": "POL_003_CIGNA_0132",
@@ -360,7 +584,14 @@
     "text": "Cigna does NOT cover lumbar fusion for:",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_003_CIGNA_0132",
+    "procedure_codes": [],
+    "chunk_hash": "b41ea0571440a63ecc952e1a93fd2686ceb21b44dbd6c8e9141fe47f311e872e"
   },
   {
     "policy_id": "POL_003_CIGNA_0132",
@@ -371,7 +602,14 @@
     "text": "2.1 Primary treatment of nonspecific low back pain without radiographic instability or stenosis.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_003_CIGNA_0132",
+    "procedure_codes": [],
+    "chunk_hash": "c32b7686b6264c7e091ffd581e5843791ea94c2b0ba5c93ffe3644123de2ab89"
   },
   {
     "policy_id": "POL_003_CIGNA_0132",
@@ -382,7 +620,14 @@
     "text": "2.2 Concomitant anterior and posterior circumferential fusion when single approach achieves adequate stability, unless high-grade deformity is present.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_003_CIGNA_0132",
+    "procedure_codes": [],
+    "chunk_hash": "c4cc7e37e0739e0fa8bb626c7ae9e2e3f8b72f73582c7724603974630c5e54d1"
   },
   {
     "policy_id": "POL_004_UHC_CDG033",
@@ -393,7 +638,14 @@
     "text": "UNITEDHEALTHCARE COMMERCIAL MEDICAL POLICY\nPolicy Title: Lumbar Spine Fusion\nPolicy Number: CDG.033.42\nEffective Date: 04/01/2024",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_004_UHC_CDG033",
+    "procedure_codes": [],
+    "chunk_hash": "25b049df16f770b08862bffb2fee0cb02253da2aec11134070e8a7e3c8f10116"
   },
   {
     "policy_id": "POL_004_UHC_CDG033",
@@ -404,7 +656,14 @@
     "text": "UnitedHealthcare covers lumbar spine fusion when criteria 1.1, 1.2, and 1.3 are met:",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_004_UHC_CDG033",
+    "procedure_codes": [],
+    "chunk_hash": "8596380fc095061c0ab5b0bfa40a5f743f96e4284a53c3ac3704577e3fac554a"
   },
   {
     "policy_id": "POL_004_UHC_CDG033",
@@ -415,7 +674,14 @@
     "text": "1.1 Pathology: Spondylolisthesis Grade I or II with documented chronic radiculopathy; OR dynamic segmental instability (>= 3mm translational movement); OR severe foraminal stenosis with failed prior decompression.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_004_UHC_CDG033",
+    "procedure_codes": [],
+    "chunk_hash": "af9fa79bad46254e45b19342fac154768d4d463a44a781a0ea6388709a256f76"
   },
   {
     "policy_id": "POL_004_UHC_CDG033",
@@ -426,7 +692,14 @@
     "text": "1.2 Conservative Therapy: Documented failure of at least 3 months of multimodal conservative management within the last 12 months, including:\n  a. Physical therapy (minimum 6 visits); AND\n  b. Pharmacotherapy (NSAIDs, muscle relaxants, or neuromodulators); AND\n  c. Activity modification.",
     "criterion_type": "prior_treatment",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_004_UHC_CDG033",
+    "procedure_codes": [],
+    "chunk_hash": "d8765f960c4761602e74bfa8bf48b8fc36e5cf929a0237f382eda5e6a72da7e8"
   },
   {
     "policy_id": "POL_004_UHC_CDG033",
@@ -437,7 +710,14 @@
     "text": "1.3 Imaging Confirmation: MRI, CT, or myelogram within 12 months documenting stenosis or disc space collapse concordant with symptomatic dermatome/myotome.",
     "criterion_type": "medical_necessity",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_004_UHC_CDG033",
+    "procedure_codes": [],
+    "chunk_hash": "3679b07f7ceb12fe652972ba8893eb9b6df771fde627f5eedf445c2562e5d493"
   },
   {
     "policy_id": "POL_004_UHC_CDG033",
@@ -448,7 +728,14 @@
     "text": "2.1 Chronic axial back pain in the absence of neurological compromise or structural instability.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_004_UHC_CDG033",
+    "procedure_codes": [],
+    "chunk_hash": "47a23e4c04fb98cfab6dc2f229b6534c4dd49e8b4f73a376c6d3a218c00740ce"
   },
   {
     "policy_id": "POL_004_UHC_CDG033",
@@ -459,7 +746,14 @@
     "text": "2.2 Non-fusion procedures (e.g., interspinous distraction devices) billed in conjunction with arthrodesis unless specifically indicated.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_004_UHC_CDG033",
+    "procedure_codes": [],
+    "chunk_hash": "07cfbb6a18b506f9bde0a8655a02cf9e9c1f8e9d08fb899dc1da9c713a788e64"
   },
   {
     "policy_id": "POL_005_CMS_NCD150_9",
@@ -470,7 +764,14 @@
     "text": "CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS)\nNATIONAL COVERAGE DETERMINATION (NCD)\nTitle: Total Knee Arthroplasty (TKA)\nNCD ID: 150.9\nEffective Date: 01/01/2024",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_005_CMS_NCD150_9",
+    "procedure_codes": [],
+    "chunk_hash": "e863cb0238ab4dc5796617888003e8db2acbe12310f44db9dcfaa254f0e72bbf"
   },
   {
     "policy_id": "POL_005_CMS_NCD150_9",
@@ -481,7 +782,14 @@
     "text": "Total Knee Arthroplasty (CPT 27447) is covered for Medicare beneficiaries when ALL of the following conditions are met:",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_005_CMS_NCD150_9",
+    "procedure_codes": [],
+    "chunk_hash": "70e46c50029e6d291c86ad50196b528781d35debf125f88c01572682a3f2dd6d"
   },
   {
     "policy_id": "POL_005_CMS_NCD150_9",
@@ -492,7 +800,14 @@
     "text": "1.1 Diagnosis: Advanced osteoarthritis (Kellgren-Lawrence Grade 3 or 4), rheumatoid arthritis, or post-traumatic arthritis of the knee.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_005_CMS_NCD150_9",
+    "procedure_codes": [],
+    "chunk_hash": "ab7e4782cd1c18d7d9c328c276c4ff0c701dcb6fb1b6771b3d524c1166c020ad"
   },
   {
     "policy_id": "POL_005_CMS_NCD150_9",
@@ -503,7 +818,14 @@
     "text": "1.2 Radiographic Evidence: Weight-bearing plain radiographs within the past 12 months demonstrating severe joint space narrowing, subchondral sclerosis, osteophytes, or bone-on-bone contact.",
     "criterion_type": "medical_necessity",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_005_CMS_NCD150_9",
+    "procedure_codes": [],
+    "chunk_hash": "b8dc285e7f752154c34e607838d6637ffdd7ae334c23626c7b291b328d2b1bdd"
   },
   {
     "policy_id": "POL_005_CMS_NCD150_9",
@@ -514,7 +836,14 @@
     "text": "1.3 Functional Impairment: Severe, persistent pain that significantly limits activities of daily living (ADLs) such as walking, stair climbing, or standing for >= 15 minutes.",
     "criterion_type": "medical_necessity",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_005_CMS_NCD150_9",
+    "procedure_codes": [],
+    "chunk_hash": "ee8c91acc1796a58d9d57a974b8afeb7462f2b94cc4f430a678a0245533b84da"
   },
   {
     "policy_id": "POL_005_CMS_NCD150_9",
@@ -525,7 +854,14 @@
     "text": "1.4 Conservative Management: Failure of at least 3 months of non-surgical management within the past year, consisting of at least TWO of the following:\n  - Supervised physical therapy / home exercise program\n  - Oral analgesics / NSAIDs / acetaminophen\n  - Intra-articular corticosteroid or viscosupplementation injections\n  - Weight loss counseling (if BMI >= 30)\n  - Use of supportive assistive device (cane, walker, brace)",
     "criterion_type": "prior_treatment",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_005_CMS_NCD150_9",
+    "procedure_codes": [],
+    "chunk_hash": "2b46a627a4221fb7e2c7bb523e690ca0ff116bd2cf16931b80e95e17ecc20e4a"
   },
   {
     "policy_id": "POL_005_CMS_NCD150_9",
@@ -536,7 +872,14 @@
     "text": "TKA is not covered in the presence of:",
     "criterion_type": "contraindication",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_005_CMS_NCD150_9",
+    "procedure_codes": [],
+    "chunk_hash": "c2403dd7dff9d9998105ff16b803212a804ceffa122a1389868b44310c6f2d60"
   },
   {
     "policy_id": "POL_005_CMS_NCD150_9",
@@ -547,7 +890,14 @@
     "text": "2.1 Active local knee joint or active systemic infection.",
     "criterion_type": "contraindication",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_005_CMS_NCD150_9",
+    "procedure_codes": [],
+    "chunk_hash": "d1dc1c6bf375bd27be8e00f8cf6824f5db3381d73f7f5339732e6f06ad2b915c"
   },
   {
     "policy_id": "POL_005_CMS_NCD150_9",
@@ -558,7 +908,14 @@
     "text": "2.2 Loss of musculature or vascular insufficiency compromising extremity viability.",
     "criterion_type": "contraindication",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_005_CMS_NCD150_9",
+    "procedure_codes": [],
+    "chunk_hash": "05b474f5b7405565401c152467d2599a5bce59e979c7df29867a105a9f9b47e3"
   },
   {
     "policy_id": "POL_006_CIGNA_0268",
@@ -569,7 +926,14 @@
     "text": "CIGNA MEDICAL COVERAGE POLICY\nNumber: 0268\nTitle: Total Knee Arthroplasty (TKA)\nEffective Date: 03/01/2024",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_006_CIGNA_0268",
+    "procedure_codes": [],
+    "chunk_hash": "64201d3d54ab00df28aac4a68fc2431ca2980f21da332589711aa5db1aa5b6b7"
   },
   {
     "policy_id": "POL_006_CIGNA_0268",
@@ -580,7 +944,14 @@
     "text": "Cigna covers unicompartmental or total knee arthroplasty (CPT 27447) as medically necessary when ALL of the following criteria are satisfied:",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_006_CIGNA_0268",
+    "procedure_codes": [],
+    "chunk_hash": "76e5c683e7ae51b74f840919dd69413b7f3c2475d7e86054db32f1eaf62816f3"
   },
   {
     "policy_id": "POL_006_CIGNA_0268",
@@ -591,7 +962,14 @@
     "text": "1.1 Severe joint disease confirmed by standing weight-bearing X-rays showing Kellgren-Lawrence Grade III or IV joint space narrowing.",
     "criterion_type": "medical_necessity",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_006_CIGNA_0268",
+    "procedure_codes": [],
+    "chunk_hash": "2268c7ab7c8c3863e15017da747af0134bf15eb6081d1e074427146338b612ca"
   },
   {
     "policy_id": "POL_006_CIGNA_0268",
@@ -602,7 +980,14 @@
     "text": "1.2 Chronic knee pain resulting in substantial functional limitation not responsive to non-operative treatment.",
     "criterion_type": "medical_necessity",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_006_CIGNA_0268",
+    "procedure_codes": [],
+    "chunk_hash": "cc49f00c51bd11a45b8b9571c779c2c6d123020000c16ebe7510a6d9b9c03544"
   },
   {
     "policy_id": "POL_006_CIGNA_0268",
@@ -613,7 +998,14 @@
     "text": "1.3 Completion of at least 12 weeks of active conservative therapy within the prior 12 months, including:\n  - Minimum of 6 physical therapy sessions\n  - Trial of oral pharmacotherapy (NSAIDs, unless contraindicated)\n  - At least one intra-articular injection (corticosteroid) unless refused or contraindicated.",
     "criterion_type": "contraindication",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_006_CIGNA_0268",
+    "procedure_codes": [],
+    "chunk_hash": "6f5a836684be7c22ec4405fcd4a12102d949ba20a9dc6c2debbbc471a803ed39"
   },
   {
     "policy_id": "POL_006_CIGNA_0268",
@@ -624,7 +1016,14 @@
     "text": "1.4 BMI Optimization: If BMI >= 40, documented evaluation of perioperative surgical risk or structured weight management program.",
     "criterion_type": "medical_necessity",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_006_CIGNA_0268",
+    "procedure_codes": [],
+    "chunk_hash": "6f713988c18962a2190995efea70a58f06af3d7cd99fdcb3ad7174901ffb5055"
   },
   {
     "policy_id": "POL_006_CIGNA_0268",
@@ -635,7 +1034,14 @@
     "text": "- Physician clinical encounter notes within 90 days.\n- Radiologist interpretation report of weight-bearing knee X-rays.\n- Physical therapy treatment log with attendance dates.",
     "criterion_type": "documentation",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf"
+    "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CIGNA",
+    "title": "POL_006_CIGNA_0268",
+    "procedure_codes": [],
+    "chunk_hash": "0f266e769a0e50f653084d183d162162d5628165750374dda37597662472bfb0"
   },
   {
     "policy_id": "POL_007_AETNA_CPB0315",
@@ -646,7 +1052,14 @@
     "text": "AETNA CLINICAL POLICY BULLETIN\nNumber: 0315\nTitle: Adalimumab (Humira)\nEffective Date: 02/01/2024",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_007_AETNA_CPB0315",
+    "procedure_codes": [],
+    "chunk_hash": "41c1079ecb186703fcd70784ea9de36c9ce14fe4410f5bcf782f8409244186db"
   },
   {
     "policy_id": "POL_007_AETNA_CPB0315",
@@ -657,7 +1070,14 @@
     "text": "Aetna considers adalimumab (Humira, HCPCS J0135) medically necessary for members meeting disease-specific criteria:",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_007_AETNA_CPB0315",
+    "procedure_codes": [],
+    "chunk_hash": "0bc82c3deec2aee77db438315880cd8c4edaadd118d53fff56e4d359311fadb4"
   },
   {
     "policy_id": "POL_007_AETNA_CPB0315",
@@ -668,7 +1088,14 @@
     "text": "A. Rheumatoid Arthritis (RA):",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_007_AETNA_CPB0315",
+    "procedure_codes": [],
+    "chunk_hash": "80df523798b99a187e4b23483e0215aa99d8eb6f5cbac3b18922b28f2ad6797e"
   },
   {
     "policy_id": "POL_007_AETNA_CPB0315",
@@ -679,7 +1106,14 @@
     "text": "B. Crohn's Disease (CD):",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_007_AETNA_CPB0315",
+    "procedure_codes": [],
+    "chunk_hash": "74dd323e1b3e0aeb10e932ab8138d15da76cbb890ad60d9ce52d250152fede44"
   },
   {
     "policy_id": "POL_007_AETNA_CPB0315",
@@ -690,7 +1124,14 @@
     "text": "2.1 Concurrent use with other biologic DMARDs or targeted synthetic DMARDs (e.g., Janus kinase inhibitors).",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_007_AETNA_CPB0315",
+    "procedure_codes": [],
+    "chunk_hash": "844b41f281a89c7d52e4ecc9c08e7c6b4927e14d75f5817ff2f1c5eb30789732"
   },
   {
     "policy_id": "POL_007_AETNA_CPB0315",
@@ -701,7 +1142,14 @@
     "text": "2.2 Active serious systemic infection or untreated latent/active tuberculosis.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html"
+    "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "AETNA",
+    "title": "POL_007_AETNA_CPB0315",
+    "procedure_codes": [],
+    "chunk_hash": "12ec037ccdecb9ce3deebb063d5223c84590b0f5c3ae11db6c164d8c2f6a24bc"
   },
   {
     "policy_id": "POL_008_UHC_CDG061",
@@ -712,7 +1160,14 @@
     "text": "UNITEDHEALTHCARE COMMERCIAL MEDICAL POLICY\nTitle: Infliximab (Remicade and Biosimilars)\nPolicy Number: CDG.061.27\nEffective Date: 03/01/2024",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_008_UHC_CDG061",
+    "procedure_codes": [],
+    "chunk_hash": "6b40209bb25cd650cd58ae440cdda6e0e6495086ce289976f60624731a89f752"
   },
   {
     "policy_id": "POL_008_UHC_CDG061",
@@ -723,7 +1178,14 @@
     "text": "Infliximab (HCPCS J1745) is covered for moderate-to-severe Crohn's Disease or Ulcerative Colitis when ALL criteria are documented:",
     "criterion_type": "procedure",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_008_UHC_CDG061",
+    "procedure_codes": [],
+    "chunk_hash": "393e16b8aabc36585499c8ff43d50a491dd2e3974297d672c08448cbeeb356bd"
   },
   {
     "policy_id": "POL_008_UHC_CDG061",
@@ -734,7 +1196,14 @@
     "text": "1.1 Diagnosis confirmed by endoscopic, radiographic, or histopathologic evidence.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_008_UHC_CDG061",
+    "procedure_codes": [],
+    "chunk_hash": "79b5fb2c4292329ed99d4458f3761b4ecb3abf6ea76c6355c1123872a44a79d3"
   },
   {
     "policy_id": "POL_008_UHC_CDG061",
@@ -745,7 +1214,14 @@
     "text": "1.2 Member has experienced failure, contraindication, or intolerable side effects to at least an 8-week trial of conventional immunomodulator therapy (azathioprine, 6-MP, or methotrexate) OR systemic corticosteroid therapy.",
     "criterion_type": "prior_treatment",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_008_UHC_CDG061",
+    "procedure_codes": [],
+    "chunk_hash": "99c4e0050f34d6b735e4702724ce6714c397bffe99460557fbfd13271332b4d1"
   },
   {
     "policy_id": "POL_008_UHC_CDG061",
@@ -756,7 +1232,14 @@
     "text": "1.3 Documented negative screening for latent tuberculosis (TB skin test or IGRA) within the last 12 months.",
     "criterion_type": "medical_necessity",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_008_UHC_CDG061",
+    "procedure_codes": [],
+    "chunk_hash": "4b796757a5d6b274e80d7ae6056053a7236d286cd9f4bb5f2b8a93a5ae0c0eda"
   },
   {
     "policy_id": "POL_008_UHC_CDG061",
@@ -767,7 +1250,14 @@
     "text": "1.4 Prescribed dose does not exceed 5 mg/kg at weeks 0, 2, 6, and every 8 weeks thereafter (or 10 mg/kg for refractory Crohn's).",
     "criterion_type": "medical_necessity",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_008_UHC_CDG061",
+    "procedure_codes": [],
+    "chunk_hash": "11b6bc3e647e71666ae3b7af536079c45e56aa999d494677565c32bf83d22724"
   },
   {
     "policy_id": "POL_008_UHC_CDG061",
@@ -778,7 +1268,14 @@
     "text": "UnitedHealthcare requires step therapy through preferred infliximab biosimilars (e.g., Inflectra / Renflexis) prior to reference Remicade unless clinical justification is provided.",
     "criterion_type": "prior_treatment",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_008_UHC_CDG061",
+    "procedure_codes": [],
+    "chunk_hash": "297bd740d1a4d489bf445e3056c04072e4448679155086a9f59e9c19b2d2d409"
   },
   {
     "policy_id": "POL_009_CMS_LCD33822",
@@ -789,7 +1286,14 @@
     "text": "CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS)\nDME MAC LOCAL COVERAGE DETERMINATION\nTitle: Glucose Monitors (Continuous Glucose Monitors - CGM)\nLCD ID: L33822\nEffective Date: 01/01/2024",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_009_CMS_LCD33822",
+    "procedure_codes": [],
+    "chunk_hash": "78690e8dccfc936e1ace7df0ccdb4e089f0f0ff0f0a50e47168a9529a2132bd3"
   },
   {
     "policy_id": "POL_009_CMS_LCD33822",
@@ -800,7 +1304,14 @@
     "text": "A therapeutic Continuous Glucose Monitor (CGM; HCPCS K0553, K0554) and related supplies are covered when ALL of the following criteria (1.1 - 1.4) are met:",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_009_CMS_LCD33822",
+    "procedure_codes": [],
+    "chunk_hash": "9b884336264ee19eb505fc2f656ea4bd5486f02b16941974e3822b180a04b5a5"
   },
   {
     "policy_id": "POL_009_CMS_LCD33822",
@@ -811,7 +1322,14 @@
     "text": "1.1 The beneficiary has a documented diagnosis of diabetes mellitus (Type 1 or Type 2).",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_009_CMS_LCD33822",
+    "procedure_codes": [],
+    "chunk_hash": "91004ee1d8a88cad1b480e856696c0c2ec5ee0a3e3de5319309b45577a36bec9"
   },
   {
     "policy_id": "POL_009_CMS_LCD33822",
@@ -822,7 +1340,14 @@
     "text": "1.2 The beneficiary is being treated with insulin (either multiple daily injections >= 3 times/day OR continuous subcutaneous insulin infusion pump), OR has a documented history of problematic hypoglycemia (recurrent Level 2 hypoglycemia < 54 mg/dL or Level 3 severe event).",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_009_CMS_LCD33822",
+    "procedure_codes": [],
+    "chunk_hash": "7a1d0f5a6769caba2cbfe08b395307670437fde850c3b5b09c3f335ac9932c11"
   },
   {
     "policy_id": "POL_009_CMS_LCD33822",
@@ -833,7 +1358,14 @@
     "text": "1.3 The treating practitioner has concluded that the beneficiary or caregiver has been trained to use the device safely.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_009_CMS_LCD33822",
+    "procedure_codes": [],
+    "chunk_hash": "cc21ca1196534b0101a5e133d84bd38dc70e9f481b947f16cc277614b34fd6b2"
   },
   {
     "policy_id": "POL_009_CMS_LCD33822",
@@ -844,7 +1376,14 @@
     "text": "1.4 The beneficiary has had an in-person or telehealth visit with the treating practitioner within 6 months prior to ordering the CGM.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_009_CMS_LCD33822",
+    "procedure_codes": [],
+    "chunk_hash": "b8d6e7e01640e61299f08a6652ffcf4a29ac182c5c97df7c81e525bd2fa6cac4"
   },
   {
     "policy_id": "POL_009_CMS_LCD33822",
@@ -855,7 +1394,14 @@
     "text": "- Medical record must contain chart notes indicating insulin dosing regimen.\n- Blood glucose testing frequency logs or clinical narrative describing hypoglycemia episodes.",
     "criterion_type": "documentation",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_009_CMS_LCD33822",
+    "procedure_codes": [],
+    "chunk_hash": "a0a37faac365c2455a01fe75776706997b23c1161e24185c6d4ba1c24922fe6b"
   },
   {
     "policy_id": "POL_010_CMS_LCD35450",
@@ -866,7 +1412,14 @@
     "text": "CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS)\nLOCAL COVERAGE DETERMINATION\nTitle: Magnetic Resonance Imaging (MRI) of the Lumbar Spine\nLCD ID: L35450\nEffective Date: 01/01/2024",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_010_CMS_LCD35450",
+    "procedure_codes": [],
+    "chunk_hash": "b30aa424967f8cfaec3ada240e1d5476f58a997a433bca17cddb6a08089d99cc"
   },
   {
     "policy_id": "POL_010_CMS_LCD35450",
@@ -877,7 +1430,14 @@
     "text": "MRI of the lumbar spine (CPT 72148) is covered when AT LEAST ONE of the following clinical conditions (A, B, or C) is met:",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_010_CMS_LCD35450",
+    "procedure_codes": [],
+    "chunk_hash": "3cb756ca314dec9fcbe69674f88189138636626fa8940ce95c057d0a7f5ccc73"
   },
   {
     "policy_id": "POL_010_CMS_LCD35450",
@@ -888,7 +1448,14 @@
     "text": "A. Radiculopathy with Conservative Therapy:",
     "criterion_type": "prior_treatment",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_010_CMS_LCD35450",
+    "procedure_codes": [],
+    "chunk_hash": "a51790cb983d206cddebc44fb9be95d7b468d1d11cff660578adb46fe19e3958"
   },
   {
     "policy_id": "POL_010_CMS_LCD35450",
@@ -899,7 +1466,14 @@
     "text": "B. Red Flag Indicators (Immediate MRI Covered without Conservative Trial):",
     "criterion_type": "prior_treatment",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_010_CMS_LCD35450",
+    "procedure_codes": [],
+    "chunk_hash": "5df69631f47781735bed4215e6bbe3d76a0616436b87b7d58bbaf5070aeb0eab"
   },
   {
     "policy_id": "POL_010_CMS_LCD35450",
@@ -910,7 +1484,14 @@
     "text": "C. Pre-surgical or Pre-procedural Evaluation:\nPlanned epidural steroid injection or surgical decompression where prior imaging is outdated (> 12 months).",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_010_CMS_LCD35450",
+    "procedure_codes": [],
+    "chunk_hash": "4530f9d9b46f735e39106e12307b654353c5556afc00b669a950cb9af96e05a8"
   },
   {
     "policy_id": "POL_010_CMS_LCD35450",
@@ -921,7 +1502,14 @@
     "text": "Routine imaging for acute uncomplicated low back pain (< 6 weeks duration) without red flag symptoms is NOT medically necessary.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450"
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "CMS",
+    "title": "POL_010_CMS_LCD35450",
+    "procedure_codes": [],
+    "chunk_hash": "bb774a8dc59f292f0e992ccde050637b8c54ea3dd7f18a5480007d08d16b3013"
   },
   {
     "policy_id": "POL_011_UHC_CDG022",
@@ -932,7 +1520,14 @@
     "text": "UNITEDHEALTHCARE COMMERCIAL MEDICAL POLICY\nTitle: Bariatric Surgery\nPolicy Number: CDG.022.38\nEffective Date: 02/01/2024",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_011_UHC_CDG022",
+    "procedure_codes": [],
+    "chunk_hash": "c25e39c43ad695fe26fb2099e512bb30a9dd78caf5fc15fe919e44c4cb4eee98"
   },
   {
     "policy_id": "POL_011_UHC_CDG022",
@@ -943,7 +1538,14 @@
     "text": "Bariatric surgical procedures (CPT 43644 - Roux-en-Y, CPT 43775 - Sleeve Gastrectomy) are covered when ALL of the following criteria (1.1 - 1.5) are satisfied:",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_011_UHC_CDG022",
+    "procedure_codes": [],
+    "chunk_hash": "77e280c014adc08fa11e97f175de6cca6b633be94bd4e0b541a9dff84a381543"
   },
   {
     "policy_id": "POL_011_UHC_CDG022",
@@ -954,7 +1556,14 @@
     "text": "1.1 Age: Member is >= 18 years of age (or post-pubertal adolescent meeting ASMBS pediatric criteria).",
     "criterion_type": "age_requirement",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_011_UHC_CDG022",
+    "procedure_codes": [],
+    "chunk_hash": "d1547a6196c8bb48255fa87e4dec70676db4e6f66d337a9072faa325e7a80fe0"
   },
   {
     "policy_id": "POL_011_UHC_CDG022",
@@ -965,7 +1574,14 @@
     "text": "1.2 BMI Criteria:\n  - Body Mass Index (BMI) >= 40 kg/m2; OR\n  - BMI >= 35.0 to 39.9 kg/m2 with at least one severe obesity-related comorbid condition (Type 2 diabetes, severe obstructive sleep apnea on CPAP, hypertension, non-alcoholic steatohepatitis).",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_011_UHC_CDG022",
+    "procedure_codes": [],
+    "chunk_hash": "a10a5bf9dcc22bb87313147d3097a22502404a9b39050ccfcc83d760f378a04b"
   },
   {
     "policy_id": "POL_011_UHC_CDG022",
@@ -976,7 +1592,14 @@
     "text": "1.3 Multidisciplinary Medical Weight Loss Trial: Documentation of participation in a structured physician-supervised weight loss program for at least 3 consecutive months within the prior 24 months.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_011_UHC_CDG022",
+    "procedure_codes": [],
+    "chunk_hash": "0a9b4ca951604c199cf1c4b8a614d682185a6148d0f22bc77c74f533a87b2e9b"
   },
   {
     "policy_id": "POL_011_UHC_CDG022",
@@ -987,7 +1610,14 @@
     "text": "1.4 Psychological Evaluation: Mental health clearance by a licensed psychologist/psychiatrist within 12 months confirming absence of unmanaged psychiatric illness or active substance dependency.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_011_UHC_CDG022",
+    "procedure_codes": [],
+    "chunk_hash": "41484a4f6284adf9ce32d5b52e81fc7c98e28ec7bfc4d98eec444769f72de691"
   },
   {
     "policy_id": "POL_011_UHC_CDG022",
@@ -998,7 +1628,14 @@
     "text": "1.5 Nutritional Assessment: Evaluation by a registered dietitian documented within 6 months.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "UHC",
+    "title": "POL_011_UHC_CDG022",
+    "procedure_codes": [],
+    "chunk_hash": "5915bc1c83b62f9a76af09f021f0c8f78507e98a06eee11ca93b752623cd0e45"
   },
   {
     "policy_id": "POL_012_HUMANA_MCP114",
@@ -1009,7 +1646,14 @@
     "text": "HUMANA MEDICAL COVERAGE POLICY\nTitle: Hyperbaric Oxygen Therapy (HBOT)\nPolicy Number: MCP-114\nEffective Date: 01/15/2024",
     "criterion_type": "eligibility",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf"
+    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "HUMANA",
+    "title": "POL_012_HUMANA_MCP114",
+    "procedure_codes": [],
+    "chunk_hash": "6bb7eed1511f98bddde86fbacf39c123c6b82e5b80f86bc109a3b37963a934c6"
   },
   {
     "policy_id": "POL_012_HUMANA_MCP114",
@@ -1020,7 +1664,14 @@
     "text": "Systemic Hyperbaric Oxygen Therapy (HCPCS G0277) is considered medically necessary for Diabetic Wounds of the Lower Extremity only when ALL of the following criteria (1.1 - 1.4) are met:",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf"
+    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "HUMANA",
+    "title": "POL_012_HUMANA_MCP114",
+    "procedure_codes": [],
+    "chunk_hash": "812985df245ef4a14ac5557eda6cf3853b6c7a85bf5cd21b06265a76591138bc"
   },
   {
     "policy_id": "POL_012_HUMANA_MCP114",
@@ -1031,7 +1682,14 @@
     "text": "1.1 Diagnosis: Patient has Type 1 or Type 2 diabetes mellitus with a lower extremity ulcer classified as Wagner Grade III or higher (deep ulcer with osteitis, abscess, or bone involvement).",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf"
+    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "HUMANA",
+    "title": "POL_012_HUMANA_MCP114",
+    "procedure_codes": [],
+    "chunk_hash": "e96fcbf40347fdc150dccf87248856e4cfff06cae648daf0877685aeff9094f0"
   },
   {
     "policy_id": "POL_012_HUMANA_MCP114",
@@ -1042,7 +1700,14 @@
     "text": "1.2 Standard Wound Therapy Failure: Documented failure of at least thirty (30) continuous days of standard wound care (including surgical debridement, moist dressings, off-loading, glycemic control, and systemic antibiotics if infected).",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf"
+    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "HUMANA",
+    "title": "POL_012_HUMANA_MCP114",
+    "procedure_codes": [],
+    "chunk_hash": "6bd62d5a14607820e60495bb0031bb9cc82e55739a17e30f35c8659f8d611219"
   },
   {
     "policy_id": "POL_012_HUMANA_MCP114",
@@ -1053,7 +1718,14 @@
     "text": "1.3 Vascular Assessment: Documented evaluation of lower extremity vascular perfusion (e.g., ABI >= 0.5 or transcutaneous oxygen pressure TcPO2 >= 30 mmHg) confirming adequate arterial inflow for wound healing.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf"
+    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "HUMANA",
+    "title": "POL_012_HUMANA_MCP114",
+    "procedure_codes": [],
+    "chunk_hash": "6932919bdb758d19f2ac44625574798eb00cfe97f218c528c69b103864eb0d5a"
   },
   {
     "policy_id": "POL_012_HUMANA_MCP114",
@@ -1064,7 +1736,14 @@
     "text": "1.4 Smoking Cessation: Documented counseling on smoking cessation if patient is an active smoker.",
     "criterion_type": "diagnosis",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf"
+    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "HUMANA",
+    "title": "POL_012_HUMANA_MCP114",
+    "procedure_codes": [],
+    "chunk_hash": "3f9f63ca63e5a26b4a825c1392fce573f312709534a040625ece4a77e5ebb758"
   },
   {
     "policy_id": "POL_012_HUMANA_MCP114",
@@ -1075,7 +1754,14 @@
     "text": "HBOT is NOT covered for:",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf"
+    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "HUMANA",
+    "title": "POL_012_HUMANA_MCP114",
+    "procedure_codes": [],
+    "chunk_hash": "b086de9a2a64b834e9d8dd701f6624804869017b3e49cdc90d2479bc8c12e6fa"
   },
   {
     "policy_id": "POL_012_HUMANA_MCP114",
@@ -1086,7 +1772,14 @@
     "text": "2.1 Wagner Grade I (superficial) or Grade II (ligament/tendon without bone involvement) diabetic ulcers.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf"
+    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "HUMANA",
+    "title": "POL_012_HUMANA_MCP114",
+    "procedure_codes": [],
+    "chunk_hash": "dfd988fa3746094aefb82538ba344b428f7aeeb484fb98d5d5530cb3c062b7dc"
   },
   {
     "policy_id": "POL_012_HUMANA_MCP114",
@@ -1097,6 +1790,13 @@
     "text": "2.2 Acute decubitus pressure ulcers without osteomyelitis.",
     "criterion_type": "exclusion",
     "classification_method": "deterministic_rule_based",
-    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf"
+    "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+    "jurisdiction": "US",
+    "language": "en",
+    "effective_date": "2024-01-01",
+    "issuer": "HUMANA",
+    "title": "POL_012_HUMANA_MCP114",
+    "procedure_codes": [],
+    "chunk_hash": "5a1b89ad887b45ccf9dc7477335134c72bdff248db8b5bd39c03c183f4a3a795"
   }
 ]
