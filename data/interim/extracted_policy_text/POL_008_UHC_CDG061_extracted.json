@@ -1,0 +1,31 @@
+{
+  "policy_id": "POL_008_UHC_CDG061",
+  "payer": "UnitedHealthcare",
+  "title": "Commercial Medical Policy: Infliximab (Remicade & Biosimilars)",
+  "effective_date": "2024-03-01",
+  "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infliximab.pdf",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_id": "POL_008_UHC_CDG061_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "UNITEDHEALTHCARE COMMERCIAL MEDICAL POLICY\nTitle: Infliximab (Remicade and Biosimilars)\nPolicy Number: CDG.061.27\nEffective Date: 03/01/2024"
+    },
+    {
+      "section_id": "POL_008_UHC_CDG061_SEC_01",
+      "heading": "1. INITIAL AUTHORIZATION CRITERIA",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Infliximab (HCPCS J1745) is covered for moderate-to-severe Crohn's Disease or Ulcerative Colitis when ALL criteria are documented:\n1.1 Diagnosis confirmed by endoscopic, radiographic, or histopathologic evidence.\n1.2 Member has experienced failure, contraindication, or intolerable side effects to at least an 8-week trial of conventional immunomodulator therapy (azathioprine, 6-MP, or methotrexate) OR systemic corticosteroid therapy.\n1.3 Documented negative screening for latent tuberculosis (TB skin test or IGRA) within the last 12 months.\n1.4 Prescribed dose does not exceed 5 mg/kg at weeks 0, 2, 6, and every 8 weeks thereafter (or 10 mg/kg for refractory Crohn's)."
+    },
+    {
+      "section_id": "POL_008_UHC_CDG061_SEC_02",
+      "heading": "2. STEP THERAPY / PREFERRED BIOSIMILARS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "UnitedHealthcare requires step therapy through preferred infliximab biosimilars (e.g., Inflectra / Renflexis) prior to reference Remicade unless clinical justification is provided."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "policy_id": "POL_007_AETNA_CPB0315",
+  "payer": "Aetna / CVS Health",
+  "title": "Clinical Policy Bulletin 0315: Adalimumab (Humira)",
+  "effective_date": "2024-02-01",
+  "source_url": "https://www.aetna.com/cpb/medical/data/300_399/0315.html",
+  "total_sections": 10,
+  "sections": [
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "AETNA CLINICAL POLICY BULLETIN\nNumber: 0315\nTitle: Adalimumab (Humira)\nEffective Date: 02/01/2024"
+    },
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_01",
+      "heading": "1. INDICATIONS AND INITIAL APPROVAL CRITERIA",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Aetna considers adalimumab (Humira, HCPCS J0135) medically necessary for members meeting disease-specific criteria:\n\nA. Rheumatoid Arthritis (RA):"
+    },
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_02",
+      "heading": "1. Member is >= 18 years of age.",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_03",
+      "heading": "2. Moderate to severe active RA documented by elevated ESR/CRP, high swollen/tender joint counts (>= 6 joints).",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_04",
+      "heading": "3. Inadequate response, intolerance, or contraindication to a minimum 3-month trial of methotrexate (>= 15 mg/week) OR another conventional synthetic DMARD (sulfasalazine, leflunomide).",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_05",
+      "heading": "4. Negative latent tuberculosis screening (PPD / QuantiFERON-TB Gold) within 12 months prior to therapy initiation.",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "B. Crohn's Disease (CD):"
+    },
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_06",
+      "heading": "1. Member is >= 6 years of age with moderate to severely active Crohn's disease.",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_07",
+      "heading": "2. Inadequate response or intolerance to at least one conventional therapy (corticosteroids, azathioprine, 6-mercaptopurine, or methotrexate) for >= 8 weeks.",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_08",
+      "heading": "3. Negative baseline TB screening.",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_007_AETNA_CPB0315_SEC_09",
+      "heading": "2. CONTRAINDICATIONS & EXCLUSIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "2.1 Concurrent use with other biologic DMARDs or targeted synthetic DMARDs (e.g., Janus kinase inhibitors).\n2.2 Active serious systemic infection or untreated latent/active tuberculosis."
+    }
+  ]
+}

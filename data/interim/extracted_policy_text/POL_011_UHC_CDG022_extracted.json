@@ -1,0 +1,24 @@
+{
+  "policy_id": "POL_011_UHC_CDG022",
+  "payer": "UnitedHealthcare",
+  "title": "Commercial Medical Policy: Bariatric Surgery (CDG.022.38)",
+  "effective_date": "2024-02-01",
+  "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+  "total_sections": 2,
+  "sections": [
+    {
+      "section_id": "POL_011_UHC_CDG022_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "UNITEDHEALTHCARE COMMERCIAL MEDICAL POLICY\nTitle: Bariatric Surgery\nPolicy Number: CDG.022.38\nEffective Date: 02/01/2024"
+    },
+    {
+      "section_id": "POL_011_UHC_CDG022_SEC_01",
+      "heading": "1. COVERED INDICATIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Bariatric surgical procedures (CPT 43644 - Roux-en-Y, CPT 43775 - Sleeve Gastrectomy) are covered when ALL of the following criteria (1.1 - 1.5) are satisfied:\n1.1 Age: Member is >= 18 years of age (or post-pubertal adolescent meeting ASMBS pediatric criteria).\n1.2 BMI Criteria:\n  - Body Mass Index (BMI) >= 40 kg/m2; OR\n  - BMI >= 35.0 to 39.9 kg/m2 with at least one severe obesity-related comorbid condition (Type 2 diabetes, severe obstructive sleep apnea on CPAP, hypertension, non-alcoholic steatohepatitis).\n1.3 Multidisciplinary Medical Weight Loss Trial: Documentation of participation in a structured physician-supervised weight loss program for at least 3 consecutive months within the prior 24 months.\n1.4 Psychological Evaluation: Mental health clearance by a licensed psychologist/psychiatrist within 12 months confirming absence of unmanaged psychiatric illness or active substance dependency.\n1.5 Nutritional Assessment: Evaluation by a registered dietitian documented within 6 months."
+    }
+  ]
+}

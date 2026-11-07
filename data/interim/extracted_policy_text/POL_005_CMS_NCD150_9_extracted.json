@@ -1,0 +1,31 @@
+{
+  "policy_id": "POL_005_CMS_NCD150_9",
+  "payer": "Centers for Medicare & Medicaid Services (CMS)",
+  "title": "NCD 150.9: Total Knee Arthroplasty (TKA)",
+  "effective_date": "2024-01-01",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=150.9",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_id": "POL_005_CMS_NCD150_9_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS)\nNATIONAL COVERAGE DETERMINATION (NCD)\nTitle: Total Knee Arthroplasty (TKA)\nNCD ID: 150.9\nEffective Date: 01/01/2024"
+    },
+    {
+      "section_id": "POL_005_CMS_NCD150_9_SEC_01",
+      "heading": "1. MEDICARE COVERAGE CRITERIA",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Total Knee Arthroplasty (CPT 27447) is covered for Medicare beneficiaries when ALL of the following conditions are met:\n1.1 Diagnosis: Advanced osteoarthritis (Kellgren-Lawrence Grade 3 or 4), rheumatoid arthritis, or post-traumatic arthritis of the knee.\n1.2 Radiographic Evidence: Weight-bearing plain radiographs within the past 12 months demonstrating severe joint space narrowing, subchondral sclerosis, osteophytes, or bone-on-bone contact.\n1.3 Functional Impairment: Severe, persistent pain that significantly limits activities of daily living (ADLs) such as walking, stair climbing, or standing for >= 15 minutes.\n1.4 Conservative Management: Failure of at least 3 months of non-surgical management within the past year, consisting of at least TWO of the following:\n  - Supervised physical therapy / home exercise program\n  - Oral analgesics / NSAIDs / acetaminophen\n  - Intra-articular corticosteroid or viscosupplementation injections\n  - Weight loss counseling (if BMI >= 30)\n  - Use of supportive assistive device (cane, walker, brace)"
+    },
+    {
+      "section_id": "POL_005_CMS_NCD150_9_SEC_02",
+      "heading": "2. CONTRAINDICATIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "TKA is not covered in the presence of:\n2.1 Active local knee joint or active systemic infection.\n2.2 Loss of musculature or vascular insufficiency compromising extremity viability."
+    }
+  ]
+}

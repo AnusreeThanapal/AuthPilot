@@ -1,0 +1,31 @@
+{
+  "policy_id": "POL_003_CIGNA_0132",
+  "payer": "Cigna Healthcare",
+  "title": "Medical Coverage Policy 0132: Lumbar Spine Surgery",
+  "effective_date": "2024-02-15",
+  "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0132_lumbar_spine_surgery.pdf",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_id": "POL_003_CIGNA_0132_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "CIGNA MEDICAL COVERAGE POLICY\nPolicy Number: 0132\nTitle: Lumbar Spine Surgery: Arthrodesis and Decompression\nEffective Date: 02/15/2024"
+    },
+    {
+      "section_id": "POL_003_CIGNA_0132_SEC_01",
+      "heading": "1. COVERAGE POSITION",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Cigna covers lumbar spine arthrodesis as medically necessary when ALL of the following criteria are satisfied:\n1.1 Clinical Symptoms: Intractable radicular pain or neurogenic claudication causing severe functional disability (e.g., Oswestry Disability Index score >= 40% or equivalent functional scale).\n1.2 Radiographic Pathology: Flexion/extension dynamic X-rays demonstrating >= 4 mm vertebral translation or >= 10 degrees angulation, OR MRI/CT confirming spinal canal or neuroforaminal stenosis correlating with physical exam.\n1.3 Conservative Treatment: Documentation of at least six (6) weeks of active conservative therapy under supervision of a licensed physical therapist within the prior 6 months, plus pharmacological treatment.\nException: Progressive, severe neurological deficit (e.g., motor weakness grade <= 3/5, cauda equina syndrome) waives the conservative trial.\n1.4 Bone Quality Assessment: In individuals >= 65 years or high fracture risk, DEXA scan within 12 months with T-score >= -2.5 (or documented active treatment for osteoporosis)."
+    },
+    {
+      "section_id": "POL_003_CIGNA_0132_SEC_02",
+      "heading": "2. NON-COVERED INDICATIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Cigna does NOT cover lumbar fusion for:\n2.1 Primary treatment of nonspecific low back pain without radiographic instability or stenosis.\n2.2 Concomitant anterior and posterior circumferential fusion when single approach achieves adequate stability, unless high-grade deformity is present."
+    }
+  ]
+}

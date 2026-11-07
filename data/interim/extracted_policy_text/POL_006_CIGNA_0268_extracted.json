@@ -1,0 +1,31 @@
+{
+  "policy_id": "POL_006_CIGNA_0268",
+  "payer": "Cigna Healthcare",
+  "title": "Medical Coverage Policy 0268: Total Knee Arthroplasty",
+  "effective_date": "2024-03-01",
+  "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0268_knee_arthroplasty.pdf",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_id": "POL_006_CIGNA_0268_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "CIGNA MEDICAL COVERAGE POLICY\nNumber: 0268\nTitle: Total Knee Arthroplasty (TKA)\nEffective Date: 03/01/2024"
+    },
+    {
+      "section_id": "POL_006_CIGNA_0268_SEC_01",
+      "heading": "1. COVERAGE CRITERIA",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Cigna covers unicompartmental or total knee arthroplasty (CPT 27447) as medically necessary when ALL of the following criteria are satisfied:\n1.1 Severe joint disease confirmed by standing weight-bearing X-rays showing Kellgren-Lawrence Grade III or IV joint space narrowing.\n1.2 Chronic knee pain resulting in substantial functional limitation not responsive to non-operative treatment.\n1.3 Completion of at least 12 weeks of active conservative therapy within the prior 12 months, including:\n  - Minimum of 6 physical therapy sessions\n  - Trial of oral pharmacotherapy (NSAIDs, unless contraindicated)\n  - At least one intra-articular injection (corticosteroid) unless refused or contraindicated.\n1.4 BMI Optimization: If BMI >= 40, documented evaluation of perioperative surgical risk or structured weight management program."
+    },
+    {
+      "section_id": "POL_006_CIGNA_0268_SEC_02",
+      "heading": "2. DOCUMENTATION REQUIRED",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "- Physician clinical encounter notes within 90 days.\n- Radiologist interpretation report of weight-bearing knee X-rays.\n- Physical therapy treatment log with attendance dates."
+    }
+  ]
+}

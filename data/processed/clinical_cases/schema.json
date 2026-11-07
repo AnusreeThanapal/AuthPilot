@@ -1,0 +1,177 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AuthPilotClinicalCaseSchema",
+  "type": "object",
+  "required": [
+    "case_id",
+    "patient_demographics",
+    "clinical_information",
+    "requested_service",
+    "policy_context",
+    "expected_decision",
+    "structured_features",
+    "metadata"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "pattern": "^CASE_[0-9]{3}$"
+    },
+    "patient_demographics": {
+      "type": "object",
+      "required": ["age", "sex", "relevant_context"],
+      "properties": {
+        "age": { "type": "integer", "minimum": 0, "maximum": 120 },
+        "sex": { "type": "string", "enum": ["Male", "Female", "Other"] },
+        "relevant_context": { "type": "string" }
+      }
+    },
+    "clinical_information": {
+      "type": "object",
+      "required": [
+        "symptoms",
+        "diagnoses",
+        "diagnosis_codes",
+        "relevant_history",
+        "prior_treatments",
+        "failed_treatments",
+        "contraindications",
+        "relevant_lab_or_imaging_information",
+        "clinical_note_text"
+      ],
+      "properties": {
+        "symptoms": { "type": "array", "items": { "type": "string" } },
+        "diagnoses": { "type": "array", "items": { "type": "string" } },
+        "diagnosis_codes": { "type": "array", "items": { "type": "string" } },
+        "relevant_history": { "type": "string" },
+        "prior_treatments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["modality", "duration_weeks", "outcome"],
+            "properties": {
+              "modality": { "type": "string" },
+              "duration_weeks": { "type": "number" },
+              "outcome": { "type": "string" }
+            }
+          }
+        },
+        "failed_treatments": { "type": "array", "items": { "type": "string" } },
+        "contraindications": { "type": "array", "items": { "type": "string" } },
+        "relevant_lab_or_imaging_information": { "type": "string" },
+        "clinical_note_text": { "type": "string" }
+      }
+    },
+    "requested_service": {
+      "type": "object",
+      "required": ["procedure_or_medication", "procedure_code", "requested_indication"],
+      "properties": {
+        "procedure_or_medication": { "type": "string" },
+        "procedure_code": { "type": "string" },
+        "medication_code_if_applicable": { "type": ["string", "null"] },
+        "requested_indication": { "type": "string" }
+      }
+    },
+    "policy_context": {
+      "type": "object",
+      "required": ["policy_id", "payer_name", "relevant_policy_sections", "applicable_criteria"],
+      "properties": {
+        "policy_id": { "type": "string" },
+        "payer_name": { "type": "string" },
+        "relevant_policy_sections": { "type": "array", "items": { "type": "string" } },
+        "applicable_criteria": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "expected_decision": {
+      "type": "object",
+      "required": ["approval_status", "ground_truth_decision", "ground_truth_rationale", "evidence"],
+      "properties": {
+        "approval_status": { "type": "string", "enum": ["approved", "denied", "indeterminate"] },
+        "ground_truth_decision": { "type": "string", "enum": ["approved", "denied", "indeterminate"] },
+        "ground_truth_rationale": { "type": "string" },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["evidence_id", "source_type", "source_id", "section", "text_span", "claim_supported"],
+            "properties": {
+              "evidence_id": { "type": "string" },
+              "source_type": { "type": "string", "enum": ["policy", "clinical_note"] },
+              "source_id": { "type": "string" },
+              "section": { "type": "string" },
+              "page": { "type": ["integer", "null"] },
+              "text_span": { "type": "string" },
+              "claim_supported": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "structured_features": {
+      "type": "object",
+      "required": [
+        "diagnosis_code",
+        "procedure_code",
+        "age",
+        "prior_treatment_flag",
+        "prior_treatment_duration_weeks",
+        "prior_treatment_count",
+        "policy_criteria_match_count",
+        "policy_criteria_missing_count",
+        "documentation_complete_flag",
+        "contraindication_flag",
+        "age_requirement_met",
+        "medical_necessity_indicator"
+      ],
+      "properties": {
+        "diagnosis_code": { "type": "string" },
+        "procedure_code": { "type": "string" },
+        "age": { "type": "integer" },
+        "prior_treatment_flag": { "type": "integer", "enum": [0, 1] },
+        "prior_treatment_duration_weeks": { "type": "number" },
+        "prior_treatment_count": { "type": "integer" },
+        "policy_criteria_match_count": { "type": "integer" },
+        "policy_criteria_missing_count": { "type": "integer" },
+        "documentation_complete_flag": { "type": "integer", "enum": [0, 1] },
+        "contraindication_flag": { "type": "integer", "enum": [0, 1] },
+        "age_requirement_met": { "type": "integer", "enum": [0, 1] },
+        "medical_necessity_indicator": { "type": "integer", "enum": [0, 1] }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "synthetic",
+        "category",
+        "generation_method",
+        "generation_date",
+        "policy_source",
+        "reviewer_status",
+        "ambiguity_flag",
+        "validation_status"
+      ],
+      "properties": {
+        "synthetic": { "type": "boolean", "enum": [true] },
+        "category": {
+          "type": "string",
+          "enum": [
+            "clearly_eligible",
+            "clearly_ineligible",
+            "missing_information",
+            "borderline_ambiguous",
+            "conflicting_evidence",
+            "documentation_incomplete"
+          ]
+        },
+        "generation_method": { "type": "string" },
+        "generation_date": { "type": "string" },
+        "policy_source": { "type": "string" },
+        "reviewer_status": { "type": "string" },
+        "ambiguity_flag": { "type": "boolean" },
+        "ambiguity_reason": { "type": ["string", "null"] },
+        "validation_status": { "type": "string", "enum": ["validated", "needs_review", "invalid"] },
+        "validation_notes": { "type": "string" }
+      }
+    }
+  }
+}

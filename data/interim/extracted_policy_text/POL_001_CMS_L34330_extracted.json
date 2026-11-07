@@ -1,0 +1,38 @@
+{
+  "policy_id": "POL_001_CMS_L34330",
+  "payer": "Centers for Medicare & Medicaid Services (CMS / Noridian MAC)",
+  "title": "LCD L34330: Lumbar Spinal Fusion",
+  "effective_date": "2024-01-01",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=34330",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_id": "POL_001_CMS_L34330_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS)\nLOCAL COVERAGE DETERMINATION (LCD)\nLCD Title: Lumbar Spinal Fusion\nLCD ID: L34330\nContractor: Noridian Healthcare Solutions (MAC - Part A/B)\nEffective Date: 01/01/2024"
+    },
+    {
+      "section_id": "POL_001_CMS_L34330_SEC_01",
+      "heading": "1. COVERED INDICATIONS & MEDICAL NECESSITY CRITERIA",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Lumbar spinal fusion (CPT 22612, 22630, 22633) is considered medically reasonable and necessary only when ALL of the following criteria (1.1 through 1.5) are documented in the medical record:\n1.1 Spondylolisthesis / Instability: Objective radiographic confirmation of Meyerding Grade II or higher spondylolisthesis, OR documented dynamic instability demonstrated by >= 3 mm of translational motion or >= 10 degrees of angular motion on flexion-extension lateral lumbar radiographs.\n1.2 Neurological Deficit or Severe Functional Impairment: Severe radicular pain and/or progressive motor neurological deficit correlated with neural compression on MRI or CT.\n1.3 Conservative Therapy Trial: Failure of at least six (6) consecutive months of structured, active conservative medical therapy (including supervised physical therapy, NSAIDs/analgesics, and/or activity modification) unless progressive motor loss (e.g., foot drop) or cauda equina syndrome necessitates urgent surgical decompression.\n1.4 Multilevel Limitations: Arthrodesis is limited to a maximum of two (2) contiguous vertebral motion segments unless severe adult spinal deformity / scoliosis (Cobb angle > 30 degrees) is documented by standing full-spine radiographs.\n1.5 Diagnostic Imaging: Advanced imaging (MRI or CT myelogram) performed within the preceding 12 months confirming nerve root or thecal sac compression corresponding to the patient's neurological symptoms."
+    },
+    {
+      "section_id": "POL_001_CMS_L34330_SEC_02",
+      "heading": "2. NON-COVERED INDICATIONS & EXCLUSIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Lumbar fusion is considered investigational, experimental, or not medically necessary for:\n2.1 Uncomplicated chronic axial low back pain without radiographic instability, facet arthropathy alone, or degenerative disc disease without neural compromise.\n2.2 Initial surgical treatment without completion and documentation of the prerequisite 6-month conservative trial.\n2.3 Active systemic or localized spinal infection (e.g., discitis, osteomyelitis) or untreated active substance abuse."
+    },
+    {
+      "section_id": "POL_001_CMS_L34330_SEC_03",
+      "heading": "3. MANDATORY DOCUMENTATION REQUIREMENTS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Prior authorization requests must include:\n3.1 Comprehensive neuro-orthopedic physical examination notes dated within 60 days of submission.\n3.2 Official radiologist report and imaging dates for dynamic lumbar flexion/extension radiographs and lumbar spine MRI/CT.\n3.3 Physical therapy progress notes documenting dates, exercise modalities, duration, and patient response/failure over the minimum 6-month period."
+    }
+  ]
+}

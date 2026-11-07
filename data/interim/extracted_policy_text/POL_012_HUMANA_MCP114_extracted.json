@@ -1,0 +1,31 @@
+{
+  "policy_id": "POL_012_HUMANA_MCP114",
+  "payer": "Humana Inc.",
+  "title": "Medical Coverage Policy: Hyperbaric Oxygen Therapy (MCP-114)",
+  "effective_date": "2024-01-15",
+  "source_url": "https://www.humana.com/coverage-policies/hyperbaric-oxygen-therapy.pdf",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_id": "POL_012_HUMANA_MCP114_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "HUMANA MEDICAL COVERAGE POLICY\nTitle: Hyperbaric Oxygen Therapy (HBOT)\nPolicy Number: MCP-114\nEffective Date: 01/15/2024"
+    },
+    {
+      "section_id": "POL_012_HUMANA_MCP114_SEC_01",
+      "heading": "1. COVERED CLINICAL INDICATIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Systemic Hyperbaric Oxygen Therapy (HCPCS G0277) is considered medically necessary for Diabetic Wounds of the Lower Extremity only when ALL of the following criteria (1.1 - 1.4) are met:\n1.1 Diagnosis: Patient has Type 1 or Type 2 diabetes mellitus with a lower extremity ulcer classified as Wagner Grade III or higher (deep ulcer with osteitis, abscess, or bone involvement).\n1.2 Standard Wound Therapy Failure: Documented failure of at least thirty (30) continuous days of standard wound care (including surgical debridement, moist dressings, off-loading, glycemic control, and systemic antibiotics if infected).\n1.3 Vascular Assessment: Documented evaluation of lower extremity vascular perfusion (e.g., ABI >= 0.5 or transcutaneous oxygen pressure TcPO2 >= 30 mmHg) confirming adequate arterial inflow for wound healing.\n1.4 Smoking Cessation: Documented counseling on smoking cessation if patient is an active smoker."
+    },
+    {
+      "section_id": "POL_012_HUMANA_MCP114_SEC_02",
+      "heading": "2. NON-COVERED CONDITIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "HBOT is NOT covered for:\n2.1 Wagner Grade I (superficial) or Grade II (ligament/tendon without bone involvement) diabetic ulcers.\n2.2 Acute decubitus pressure ulcers without osteomyelitis."
+    }
+  ]
+}

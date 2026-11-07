@@ -1,0 +1,3 @@
+# Development configuration placeholder
+environment: "development"
+debug: true

@@ -1,0 +1,38 @@
+{
+  "policy_id": "POL_002_AETNA_CPB0016",
+  "payer": "Aetna / CVS Health",
+  "title": "Clinical Policy Bulletin 0016: Back Pain - Invasive Procedures & Lumbar Fusion",
+  "effective_date": "2024-03-01",
+  "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_id": "POL_002_AETNA_CPB0016_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "AETNA CLINICAL POLICY BULLETIN\nNumber: 0016\nTitle: Back Pain - Invasive Procedures and Lumbar Fusion\nEffective Date: 03/01/2024"
+    },
+    {
+      "section_id": "POL_002_AETNA_CPB0016_SEC_01",
+      "heading": "1. POLICY STATEMENT",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Aetna considers single-level or two-level lumbar spinal fusion medically necessary when the member meets ANY of the following specific clinical indications (A, B, or C) AND satisfies general prerequisite requirements (Section 2):\nA. Spondylolisthesis: Documented degenerative spondylolisthesis (Meyerding Grade I or II) associated with symptomatic spinal stenosis, persistent neurogenic claudication, or radiculopathy.\nB. Post-Laminectomy Instability: Documented iatrogenic instability following previous wide decompressive laminectomy (> 50% facetectomy).\nC. Lumbar Pseudarthrosis: Radiographically confirmed failure of prior fusion at the same motion segment at least 12 months after previous surgery."
+    },
+    {
+      "section_id": "POL_002_AETNA_CPB0016_SEC_02",
+      "heading": "2. GENERAL PREREQUISITE REQUIREMENTS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "2.1 Member must have failed a minimum of 3 consecutive months of physician-directed conservative management including structured physical therapy, anti-inflammatory medications, and/or epidural steroid injections within the last 12 months.\n2.2 Advanced imaging (MRI or CT) within the past 12 months demonstrating significant nerve root compromise or canal stenosis correlating with clinical symptoms.\n2.3 Cessation of nicotine products / active smoking cessation counseling documented for at least 6 weeks prior to elective fusion."
+    },
+    {
+      "section_id": "POL_002_AETNA_CPB0016_SEC_03",
+      "heading": "3. EXPERIMENTAL AND INVESTIGATIONAL",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Aetna considers lumbar fusion experimental and investigational for:\n3.1 Isolated annular tears, disc herniations without instability, or isolated discogenic back pain without spondylolisthesis.\n3.2 Lumbar fusion exceeding two vertebral levels for degenerative disc disease without spinal deformity."
+    }
+  ]
+}

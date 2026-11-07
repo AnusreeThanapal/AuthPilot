@@ -1,0 +1,31 @@
+{
+  "policy_id": "POL_009_CMS_LCD33822",
+  "payer": "Centers for Medicare & Medicaid Services (CMS / DME MAC)",
+  "title": "LCD L33822: Glucose Monitors and Continuous Glucose Monitors (CGM)",
+  "effective_date": "2024-01-01",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=33822",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_id": "POL_009_CMS_LCD33822_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS)\nDME MAC LOCAL COVERAGE DETERMINATION\nTitle: Glucose Monitors (Continuous Glucose Monitors - CGM)\nLCD ID: L33822\nEffective Date: 01/01/2024"
+    },
+    {
+      "section_id": "POL_009_CMS_LCD33822_SEC_01",
+      "heading": "1. COVERED INDICATIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "A therapeutic Continuous Glucose Monitor (CGM; HCPCS K0553, K0554) and related supplies are covered when ALL of the following criteria (1.1 - 1.4) are met:\n1.1 The beneficiary has a documented diagnosis of diabetes mellitus (Type 1 or Type 2).\n1.2 The beneficiary is being treated with insulin (either multiple daily injections >= 3 times/day OR continuous subcutaneous insulin infusion pump), OR has a documented history of problematic hypoglycemia (recurrent Level 2 hypoglycemia < 54 mg/dL or Level 3 severe event).\n1.3 The treating practitioner has concluded that the beneficiary or caregiver has been trained to use the device safely.\n1.4 The beneficiary has had an in-person or telehealth visit with the treating practitioner within 6 months prior to ordering the CGM."
+    },
+    {
+      "section_id": "POL_009_CMS_LCD33822_SEC_02",
+      "heading": "2. DOCUMENTATION REQUIREMENTS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "- Medical record must contain chart notes indicating insulin dosing regimen.\n- Blood glucose testing frequency logs or clinical narrative describing hypoglycemia episodes."
+    }
+  ]
+}

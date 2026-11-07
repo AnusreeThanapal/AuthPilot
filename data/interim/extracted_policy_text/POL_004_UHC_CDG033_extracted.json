@@ -1,0 +1,31 @@
+{
+  "policy_id": "POL_004_UHC_CDG033",
+  "payer": "UnitedHealthcare",
+  "title": "Commercial Medical Policy: Lumbar Spine Fusion (CDG.033.42)",
+  "effective_date": "2024-04-01",
+  "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lumbar-spine-fusion.pdf",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_id": "POL_004_UHC_CDG033_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "UNITEDHEALTHCARE COMMERCIAL MEDICAL POLICY\nPolicy Title: Lumbar Spine Fusion\nPolicy Number: CDG.033.42\nEffective Date: 04/01/2024"
+    },
+    {
+      "section_id": "POL_004_UHC_CDG033_SEC_01",
+      "heading": "1. CRITERIA FOR MEDICAL NECESSITY",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "UnitedHealthcare covers lumbar spine fusion when criteria 1.1, 1.2, and 1.3 are met:\n1.1 Pathology: Spondylolisthesis Grade I or II with documented chronic radiculopathy; OR dynamic segmental instability (>= 3mm translational movement); OR severe foraminal stenosis with failed prior decompression.\n1.2 Conservative Therapy: Documented failure of at least 3 months of multimodal conservative management within the last 12 months, including:\n  a. Physical therapy (minimum 6 visits); AND\n  b. Pharmacotherapy (NSAIDs, muscle relaxants, or neuromodulators); AND\n  c. Activity modification.\n1.3 Imaging Confirmation: MRI, CT, or myelogram within 12 months documenting stenosis or disc space collapse concordant with symptomatic dermatome/myotome."
+    },
+    {
+      "section_id": "POL_004_UHC_CDG033_SEC_02",
+      "heading": "2. EXCLUSIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "2.1 Chronic axial back pain in the absence of neurological compromise or structural instability.\n2.2 Non-fusion procedures (e.g., interspinous distraction devices) billed in conjunction with arthrodesis unless specifically indicated."
+    }
+  ]
+}

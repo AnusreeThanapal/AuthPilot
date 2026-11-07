@@ -1,0 +1,73 @@
+{
+  "policy_id": "POL_010_CMS_LCD35450",
+  "payer": "Centers for Medicare & Medicaid Services (CMS / Palmetto GBA)",
+  "title": "LCD L35450: Magnetic Resonance Imaging (MRI) of the Lumbar Spine",
+  "effective_date": "2024-01-01",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=35450",
+  "total_sections": 9,
+  "sections": [
+    {
+      "section_id": "POL_010_CMS_LCD35450_SEC_00",
+      "heading": "Header & Overview",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS)\nLOCAL COVERAGE DETERMINATION\nTitle: Magnetic Resonance Imaging (MRI) of the Lumbar Spine\nLCD ID: L35450\nEffective Date: 01/01/2024"
+    },
+    {
+      "section_id": "POL_010_CMS_LCD35450_SEC_01",
+      "heading": "1. INDICATIONS FOR COVERAGE",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "MRI of the lumbar spine (CPT 72148) is covered when AT LEAST ONE of the following clinical conditions (A, B, or C) is met:\nA. Radiculopathy with Conservative Therapy:"
+    },
+    {
+      "section_id": "POL_010_CMS_LCD35450_SEC_02",
+      "heading": "1. Neurological symptoms radiating below the knee in a dermatomal distribution with positive straight leg raise or neurological deficit (reflex, sensory, or motor deficit).",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_010_CMS_LCD35450_SEC_03",
+      "heading": "2. Failure of at least six (6) weeks of documented conservative management (physical therapy, analgesics, rest/activity modification) within the prior 6 months.",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "B. Red Flag Indicators (Immediate MRI Covered without Conservative Trial):"
+    },
+    {
+      "section_id": "POL_010_CMS_LCD35450_SEC_04",
+      "heading": "1. Suspicion of cauda equina syndrome (new bowel/bladder dysfunction, saddle anesthesia, bilateral motor weakness).",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_010_CMS_LCD35450_SEC_05",
+      "heading": "2. Suspicion of spinal infection/discitis (fever, elevated ESR/CRP, history of IV drug use).",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_010_CMS_LCD35450_SEC_06",
+      "heading": "3. Known history of cancer with new onset severe back pain.",
+      "page_start": 1,
+      "page_end": 1,
+      "text": ""
+    },
+    {
+      "section_id": "POL_010_CMS_LCD35450_SEC_07",
+      "heading": "4. Significant acute trauma with suspected fracture.",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "C. Pre-surgical or Pre-procedural Evaluation:\nPlanned epidural steroid injection or surgical decompression where prior imaging is outdated (> 12 months)."
+    },
+    {
+      "section_id": "POL_010_CMS_LCD35450_SEC_08",
+      "heading": "2. NON-COVERED INDICATIONS",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Routine imaging for acute uncomplicated low back pain (< 6 weeks duration) without red flag symptoms is NOT medically necessary."
+    }
+  ]
+}
