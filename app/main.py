@@ -5,6 +5,7 @@ from fastapi.responses import JSONResponse
 from app.settings import settings
 from app.database import engine, Base
 from app.routes import router as core_router
+from app.runs_routes import runs_router
 
 # Initialize tables
 Base.metadata.create_all(bind=engine)
@@ -39,3 +40,4 @@ def health_check():
     return {"status": "ok", "environment": settings.environment}
 
 app.include_router(core_router)
+app.include_router(runs_router)
