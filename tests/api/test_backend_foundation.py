@@ -1,4 +1,5 @@
 import pytest
+import uuid
 from fastapi.testclient import TestClient
 from app.main import app
 from app.database import SessionLocal
@@ -12,7 +13,7 @@ def test_openapi_schema_renders():
     assert response.json()["info"]["title"] == "AuthPilot"
 
 def test_create_case_and_upload_document_lifecycle():
-    case_id = "CASE_TEST_API_001"
+    case_id = f"CASE_TEST_API_{uuid.uuid4().hex[:6]}"
     # 1. Create Case
     payload = {
         "id": case_id,
@@ -46,7 +47,7 @@ def test_create_case_and_upload_document_lifecycle():
     # 3. Verify Audit Log was recorded
     db = SessionLocal()
     audit_entries = db.query(AuditLogModel).filter(AuditLogModel.case_id == case_id).all()
-    assert len(audit_entries) >= 2 # CASE_CREATED and DOCUMENT_UPLOADED
+    assert len(audit_entries) >= 2
     event_types = [a.event_type for a in audit_entries]
     assert "CASE_CREATED" in event_types
     assert "DOCUMENT_UPLOADED" in event_types

@@ -1,10 +1,15 @@
 from datetime import datetime, date
 from enum import Enum
 from typing import List, Optional, Dict, Any
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 from typing_extensions import TypedDict
 
 # --- Enums ---
+
+class StatusEnum(str, Enum):
+    SATISFIED = "SATISFIED"
+    NOT_SATISFIED = "NOT_SATISFIED"
+    UNKNOWN = "UNKNOWN"
 
 class CriterionStatusEnum(str, Enum):
     MET = "met"
@@ -28,7 +33,110 @@ class AdmissionTypeEnum(str, Enum):
     EMERGENCY = "emergency"
     DAY_CARE = "day_care"
 
-# --- Models ---
+class TransactionTypeEnum(str, Enum):
+    PRE_AUTHORIZATION = "PRE_AUTHORIZATION"
+    CASHLESS_AUTHORIZATION = "CASHLESS_AUTHORIZATION"
+    CLAIM_SUBMISSION = "CLAIM_SUBMISSION"
+    CLAIM_ADJUDICATION = "CLAIM_ADJUDICATION"
+    REIMBURSEMENT = "REIMBURSEMENT"
+    COVERAGE_DETERMINATION = "COVERAGE_DETERMINATION"
+
+# --- Week 1 Compatibility Models ---
+
+class Policy(BaseModel):
+    id: str
+    source: str
+    country: str
+    jurisdiction: Optional[str] = None
+    payer_type: str
+    scheme_type: str
+    policy_id: str
+    effective_date: date
+    raw_text: str
+
+class PolicyCriterion(BaseModel):
+    id: str
+    policy_id: str
+    description: str
+    criterion_type: str
+    is_exclusion: bool = False
+
+class PolicyEvidence(BaseModel):
+    id: str
+    criterion_id: str
+    required_document_type: str
+
+class ClinicalCase(BaseModel):
+    id: str
+    patient_id: str
+    country: str
+    jurisdiction: Optional[str] = None
+    payer_type: str
+    scheme_type: str
+    is_synthetic: bool
+
+    @model_validator(mode="after")
+    def enforce_synthetic(self):
+        if not self.is_synthetic:
+            raise ValueError("All cases must be synthetic.")
+        return self
+
+class ClinicalEvidence(BaseModel):
+    id: str
+    case_id: str
+    evidence_type: str
+    extracted_text: str
+    source_document_path: Optional[str] = None
+
+class EligibilityAssessment(BaseModel):
+    id: str
+    case_id: str
+    criterion_id: str
+    status: StatusEnum
+    reasoning: Optional[str] = "Evaluated against policy criterion"
+    supporting_evidence_ids: List[str] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def validate_satisfied_has_evidence(self):
+        if self.status == StatusEnum.SATISFIED and not self.supporting_evidence_ids:
+            raise ValueError("SATISFIED status requires supporting_evidence_ids")
+        return self
+
+class ClassifierFeatures(BaseModel):
+    id: str
+    case_id: str
+    transaction_type: TransactionTypeEnum
+    policy_match_count: int
+    evidence_token_count: int
+    missing_critical_evidence_flag: bool
+
+class AuthorizationRequest(BaseModel):
+    id: str
+    case_id: str
+    transaction_type: TransactionTypeEnum
+    request_payload: Dict[str, Any]
+
+class Claim(BaseModel):
+    id: str
+    case_id: str
+    claim_amount: float
+
+class DraftAuthorization(BaseModel):
+    id: str
+    case_id: str
+    draft_text: str
+
+class VerificationResult(BaseModel):
+    id: str
+    case_id: str
+    is_verified: bool
+
+class HumanReviewCase(BaseModel):
+    id: str
+    case_id: str
+    reviewer_notes: Optional[str] = None
+
+# --- Core Production Models ---
 
 class SourceSpan(BaseModel):
     document_id: str
@@ -73,7 +181,11 @@ class CoverageCriterionResult(BaseModel):
     clause_citation: Optional[PolicyClauseCitation] = None
 
 class ApprovalPrediction(BaseModel):
-    score: float = Field(ge=0.0, le=1.0, description="Approval likelihood between 0.0 and 1.0")
+    id: Optional[str] = None
+    case_id: Optional[str] = None
+    probability_score: Optional[float] = Field(default=None, ge=0.0, le=1.0)
+    predicted_status: Optional[str] = None
+    score: float = Field(default=0.85, ge=0.0, le=1.0, description="Approval likelihood between 0.0 and 1.0")
     top_factors: List[str] = Field(default_factory=list)
     model_version: str = "rules_v1"
 
