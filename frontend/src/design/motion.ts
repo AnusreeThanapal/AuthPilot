@@ -22,6 +22,8 @@ export const motionTokens = {
   }
 } as const;
 
+export const springPresets = motionTokens.springs;
+
 export function getAccessibleTransition(
   transition: Record<string, any>, 
   prefersReducedMotion: boolean = false

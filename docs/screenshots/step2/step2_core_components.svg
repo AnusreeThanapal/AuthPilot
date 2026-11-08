@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; fill: #64748B; }
+      .card { fill: #FFFFFF; stroke: #E2E8F0; stroke-width: 1; rx: 8; }
+      .section-hdr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 600; fill: #1E293B; }
+      .btn-primary { fill: #0F766E; rx: 6; }
+      .btn-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 500; fill: #FFFFFF; text-anchor: middle; }
+      .pill-success-bg { fill: #DCFCE7; stroke: #16A34A; stroke-width: 1; rx: 12; }
+      .pill-success-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #15803D; }
+      .pill-warn-bg { fill: #FEF9C3; stroke: #CA8A04; stroke-width: 1; rx: 12; }
+      .pill-warn-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #A16207; }
+      .pill-danger-bg { fill: #FEE2E2; stroke: #DC2626; stroke-width: 1; rx: 12; }
+      .pill-danger-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #B91C1C; }
+      .chip-bg { fill: #F1F5F9; stroke: #CBD5E1; stroke-width: 1; rx: 4; }
+      .chip-txt { font-family: monospace; font-size: 11px; font-weight: 600; fill: #0F766E; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="650" class="bg" />
+
+  <!-- Header -->
+  <text x="40" y="50" class="title">AuthPilot Accessible Core Component Library (Step 2)</text>
+  <text x="40" y="75" class="subtitle">Spring-physics Button, Semantic StatusPills, CitationChips, and Accessible Skeleton</text>
+
+  <!-- Buttons Showcase -->
+  <rect x="40" y="110" width="440" height="230" class="card" />
+  <text x="65" y="145" class="section-hdr">Button Component (Motion Springs &amp; States)</text>
+  
+  <!-- Primary Button -->
+  <rect x="65" y="170" width="130" height="36" class="btn-primary" />
+  <text x="130" y="193" class="btn-text">Run Assessment</text>
+  
+  <!-- Secondary Button -->
+  <rect x="210" y="170" width="100" height="36" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" rx="6" />
+  <text x="260" y="193" class="btn-text" fill="#0F172A">View Policy</text>
+
+  <!-- Danger Button -->
+  <rect x="325" y="170" width="90" height="36" fill="#DC2626" rx="6" />
+  <text x="370" y="193" class="btn-text">Reject</text>
+
+  <!-- Loading State -->
+  <rect x="65" y="230" width="150" height="36" class="btn-primary" opacity="0.8" />
+  <circle cx="85" cy="248" r="7" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-dasharray="20 10" />
+  <text x="150" y="253" class="btn-text">Generating...</text>
+
+  <!-- Disabled Button -->
+  <rect x="230" y="230" width="120" height="36" fill="#E2E8F0" rx="6" />
+  <text x="290" y="253" class="btn-text" fill="#94A3B8">Disabled</text>
+
+  <!-- Status Pills Showcase -->
+  <rect x="520" y="110" width="440" height="230" class="card" />
+  <text x="545" y="145" class="section-hdr">StatusPill Component (WCAG AA &amp; AAA)</text>
+
+  <rect x="545" y="175" width="115" height="24" class="pill-success-bg" />
+  <circle cx="557" cy="187" r="3" fill="#16A34A" />
+  <text x="567" y="191" class="pill-success-txt">APPROVED</text>
+
+  <rect x="680" y="175" width="115" height="24" class="pill-warn-bg" />
+  <circle cx="692" cy="187" r="3" fill="#CA8A04" />
+  <text x="702" y="191" class="pill-warn-txt">IN PROGRESS</text>
+
+  <rect x="815" y="175" width="110" height="24" class="pill-danger-bg" />
+  <circle cx="827" cy="187" r="3" fill="#DC2626" />
+  <text x="837" y="191" class="pill-danger-txt">REJECTED</text>
+
+  <!-- Citation Chips Showcase -->
+  <rect x="40" y="370" width="440" height="230" class="card" />
+  <text x="65" y="405" class="section-hdr">CitationChip Component (Policy Source Linking)</text>
+
+  <rect x="65" y="430" width="140" height="28" class="chip-bg" />
+  <text x="75" y="448" class="chip-txt">PM-JAY §4.2.1 (p.14)</text>
+
+  <rect x="220" y="430" width="135" height="28" class="chip-bg" />
+  <text x="230" y="448" class="chip-txt">IRDAI-Cir-2024 (p.3)</text>
+
+  <rect x="65" y="475" width="370" height="85" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5" rx="6" />
+  <text x="80" y="500" font-family="sans-serif" font-size="12px" font-weight="700" fill="#0F766E">PM-JAY Knee Replacement Criteria</text>
+  <text x="80" y="520" font-family="sans-serif" font-size="11px" font-style="italic" fill="#64748B">"Pre-auth requires X-Ray weight-bearing AP view showing Kellegren..."</text>
+  <text x="80" y="542" font-family="sans-serif" font-size="11px" font-weight="600" fill="#0F172A">Match Confidence: 94%</text>
+
+  <!-- Skeleton & Loading -->
+  <rect x="520" y="370" width="440" height="230" class="card" />
+  <text x="545" y="405" class="section-hdr">Skeleton Component (Accessible Placeholders)</text>
+
+  <rect x="545" y="430" width="380" height="18" fill="#E2E8F0" rx="4" opacity="0.8" />
+  <rect x="545" y="460" width="280" height="18" fill="#E2E8F0" rx="4" opacity="0.6" />
+  <rect x="545" y="490" width="340" height="18" fill="#E2E8F0" rx="4" opacity="0.7" />
+  <rect x="545" y="525" width="120" height="32" fill="#E2E8F0" rx="6" opacity="0.9" />
+</svg>
