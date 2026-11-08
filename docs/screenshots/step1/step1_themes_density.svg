@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" fill="none">
+  <!-- Theme Comparison Showcase -->
+  <!-- Left: Light Theme -->
+  <rect x="20" y="20" width="360" height="560" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="20" y="20" width="360" height="60" rx="16" fill="#FFFFFF"/>
+  <text x="40" y="55" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="16">Light Theme (Default)</text>
+  <rect x="40" y="100" width="320" height="90" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="60" y="130" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">Total Knee Replacement</text>
+  <text x="60" y="150" fill="#475569" font-family="system-ui, sans-serif" font-size="12">Patient Ref: PAT-IND-AIIMS-44</text>
+  <rect x="60" y="160" width="70" height="20" rx="10" fill="#ECFDF5"/>
+  <text x="70" y="174" fill="#065F46" font-family="system-ui, sans-serif" font-weight="bold" font-size="10">APPROVED</text>
+  <rect x="40" y="210" width="160" height="38" rx="8" fill="#0F766E"/>
+  <text x="65" y="234" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="600" font-size="13">Button Primary</text>
+
+  <!-- Middle: Dark Theme -->
+  <rect x="420" y="20" width="360" height="560" rx="16" fill="#0B0F17" stroke="#374151" stroke-width="2"/>
+  <rect x="420" y="20" width="360" height="60" rx="16" fill="#111827"/>
+  <text x="440" y="55" fill="#F9FAFB" font-family="system-ui, sans-serif" font-weight="bold" font-size="16">Dark Theme</text>
+  <rect x="440" y="100" width="320" height="90" rx="10" fill="#111827" stroke="#374151"/>
+  <text x="460" y="130" fill="#F9FAFB" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">Total Knee Replacement</text>
+  <text x="460" y="150" fill="#D1D5DB" font-family="system-ui, sans-serif" font-size="12">Patient Ref: PAT-IND-AIIMS-44</text>
+  <rect x="460" y="160" width="70" height="20" rx="10" fill="rgba(16, 185, 129, 0.15)"/>
+  <text x="470" y="174" fill="#34D399" font-family="system-ui, sans-serif" font-weight="bold" font-size="10">APPROVED</text>
+  <rect x="440" y="210" width="160" height="38" rx="8" fill="#14B8A6"/>
+  <text x="465" y="234" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="13">Button Primary</text>
+
+  <!-- Right: High-Contrast AAA Theme -->
+  <rect x="820" y="20" width="360" height="560" rx="16" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="820" y="20" width="360" height="60" rx="16" fill="#000000" stroke="#FFFFFF"/>
+  <text x="840" y="55" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="bold" font-size="16">High-Contrast (AAA)</text>
+  <rect x="840" y="100" width="320" height="90" rx="10" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="860" y="130" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">Total Knee Replacement</text>
+  <text x="860" y="150" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12">Patient Ref: PAT-IND-AIIMS-44</text>
+  <rect x="860" y="160" width="80" height="20" rx="10" fill="#003311" stroke="#00FF66"/>
+  <text x="870" y="174" fill="#00FF66" font-family="system-ui, sans-serif" font-weight="bold" font-size="10">APPROVED</text>
+  <rect x="840" y="210" width="160" height="38" rx="8" fill="#00FFFF" stroke="#FFFFFF"/>
+  <text x="865" y="234" fill="#000000" font-family="system-ui, sans-serif" font-weight="bold" font-size="13">Button Primary</text>
+</svg>
+
