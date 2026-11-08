@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" fill="none">
+  <!-- Background -->
+  <rect width="1200" height="700" fill="#F8FAFC"/>
+  
+  <!-- Header -->
+  <rect width="1200" height="64" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="24" y="14" width="36" height="36" rx="8" fill="#0D9488"/>
+  <text x="34" y="38" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="bold" font-size="16">AP</text>
+  <text x="72" y="32" fill="#1E293B" font-family="system-ui, sans-serif" font-weight="bold" font-size="18">AuthPilot</text>
+  <text x="72" y="48" fill="#64748B" font-family="system-ui, sans-serif" font-size="12">India-First Cashless Prior-Authorization Copilot (NHA &amp; IRDAI)</text>
+  
+  <rect x="910" y="18" width="160" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="922" y="37" fill="#047857" font-family="system-ui, sans-serif" font-weight="600" font-size="11">IRDAI 1-Hour Mandate Active</text>
+  <rect x="1085" y="16" width="90" height="32" rx="6" fill="#0D9488"/>
+  <text x="1102" y="37" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="600" font-size="12">+ New Case</text>
+  
+  <!-- Sidebar -->
+  <rect x="0" y="64" width="280" height="636" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="20" y="94" fill="#94A3B8" font-family="system-ui, sans-serif" font-weight="600" font-size="11" letter-spacing="1">PRIOR-AUTH QUEUE (160)</text>
+  
+  <!-- Case Item 1 Active -->
+  <rect x="12" y="110" width="256" height="72" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+  <text x="24" y="132" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="13">PAT-IND-AIIMS-44</text>
+  <rect x="190" y="120" width="68" height="18" rx="9" fill="#D1FAE5"/>
+  <text x="200" y="133" fill="#065F46" font-family="system-ui, sans-serif" font-weight="bold" font-size="9">APPROVED</text>
+  <text x="24" y="152" fill="#334155" font-family="system-ui, sans-serif" font-size="12">Total Knee Replacement</text>
+  <text x="24" y="168" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">Star Health • ₹1,65,000</text>
+  
+  <!-- Case Item 2 -->
+  <rect x="12" y="190" width="256" height="72" rx="8" fill="#FFFFFF" stroke="#F1F5F9"/>
+  <text x="24" y="212" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="13">PAT-IND-TN-5541</text>
+  <rect x="165" y="200" width="93" height="18" rx="9" fill="#FEF3C7"/>
+  <text x="172" y="213" fill="#92400E" font-family="system-ui, sans-serif" font-weight="bold" font-size="9">AWAITING REVIEW</text>
+  <text x="24" y="232" fill="#334155" font-family="system-ui, sans-serif" font-size="12">Cataract Surgery (SE020A)</text>
+  <text x="24" y="248" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">PM-JAY • ₹10,000</text>
+  
+  <!-- Main Workspace -->
+  <!-- Header Card -->
+  <rect x="304" y="80" width="872" height="68" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="324" y="110" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="16">Total Knee Replacement (Unilateral) • SB040</text>
+  <text x="324" y="132" fill="#64748B" font-family="system-ui, sans-serif" font-size="12">Patient Ref: PAT-IND-AIIMS-44 | Insurer: Star Health (Commercial) | Est: ₹1,65,000 | Admission: Planned</text>
+  <rect x="1030" y="96" width="130" height="36" rx="8" fill="#0D9488"/>
+  <text x="1048" y="119" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Run Copilot Analysis</text>
+  
+  <!-- 3 Columns -->
+  <!-- Col 1: Extracted Facts -->
+  <rect x="304" y="164" width="276" height="500" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="320" y="194" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">Extracted Clinical Facts</text>
+  <text x="320" y="222" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">DIAGNOSIS (M17.1)</text>
+  <text x="320" y="240" fill="#1E293B" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Severe Osteoarthritis Right Knee (KL-4)</text>
+  <text x="320" y="272" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">DOCUMENTED INVESTIGATIONS</text>
+  <text x="320" y="292" fill="#334155" font-family="system-ui, sans-serif" font-size="11">• Standing AP/Lat Radiograph: KL-4</text>
+  <text x="320" y="310" fill="#334155" font-family="system-ui, sans-serif" font-size="11">• Severe joint space obliteration</text>
+  <text x="320" y="340" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">CONSERVATIVE TRIAL HISTORY</text>
+  <rect x="320" y="352" width="244" height="60" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="328" y="372" fill="#334155" font-family="system-ui, sans-serif" font-size="11">Supervised physiotherapy for 7 months;</text>
+  <text x="328" y="390" fill="#334155" font-family="system-ui, sans-serif" font-size="11">Diminishing NSAID efficacy recorded.</text>
+  
+  <!-- Col 2: Policy Evidence & Checklist -->
+  <rect x="596" y="164" width="280" height="500" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="612" y="194" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">Coverage &amp; Policy Rules</text>
+  
+  <!-- Criterion 1 -->
+  <rect x="612" y="210" width="248" height="64" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="622" y="230" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="600" font-size="11">Diagnostic Imaging Workup</text>
+  <rect x="806" y="220" width="44" height="16" rx="8" fill="#D1FAE5"/>
+  <text x="817" y="232" fill="#065F46" font-family="system-ui, sans-serif" font-weight="bold" font-size="9">MET</text>
+  <text x="622" y="250" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Confirmed KL-4 tri-compartmental</text>
+  <text x="622" y="264" fill="#0D9488" font-family="system-ui, sans-serif" font-size="9">Ref: NHA PM-JAY Package SB040</text>
+  
+  <!-- Criterion 2 -->
+  <rect x="612" y="284" width="248" height="64" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="622" y="304" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="600" font-size="11">Conservative Therapy Duration</text>
+  <rect x="806" y="294" width="44" height="16" rx="8" fill="#D1FAE5"/>
+  <text x="817" y="306" fill="#065F46" font-family="system-ui, sans-serif" font-weight="bold" font-size="9">MET</text>
+  <text x="622" y="324" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Exceeds mandatory 3-month trial</text>
+  <text x="622" y="338" fill="#0D9488" font-family="system-ui, sans-serif" font-size="9">Ref: ICMR STW Orthopaedics (Pg 28)</text>
+
+  <!-- Prediction Likelihood Box -->
+  <rect x="612" y="360" width="248" height="60" rx="8" fill="#F0FDFA" stroke="#CCFBF1"/>
+  <text x="622" y="380" fill="#134E4A" font-family="system-ui, sans-serif" font-weight="bold" font-size="11">Pre-Auth Approval Likelihood</text>
+  <text x="815" y="380" fill="#0F766E" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">95%</text>
+  <rect x="622" y="394" width="228" height="6" rx="3" fill="#99F6E4"/>
+  <rect x="622" y="394" width="216" height="6" rx="3" fill="#0D9488"/>
+
+  <!-- Col 3: Cited Draft & Review -->
+  <rect x="892" y="164" width="284" height="500" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="908" y="194" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">Cited Pre-Auth Request</text>
+  
+  <rect x="908" y="210" width="252" height="150" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="918" y="230" fill="#1E293B" font-family="system-ui, sans-serif" font-size="11">Patient presents with end-stage right knee</text>
+  <text x="918" y="246" fill="#1E293B" font-family="system-ui, sans-serif" font-size="11">osteoarthritis unresponsive to 7 months</text>
+  <text x="918" y="262" fill="#1E293B" font-family="system-ui, sans-serif" font-size="11">of supervised physiotherapy.</text>
+  <rect x="918" y="272" width="100" height="18" rx="4" fill="#CCFBF1"/>
+  <text x="926" y="285" fill="#115E59" font-family="monospace" font-size="9">DOC_001_FACT_01</text>
+  
+  <text x="918" y="310" fill="#1E293B" font-family="system-ui, sans-serif" font-size="11">Radiograph confirms KL-4 joint loss</text>
+  <text x="918" y="326" fill="#1E293B" font-family="system-ui, sans-serif" font-size="11">satisfying NHA PM-JAY package criteria.</text>
+  <rect x="918" y="334" width="135" height="18" rx="4" fill="#CCFBF1"/>
+  <text x="926" y="347" fill="#115E59" font-family="monospace" font-size="9">PMJAY_HBP_2022_CHK_005</text>
+
+  <!-- Verifier Note -->
+  <rect x="908" y="375" width="252" height="38" rx="6" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="920" y="398" fill="#065F46" font-family="system-ui, sans-serif" font-weight="600" font-size="11">✓ Zero hallucinations. Fully grounded.</text>
+  
+  <!-- Buttons -->
+  <rect x="908" y="425" width="165" height="36" rx="6" fill="#059669"/>
+  <text x="930" y="447" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Approve &amp; Finalize</text>
+  <rect x="1080" y="425" width="80" height="36" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="1102" y="447" fill="#475569" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Reject</text>
+</svg>
+

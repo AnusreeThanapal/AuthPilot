@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" fill="none">
+  <!-- Overlay Backdrop -->
+  <rect width="1200" height="700" fill="#0F172A" fill-opacity="0.5"/>
+  
+  <!-- Modal Container -->
+  <rect x="360" y="90" width="480" height="520" rx="16" fill="#FFFFFF" stroke="#E2E8F0" filter="drop-shadow(0 20px 25px rgba(0,0,0,0.15))"/>
+  
+  <!-- Modal Header -->
+  <text x="390" y="130" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="bold" font-size="16">New Cashless Pre-Auth Case</text>
+  <text x="805" y="130" fill="#94A3B8" font-family="system-ui, sans-serif" font-weight="bold" font-size="16">✕</text>
+  <line x1="390" y1="145" x2="810" y2="145" stroke="#F1F5F9" stroke-width="1"/>
+  
+  <!-- Form Field 1: Patient Reference -->
+  <text x="390" y="175" fill="#334155" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Patient Reference</text>
+  <rect x="390" y="185" width="420" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="402" y="208" fill="#0F172A" font-family="system-ui, sans-serif" font-size="12">PAT-IND-BLR-01</text>
+  
+  <!-- Form Field 2: Insurer & Procedure -->
+  <text x="390" y="245" fill="#334155" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Insurer / Scheme</text>
+  <rect x="390" y="255" width="200" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="402" y="278" fill="#0F172A" font-family="system-ui, sans-serif" font-size="12">AB PM-JAY</text>
+  
+  <text x="610" y="245" fill="#334155" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Pilot Procedure</text>
+  <rect x="610" y="255" width="200" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="622" y="278" fill="#0F172A" font-family="system-ui, sans-serif" font-size="11">Total Knee Replacement (SB040)</text>
+  
+  <!-- Form Field 3: Estimated Amount -->
+  <text x="390" y="315" fill="#334155" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Estimated Amount (₹)</text>
+  <rect x="390" y="325" width="420" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="402" y="348" fill="#0F172A" font-family="system-ui, sans-serif" font-size="12">80000</text>
+  
+  <!-- Form Field 4: Clinical Summary -->
+  <text x="390" y="385" fill="#334155" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Clinical Note / Summary Text</text>
+  <rect x="390" y="395" width="420" height="120" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="402" y="420" fill="#94A3B8" font-family="monospace" font-size="11">Paste admission summary, investigation values, and history here...</text>
+  
+  <!-- Modal Actions -->
+  <rect x="625" y="540" width="80" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="645" y="562" fill="#475569" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Cancel</text>
+  
+  <rect x="715" y="540" width="95" height="36" rx="8" fill="#0D9488"/>
+  <text x="730" y="562" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Create &amp; Upload</text>
+</svg>
