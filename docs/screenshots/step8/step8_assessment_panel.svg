@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 700; fill: #0F172A; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; fill: #64748B; }
+      .card { fill: #FFFFFF; stroke: #E2E8F0; stroke-width: 1; rx: 8; }
+      .badge-met { fill: #DCFCE7; stroke: #16A34A; stroke-width: 1; rx: 10; }
+      .chip { fill: #F1F5F9; stroke: #CBD5E1; stroke-width: 1; rx: 4; }
+      .gauge-ring { fill: none; stroke: #0F766E; stroke-width: 8; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="650" class="bg" />
+
+  <text x="40" y="45" class="title">Assessment Panel &amp; Draft Review (Step 8)</text>
+  <text x="40" y="70" class="sub">Approval Likelihood Gauge, Criteria-to-Policy Grounding, and Missing Document Gaps</text>
+
+  <!-- Likelihood Card -->
+  <g transform="translate(40, 95)">
+    <rect width="920" height="120" class="card" />
+    <text x="24" y="34" font-family="sans-serif" font-size="16px" font-weight="700" fill="#0F172A">Approval Likelihood</text>
+    
+    <rect x="180" y="18" width="55" height="20" fill="#DCFCE7" stroke="#16A34A" rx="10" />
+    <text x="190" y="32" font-family="sans-serif" font-size="11px" font-weight="700" fill="#15803D">HIGH</text>
+
+    <text x="24" y="60" font-family="sans-serif" font-size="12px" fill="#64748B">Model v1-india • Expected Cashless Turnaround: &lt; 45 minutes</text>
+
+    <!-- Factors -->
+    <rect x="24" y="78" width="130" height="24" fill="#F8FAFC" stroke="#E2E8F0" rx="4" />
+    <text x="32" y="94" font-family="sans-serif" font-size="11px" fill="#334155">✓ Grade IV Evidence</text>
+
+    <rect x="162" y="78" width="145" height="24" fill="#F8FAFC" stroke="#E2E8F0" rx="4" />
+    <text x="170" y="94" font-family="sans-serif" font-size="11px" fill="#334155">✓ Conservative Tx Failed</text>
+
+    <!-- Circular Gauge -->
+    <circle cx="830" cy="60" r="38" class="gauge-ring" />
+    <text x="830" y="67" font-family="sans-serif" font-size="22px" font-weight="800" fill="#0F766E" text-anchor="middle">88%</text>
+  </g>
+
+  <!-- Criteria Grounding -->
+  <g transform="translate(40, 235)">
+    <rect width="920" height="230" class="card" />
+    <text x="24" y="34" font-family="sans-serif" font-size="14px" font-weight="700" fill="#0F172A">✨ Policy Criteria &amp; Evidence Grounding</text>
+
+    <!-- Item 1 -->
+    <g transform="translate(24, 52)">
+      <rect width="872" height="70" fill="#F8FAFC" stroke="#E2E8F0" rx="6" />
+      <text x="16" y="26" font-family="sans-serif" font-size="13px" font-weight="700" fill="#15803D">✓ Structural Joint Damage</text>
+      <text x="16" y="46" font-family="sans-serif" font-size="12px" fill="#475569">Weight-bearing AP standing radiograph confirms Kellgren-Lawrence Grade IV joint space loss.</text>
+      
+      <!-- Citation chip -->
+      <rect x="680" y="24" width="175" height="24" class="chip" />
+      <text x="690" y="40" font-family="monospace" font-size="11px" font-weight="700" fill="#0F766E">PM-JAY §4.2.1 (p.14)</text>
+    </g>
+
+    <!-- Item 2 -->
+    <g transform="translate(24, 134)">
+      <rect width="872" height="70" fill="#F8FAFC" stroke="#E2E8F0" rx="6" />
+      <text x="16" y="26" font-family="sans-serif" font-size="13px" font-weight="700" fill="#15803D">✓ Failed Conservative Management</text>
+      <text x="16" y="46" font-family="sans-serif" font-size="12px" fill="#475569">Documented &gt; 6 months of supervised physiotherapy and NSAID medication without symptomatic relief.</text>
+
+      <rect x="680" y="24" width="175" height="24" class="chip" />
+      <text x="690" y="40" font-family="monospace" font-size="11px" font-weight="700" fill="#0F766E">IRDAI-STW-2024 (p.2)</text>
+    </g>
+  </g>
+
+  <!-- Identified Gaps Card -->
+  <g transform="translate(40, 485)">
+    <rect width="920" height="110" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1" rx="8" />
+    <text x="24" y="34" font-family="sans-serif" font-size="13px" font-weight="700" fill="#B45309">⚠️ Identified Information Gaps (1)</text>
+
+    <g transform="translate(24, 48)">
+      <rect width="872" height="42" fill="#FFFFFF" stroke="#FDE68A" rx="4" />
+      <text x="16" y="26" font-family="sans-serif" font-size="12px" fill="#0F172A">Pre-operative ECG &amp; Anaesthesia Fitness Certificate older than 14 days.</text>
+      <text x="650" y="26" font-family="sans-serif" font-size="12px" font-weight="700" fill="#B45309">ACTION: Upload Recent PAC</text>
+    </g>
+  </g>
+</svg>
