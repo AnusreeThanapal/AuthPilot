@@ -135,3 +135,4 @@ export const LivePipelineTimeline: React.FC<LivePipelineTimelineProps> = ({
     </div>
   );
 };
+

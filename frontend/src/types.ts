@@ -77,3 +77,4 @@ export interface RunStateSnapshot {
   verification_report?: VerificationReport;
   trace?: Array<{ node: string; timestamp: string }>;
 }
+

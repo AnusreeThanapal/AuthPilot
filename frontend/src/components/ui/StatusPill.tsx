@@ -72,3 +72,4 @@ export const StatusPill: React.FC<StatusPillProps> = ({ status, label, size = 's
     </span>
   );
 };
+

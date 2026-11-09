@@ -21,3 +21,4 @@ AuthPilot operates in high-volume Indian hospital pre-authorization desks. Staff
 - **`Tab` / `Shift+Tab`**: Logical, unblocked focus progression with visible `--color-border-focus` rings.
 - **`Arrow Up / Down`**: Navigates queue rows and command results.
 - **`Enter`**: Selects active item / opens case.
+

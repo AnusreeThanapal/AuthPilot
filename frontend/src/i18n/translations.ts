@@ -54,3 +54,4 @@ export const translations = {
 export function useI18n(lang: Language = 'en') {
   return translations[lang] || translations.en;
 }
+
