@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 700; fill: #0F172A; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; fill: #64748B; }
+      .doc-card { fill: #FFFFFF; stroke: #E2E8F0; stroke-width: 1; rx: 8; }
+      .toolbar { fill: #F1F5F9; stroke: #E2E8F0; stroke-width: 1; rx: 8 8 0 0; }
+      .doc-page { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1; rx: 6; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.06)); }
+      .doc-text { font-family: monospace; font-size: 12px; fill: #1E293B; }
+      .highlight { fill: #FEF9C3; stroke: #FDE047; stroke-width: 1; rx: 2; }
+      .highlight-txt { font-family: monospace; font-size: 12px; font-weight: 700; fill: #854D0E; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="600" class="bg" />
+
+  <text x="40" y="45" class="title">Case Workspace Document Viewer &amp; Evidence Connector (Step 6)</text>
+  <text x="40" y="70" class="sub">Precision Text Layer, Real-Time Term Highlighting, Zoom Controls, and PHI Safe Mode Masking</text>
+
+  <!-- Document Viewer Container -->
+  <g transform="translate(40, 95)">
+    <rect width="920" height="460" class="doc-card" />
+
+    <!-- Toolbar -->
+    <rect width="920" height="44" class="toolbar" />
+    <text x="20" y="27" font-family="sans-serif" font-size="13px" font-weight="700" fill="#0F172A">📄 Clinical Summary &amp; Diagnostic Evidence</text>
+    <rect x="290" y="11" width="95" height="20" fill="#E2E8F0" rx="4" />
+    <text x="296" y="25" font-family="sans-serif" font-size="10px" font-weight="600" fill="#475569">Plain / Text Layer</text>
+
+    <!-- Find Input -->
+    <rect x="680" y="10" width="140" height="24" fill="#FFFFFF" stroke="#CBD5E1" rx="4" />
+    <text x="690" y="26" font-family="sans-serif" font-size="11px" fill="#0F766E">🔍 Kellgren</text>
+    <text x="835" y="26" font-family="sans-serif" font-size="11px" fill="#475569">100%</text>
+
+    <!-- Document Paper Background -->
+    <rect x="0" y="44" width="920" height="380" fill="#F8FAFC" />
+
+    <!-- Clinical Document Sheet -->
+    <g transform="translate(140, 64)">
+      <rect width="640" height="330" class="doc-page" />
+      <text x="24" y="36" class="doc-text" font-weight="700">PATIENT CLINICAL SUMMARY (SYNTHETIC RECORD)</text>
+      <text x="24" y="58" class="doc-text">Patient ID: SYNTHETIC-PT-01 | Age: 64 | Gender: Female</text>
+      <text x="24" y="80" class="doc-text">Admission Diagnosis: Severe Osteoarthritis, Bilateral Knees</text>
+      <text x="24" y="112" class="doc-text">Clinical History &amp; Examination:</text>
+      <text x="24" y="132" class="doc-text">Patient has 4-year history of debilitating knee pain, refractory</text>
+      <text x="24" y="152" class="doc-text">to conservative physiotherapy and NSAID treatment.</text>
+
+      <!-- Highlighted Query Segment -->
+      <text x="24" y="184" class="doc-text">Imaging Evidence (AP Standing Knee X-Ray):</text>
+      <rect x="24" y="194" width="310" height="20" class="highlight" />
+      <text x="28" y="208" class="highlight-txt">Right knee: Kellgren-Lawrence Grade IV</text>
+      <text x="340" y="208" class="doc-text">osteoarthritis with severe joint space narrowing.</text>
+
+      <text x="24" y="240" class="doc-text">Package Code Requested: BM014 (Total Knee Replacement - Unilateral)</text>
+      <text x="24" y="262" class="doc-text">Insurer / Scheme: NHA Ayushman Bharat PM-JAY Cashless Desk</text>
+    </g>
+
+    <!-- Provenance Footer -->
+    <rect x="0" y="424" width="920" height="36" fill="#F1F5F9" rx="0 0 8 8" />
+    <text x="20" y="446" font-family="sans-serif" font-size="11px" font-weight="600" fill="#0F766E">🛡 PHI Scrubbed • Synthetic Document • Direct Span Link</text>
+    <text x="780" y="446" font-family="monospace" font-size="11px" fill="#64748B">SHA256: e8b9f... verified</text>
+  </g>
+</svg>
