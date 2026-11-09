@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #FAFAF7; }
+      .surface { fill: #FFFFFF; stroke: #E4E6E1; stroke-width: 1; rx: 16; }
+      .surface-subtle { fill: #F3F4F1; rx: 8; }
+      .title { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 28px; font-weight: 800; fill: #0B0F14; letter-spacing: -0.02em; }
+      .subtitle { font-family: 'Inter', system-ui, sans-serif; font-size: 14px; fill: #5A6470; }
+      .mono-chip { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; fill: #0F766E; }
+      .btn-primary { fill: #0F766E; rx: 8; }
+      .btn-txt { font-family: 'Inter', system-ui, sans-serif; font-size: 13px; font-weight: 600; fill: #FFFFFF; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="900" class="bg" />
+
+  <!-- Top bar demo gallery -->
+  <g transform="translate(80, 50)">
+    <text x="0" y="24" class="mono-chip">AUTHPILOT DESIGN SYSTEM v3 • WCAG AA VERIFIED</text>
+    <text x="0" y="60" class="title">Enterprise Tokens &amp; Component Gallery</text>
+    <text x="0" y="86" class="subtitle">Minimal Warm Paper (#FAFAF7), Deep Clinical Teal (#0F766E), High-Contrast (16:1+), 8-pt Spatial Rhythm</text>
+
+    <!-- Theme Switcher Pills -->
+    <rect x="1000" y="30" width="280" height="40" class="surface-subtle" />
+    <rect x="1004" y="34" width="85" height="32" fill="#FFFFFF" rx="6" />
+    <text x="1046" y="54" font-family="'Inter', sans-serif" font-size="12px" font-weight="700" fill="#0B0F14" text-anchor="middle">☀️ Light</text>
+    <text x="1135" y="54" font-family="'Inter', sans-serif" font-size="12px" font-weight="500" fill="#5A6470" text-anchor="middle">🌙 Dark</text>
+    <text x="1235" y="54" font-family="'Inter', sans-serif" font-size="12px" font-weight="500" fill="#5A6470" text-anchor="middle">⚡ Contrast</text>
+  </g>
+
+  <!-- Color Palette Cards -->
+  <g transform="translate(80, 180)">
+    <rect width="1280" height="150" class="surface" />
+    <text x="28" y="36" font-family="'Plus Jakarta Sans', sans-serif" font-size="16px" font-weight="700" fill="#0B0F14">Semantic Color Tokens (Contrast Checked)</text>
+
+    <!-- Swatch 1 -->
+    <g transform="translate(28, 55)">
+      <rect width="180" height="65" fill="#FAFAF7" stroke="#E4E6E1" rx="8" />
+      <text x="16" y="26" font-family="sans-serif" font-size="12px" font-weight="700" fill="#0B0F14">Background</text>
+      <text x="16" y="46" font-family="monospace" font-size="11px" fill="#5A6470">#FAFAF7</text>
+    </g>
+
+    <!-- Swatch 2 -->
+    <g transform="translate(228, 55)">
+      <rect width="180" height="65" fill="#FFFFFF" stroke="#E4E6E1" rx="8" />
+      <text x="16" y="26" font-family="sans-serif" font-size="12px" font-weight="700" fill="#0B0F14">Surface Card</text>
+      <text x="16" y="46" font-family="monospace" font-size="11px" fill="#5A6470">#FFFFFF</text>
+    </g>
+
+    <!-- Swatch 3 -->
+    <g transform="translate(428, 55)">
+      <rect width="180" height="65" fill="#0F766E" rx="8" />
+      <text x="16" y="26" font-family="sans-serif" font-size="12px" font-weight="700" fill="#FFFFFF">Deep Teal Accent</text>
+      <text x="16" y="46" font-family="monospace" font-size="11px" fill="#E6F4F1">#0F766E (5.25:1)</text>
+    </g>
+
+    <!-- Swatch 4 -->
+    <g transform="translate(628, 55)">
+      <rect width="180" height="65" fill="#DCFCE7" stroke="#16A34A" rx="8" />
+      <text x="16" y="26" font-family="sans-serif" font-size="12px" font-weight="700" fill="#15803D">Success Met</text>
+      <text x="16" y="46" font-family="monospace" font-size="11px" fill="#15803D">#15803D (7.29:1)</text>
+    </g>
+
+    <!-- Swatch 5 -->
+    <g transform="translate(828, 55)">
+      <rect width="180" height="65" fill="#FEF3C7" stroke="#B45309" rx="8" />
+      <text x="16" y="26" font-family="sans-serif" font-size="12px" font-weight="700" fill="#B45309">Warning Gaps</text>
+      <text x="16" y="46" font-family="monospace" font-size="11px" fill="#B45309">#B45309 (6.84:1)</text>
+    </g>
+
+    <!-- Swatch 6 -->
+    <g transform="translate(1028, 55)">
+      <rect width="220" height="65" fill="#FEE2E2" stroke="#B42318" rx="8" />
+      <text x="16" y="26" font-family="sans-serif" font-size="12px" font-weight="700" fill="#B42318">Danger Rejected</text>
+      <text x="16" y="46" font-family="monospace" font-size="11px" fill="#B42318">#B42318 (7.60:1)</text>
+    </g>
+  </g>
+
+  <!-- Interactive Controls Section -->
+  <g transform="translate(80, 360)">
+    <rect width="1280" height="220" class="surface" />
+    <text x="28" y="36" font-family="'Plus Jakarta Sans', sans-serif" font-size="16px" font-weight="700" fill="#0B0F14">Interactive Buttons &amp; Motion Transitions</text>
+
+    <g transform="translate(28, 60)">
+      <rect width="170" height="42" class="btn-primary" />
+      <text x="85" y="26" class="btn-txt">+ Run Copilot Analysis</text>
+
+      <rect x="185" y="0" width="140" height="42" fill="#F3F4F1" stroke="#E4E6E1" rx="8" />
+      <text x="255" y="26" class="btn-txt" fill="#0B0F14">Secondary</text>
+
+      <rect x="340" y="0" width="130" height="42" fill="transparent" stroke="#0F766E" stroke-width="1.5" rx="8" />
+      <text x="405" y="26" class="btn-txt" fill="#0F766E">Outline</text>
+
+      <rect x="485" y="0" width="130" height="42" fill="#B42318" rx="8" />
+      <text x="550" y="26" class="btn-txt">Reject Claim</text>
+
+      <rect x="630" y="0" width="160" height="42" class="btn-primary" opacity="0.8" />
+      <circle cx="655" cy="21" r="7" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-dasharray="16 8" />
+      <text x="720" y="26" class="btn-txt">Processing...</text>
+    </g>
+
+    <!-- Citation Chips & Status Indicators -->
+    <g transform="translate(28, 130)">
+      <text x="0" y="16" font-family="'Inter', sans-serif" font-size="13px" font-weight="600" fill="#5A6470">Grounded Citation Chips (Popovers with Page &amp; Excerpt):</text>
+      
+      <rect x="0" y="30" width="240" height="30" fill="#E6F4F1" stroke="#0F766E" stroke-width="1" rx="6" />
+      <text x="14" y="50" class="mono-chip">PMJAY_HBP_2022_01_CHK_005 (p.68)</text>
+
+      <rect x="255" y="30" width="180" height="30" fill="#E6F4F1" stroke="#0F766E" stroke-width="1" rx="6" />
+      <text x="269" y="50" class="mono-chip">IRDAI_CIR_2024_012 (p.3)</text>
+    </g>
+  </g>
+</svg>

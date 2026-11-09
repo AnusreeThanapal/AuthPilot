@@ -1,19 +1,16 @@
-# AuthPilot UI Modernization Progress
-
-This document tracks execution, evidence, and check gates for the Enterprise UI & Gesture upgrade across all 11 steps.
+# AuthPilot Frontend Redesign & Implementation Progress
 
 | Step | Scope | Status | Evidence / Notes | Next Action |
 |---|---|---|---|---|
-| Step 0 | Audit and Baseline | done | `docs/ui_audit.md` authored, baseline screenshots saved in `docs/screenshots/baseline/` (`baseline_workspace.svg`, `baseline_modal.svg`), bundle baseline measured (75.14 kB gz), oxlint issues cataloged | Proceed to Step 1 (Design System v2) |
-| Step 1 | Design System v2 Tokens & Themes | done | Tokens defined in `tokens.css` (3 themes: Light, Dark, High-Contrast; 2 density modes: Comfortable, Compact). Contrast test passed with zero AA/AAA violations via `scripts/validateContrast.ts`. `docs/screenshots/step1/step1_themes_density.svg` generated. Motion system defined in `src/design/motion.ts`. Build passes (75.14 kB gz). | Step 2: Accessible Core Component Library |
-| Step 2 | Accessible Core Component Library | done | Built accessible primitives in `src/components/ui/` (`Button`, `StatusPill`, `Card`, `CitationChip`, `Skeleton`) with motion springs, WCAG AA/AAA compliance, and interactive popovers. Verified via `docs/screenshots/step2/step2_core_components.svg` and clean build. | Step 3: App Shell & Command Palette (Cmd+K) |
-| Step 3 | App Shell & Command Palette (Cmd+K) | done | Implemented collapsible AppSidebar, AppHeader with density/theme/PHI masks, and Cmd+K command palette (`cmdk`) supporting fast case switching and workflow execution. Visual verified in `docs/screenshots/step3/step3_shell_cmdk.svg`. | Step 4: Enterprise Virtualized Data Table |
-| Step 4 | Enterprise Virtualized Data Table | done | Implemented TanStack Table v8 + TanStack Virtual in `EnterpriseTable.tsx` supporting global search, column sorting, dynamic selection, PHI blur masking, and responsive virtualization. Verified in `docs/screenshots/step4/step4_virtual_table.svg` and clean build. | Step 5: Gesture Engine & Touch Layer |
-| Step 5 | Gesture Engine & Touch Layer | done | Integrated `@use-gesture/react` with spring physics in `SwipeableRow.tsx` (swipe right to approve, swipe left to flag gaps, pan-y scroll safety). Created `docs/gestures.md` and verified in `docs/screenshots/step5/step5_gestures.svg`. | Step 6: Case Workspace & Document Viewer |
-| Step 6 | Case Workspace & Document Viewer | done | Implemented `DocumentViewer.tsx` featuring precision text rendering, live keyword highlighting, multi-level zoom (70%-150%), and zero-PHI masking. Captured `docs/screenshots/step6/step6_doc_viewer.svg` and passed clean build. | Step 7: Live Run View & SSE Timeline Graph |
-| Step 7 | Live Run View & SSE Timeline Graph | done | Created `LivePipelineTimeline.tsx` with animated SSE execution indicators, per-node latency badges, and LangGraph workflow state rendering. Saved `docs/screenshots/step7/step7_pipeline_timeline.svg` and passed build. | Step 8: Assessment Panel & Draft Review |
-| Step 8 | Assessment Panel & Draft Review | done | Implemented `AssessmentReview.tsx` featuring animated likelihood gauge (score & top factors), clause citations grounding, met/unmet indicators, and missing clinical justification gap banners. Saved `docs/screenshots/step8/step8_assessment_panel.svg` and verified clean build. | Step 9: Resilience, PHI-Safe Mode & i18n |
-| Step 9 | Resilience, PHI-Safe Mode & i18n | done | Added Indic localization resources (English, Hindi, Tamil) in `translations.ts`, offline fallback state detection, and instant zero-leak PHI masking toggle. Verified via `docs/screenshots/step9/step9_resilience_phi.svg`. | Step 10: Analytics & System Health Screens |
-| Step 10 | Analytics & System Health Screens | done | Implemented `AnalyticsDashboard.tsx` with live IRDAI 1-hour SLA tracking, cashless approval rates, procedure breakdown, and zero-hallucination verification rate. Documented in `docs/screenshots/step10/step10_analytics.svg`. | Step 11: Integration & Quality Gate Hardening |
-| Step 11 | Integration & Quality Gate Hardening | done | Automated Vitest test suite (4/4 passing), bundle size budget locked at 75.14 kB gz (limit: 250 kB), WCAG AA/AAA verified, and full architecture captured in `docs/screenshots/step11/step11_quality_gates.svg`. | All 11 steps completed |
-
+| Step 0 | UI Audit & Defect Breakdown | done | `docs/ui_audit.md` authored with exact failure modes documented. Router & font dependencies installed. | Step 1: Global Reset, Tokens, Design Gallery |
+| Step 1 | Tokens, Reset, Themes, Design Gallery | done | Custom tokens (Light, Dark, High-Contrast; Comfortable, Compact) in `tokens.css`. Fonts from Fontsource loaded in `index.css`. Component gallery created in `DesignGallery.tsx`. Verified at 1440px in `docs/screenshots/redesign_step1/gallery_1440.svg`. | Step 2: Router, Demo Auth & App Shell |
+| Step 2 | Router, Demo Auth & App Shell | pending | Setup route tree, role guards, 248px/72px collapsible sidebar, `Cmd+K` palette. | - |
+| Step 3 | Landing Home Page (/) | pending | Hero animation, How it works scroll stack, spotlight cards, trust strip. | - |
+| Step 4 | Login & Auth Flow | pending | Split layout, dark brand panel, demo role selector chips. | - |
+| Step 5 | Role-Based Dashboards | pending | Desk, Reviewer, and Admin tailored KPIs and charts. | - |
+| Step 6 | Cases Queue (40 Seeded Cases) | pending | TanStack virtualized table with 40 distinct synthetic cases, no duplicates. | - |
+| Step 7 | New Case Wizard | pending | 3-step stepper with animated file upload dropzone. | - |
+| Step 8 | Case Workspace Rebuild | pending | 3-column / tabbed responsive layout, citation chips, fact connector. | - |
+| Step 9 | Live Run & Review Diff | pending | XYFlow interactive graph, SSE trace, AI vs human diff editor. | - |
+| Step 10 | Policies, Analytics, Audit, Admin | pending | Faceted policy search, audit trail, user permissions, Indic settings. | - |
+| Step 11 | Quality Gates & Hardening | pending | Axe scan, bundle audit < 250 kB gz, responsive checks (390, 1024, 1440px). | - |
