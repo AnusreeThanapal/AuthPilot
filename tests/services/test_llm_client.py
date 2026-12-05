@@ -20,3 +20,4 @@ def test_provider_fallback_when_credentials_missing(monkeypatch):
     # Generates with graceful fallback to MockLLM
     result = client.generate("clinical extraction", schema_name="ClinicalFacts")
     assert "M17.1" in result
+

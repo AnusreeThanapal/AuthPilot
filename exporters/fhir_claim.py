@@ -148,3 +148,4 @@ def export_nhcx_fhir_preauth_bundle(case: Case, draft: DraftRequest) -> Dict[str
         ]
     }
     return bundle
+

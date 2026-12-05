@@ -24,3 +24,4 @@ PROPOSED SURGICAL PROCEDURE:
 - Emergency Repeat Lower Segment Caesarean Section (LSCS) with neonatal standby.
 - Procedure Code: SG022 / O82.0
 - Estimated Hospitalization Cost: Rs. 65,000 (inclusive of 4-day stay, nursery care, and anaesthetist fees).
+

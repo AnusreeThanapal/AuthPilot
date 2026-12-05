@@ -200,3 +200,4 @@ export const CaseLayout: React.FC = () => {
     </div>
   );
 };
+

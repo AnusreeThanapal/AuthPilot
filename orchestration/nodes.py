@@ -226,3 +226,4 @@ def finalize_node(state: AuthPilotState) -> Dict[str, Any]:
         details={"status": "completed", "review": state.get("review")}
     )
     return {"trace": trace}
+

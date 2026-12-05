@@ -18,3 +18,4 @@ def test_retriever_excludes_us_by_default():
     results = retriever.search("Medicare spinal fusion", filters={"jurisdiction": "IN"}, k=5)
     for r in results:
         assert r["citation"].jurisdiction == "IN"
+

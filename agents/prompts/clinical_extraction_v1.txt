@@ -9,3 +9,4 @@ FIELDS:
 - comorbidities: list of diagnosed conditions
 - investigations: list of documented lab or imaging findings with exact values
 - conservative_treatment_history: duration and nature of prior non-surgical therapy
+

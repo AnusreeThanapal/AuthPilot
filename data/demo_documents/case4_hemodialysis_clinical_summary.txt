@@ -31,3 +31,4 @@ PROPOSED TREATMENT:
 - Maintenance Hemodialysis Sessions (Package SN001).
 - Frequency: 3 sessions per week (12 sessions per monthly pre-authorization approval).
 - Package Rate: Rs. 1,500 per session under PM-JAY. Total monthly pre-auth: Rs. 18,000.
+

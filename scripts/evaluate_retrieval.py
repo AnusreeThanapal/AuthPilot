@@ -108,3 +108,4 @@ def evaluate_retrieval():
 
 if __name__ == "__main__":
     evaluate_retrieval()
+

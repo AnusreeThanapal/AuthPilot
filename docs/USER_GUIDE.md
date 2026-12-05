@@ -195,3 +195,4 @@ Accessible from the persistent **App Shell Top Bar** and **Sidebar**:
 | **Density Toggle** | Switches between **Comfortable** and **Compact** spacing |
 | **Bell Icon** | Opens the **SLA & Desk Alerts** slide-over drawer |
 | **Demo Role Switch** (Sidebar) | Instantly previews the app as **Desk**, **Reviewer**, or **Admin** |
+

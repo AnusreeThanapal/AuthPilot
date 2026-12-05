@@ -36,3 +36,4 @@ This document lists official Indian health insurance regulatory, public scheme, 
 - **Official Portal:** https://stw.icmr.org.in/
 - **Target File:** `data/raw/india/icmr_treatment_workflows.pdf`
 - **Key Clauses:** Indications for regular maintenance hemodialysis, total knee arthroplasty indications and pre-operative checklist.
+

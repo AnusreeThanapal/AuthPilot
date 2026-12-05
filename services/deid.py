@@ -52,3 +52,4 @@ class DeidentificationService:
         return text, mapping
 
 deidentifier = DeidentificationService()
+

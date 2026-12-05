@@ -40,3 +40,4 @@ def test_nhcx_fhir_preauth_bundle_structure():
     assert claim_entry["total"]["currency"] == "INR"
     assert claim_entry["total"]["value"] == 80000.0
     assert "SB040" in claim_entry["item"][0]["productOrService"]["coding"][0]["code"]
+

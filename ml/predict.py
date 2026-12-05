@@ -42,3 +42,4 @@ def predict_approval_likelihood(features: Dict[str, Any]) -> float:
     cost_ratio = features.get("estimate_to_package_ratio", 1.0)
     score = min(1.0, max(0.1, doc_ratio * 0.7 + (1.0 / max(1.0, cost_ratio)) * 0.3))
     return float(round(score, 2))
+

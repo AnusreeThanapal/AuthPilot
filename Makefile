@@ -12,3 +12,4 @@ run-api:
 
 run-web:
 	cd frontend && npm run dev
+

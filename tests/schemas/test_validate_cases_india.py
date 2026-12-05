@@ -15,3 +15,4 @@ def test_all_india_cases_validate_against_schema():
         case_obj = Case(**data)
         assert case_obj.id.startswith("CASE_IND_")
         assert case_obj.procedure_code in ["SB040", "SE020A", "SC012", "SN001", "SG022"]
+

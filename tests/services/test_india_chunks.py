@@ -29,3 +29,4 @@ def test_us_chunks_tagged():
     for chunk in chunks:
         assert chunk["jurisdiction"] == "US"
         assert "chunk_hash" in chunk
+

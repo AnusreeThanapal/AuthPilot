@@ -35,3 +35,4 @@ PROPOSED SURGICAL PROCEDURE:
 - Emergency Percutaneous Transluminal Coronary Angioplasty (PTCA) with single Drug Eluting Stent (DES) to mid-LAD.
 - Procedure Code: SC012 / I21.4
 - Estimated Package Cost: Rs. 1,45,000 (inclusive of DES billed at NPPA ceiling price).
+

@@ -28,3 +28,4 @@ def record_audit_event(
         return event_id
     finally:
         session.close()
+
