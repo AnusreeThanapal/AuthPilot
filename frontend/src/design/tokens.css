@@ -1,9 +1,9 @@
 /* =========================================================================
-   AUTHPILOT ENTERPRISE DESIGN SYSTEM v3 TOKENS
-   Minimal, Aesthetic, High-Contrast Palette
-   Light: Warm paper #FAFAF7, deep teal accent #0F766E, ink #0B0F14
-   Dark: Deep slate #0B0F14, teal #2DD4BF, ink #F4F6F8
-   High Contrast: #FFFFFF / #000000 with 16:1+ ratios
+   AUTHPILOT HIGH-CONTRAST DESIGN SYSTEM v4 TOKENS
+   Light: Warm Stone Canvas (#F3F4EF), Crisp White Cards (#FFFFFF),
+          Midnight Slate Sidebar (#0F172A), Deep Clinical Teal (#0A6860)
+   Dark: Deep Obsidian (#090D14), Slate Surface (#111824), Bright Teal (#2DD4BF)
+   High Contrast: Pure White / Pure Black (16:1+)
    ========================================================================= */
 
 :root {
@@ -13,130 +13,212 @@
   --font-mono: 'JetBrains Mono', ui-monospace, Menlo, Monaco, monospace;
 
   /* Typography Scale */
-  --text-xs: 0.75rem;    /* 12px */
-  --text-sm: 0.875rem;   /* 14px */
-  --text-base: 1rem;     /* 16px */
-  --text-lg: 1.125rem;   /* 18px */
-  --text-xl: 1.25rem;    /* 20px */
-  --text-2xl: 1.5rem;    /* 24px */
-  --text-3xl: 1.75rem;   /* 28px */
-  --text-4xl: 2.25rem;   /* 36px */
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.75rem;
 
   /* Radius Scale */
-  --radius-sm: 0.375rem; /* 6px */
-  --radius-md: 0.5rem;   /* 8px */
-  --radius-lg: 0.75rem;  /* 12px */
-  --radius-xl: 1rem;     /* 16px */
-  --radius-2xl: 1.5rem;  /* 24px */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
   --radius-full: 9999px;
 
-  /* Elevation Scale */
-  --shadow-xs: 0 1px 2px rgba(11, 15, 20, 0.04);
-  --shadow-sm: 0 2px 4px rgba(11, 15, 20, 0.05), 0 1px 2px rgba(11, 15, 20, 0.03);
-  --shadow-md: 0 8px 16px -4px rgba(11, 15, 20, 0.08), 0 2px 6px -2px rgba(11, 15, 20, 0.04);
-  --shadow-lg: 0 20px 25px -5px rgba(11, 15, 20, 0.1), 0 8px 10px -6px rgba(11, 15, 20, 0.05);
+  /* Spacing & Density (Comfortable Default) */
+  --space-4: 24px;
+  --density-row-height: 54px;
+  --density-card-padding: 28px;
+  --density-gap: 28px;
 
-  /* Density Default: Comfortable */
-  --density-row-height: 48px;
-  --density-card-padding: 24px;
-  --density-gap: 24px;
+  /* Elevation */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 6px 16px -4px rgba(15, 23, 42, 0.1), 0 2px 6px -2px rgba(15, 23, 42, 0.05);
+  --shadow-lg: 0 16px 32px -6px rgba(15, 23, 42, 0.14), 0 6px 12px -4px rgba(15, 23, 42, 0.06);
+  --shadow-xl: 0 24px 48px -12px rgba(15, 23, 42, 0.2);
 
-  /* --- LIGHT THEME (Minimal Warm Paper + Deep Teal) --- */
-  --color-bg: #FAFAF7;
+  /* --- LIGHT THEME (High-Contrast Daylight Editorial) --- */
+  --color-bg: #F1F3EE;
   --color-surface: #FFFFFF;
-  --color-surface-subtle: #F3F4F1;
-  --color-surface-raised: #FFFFFF;
-  --color-surface-overlay: rgba(11, 15, 20, 0.5);
+  --color-surface-card: #FFFFFF;
+  --color-surface-raised: #E8ECE6;
+  --color-surface-subtle: #F7F8F5;
+  --color-surface-overlay: rgba(10, 15, 26, 0.6);
 
-  --color-border: #E4E6E1;
-  --color-border-subtle: #ECEEEA;
-  --color-border-focus: #0F766E;
+  /* High-Contrast Sidebar Chrome */
+  --color-sidebar-bg: #0F172A;
+  --color-sidebar-border: #1E293B;
+  --color-sidebar-ink: #F8FAFC;
+  --color-sidebar-muted: #94A3B8;
+  --color-sidebar-active-bg: #134E4A;
+  --color-sidebar-active-ink: #5EEAD4;
 
-  --color-ink: #0B0F14;
-  --color-ink-secondary: #3E4754;
-  --color-ink-muted: #5A6470;
+  /* Crisp Borders */
+  --color-border: #CFD5CC;
+  --color-border-subtle: #DCE1D9;
+  --color-border-strong: #94A3B8;
+  --color-border-focus: #0A6860;
 
-  --color-accent: #0F766E;
-  --color-accent-hover: #0D635C;
+  /* Ink Hierarchy */
+  --color-ink: #0A0F1A;
+  --color-text-primary: #0A0F1A;
+  --color-ink-secondary: #27303F;
+  --color-text-secondary: #27303F;
+  --color-ink-muted: #4B5565;
+  --color-text-muted: #4B5565;
+
+  /* Accent: Deep Clinical Teal */
+  --color-accent: #0A6860;
+  --color-accent-base: #0A6860;
+  --color-accent-hover: #08524B;
+  --color-accent-text: #0A6860;
   --color-accent-contrast: #FFFFFF;
-  --color-accent-subtle: #E6F4F1;
+  --color-accent-subtle: #E0F2EE;
 
-  /* Semantic Roles */
-  --color-success: #15803D;
-  --color-success-subtle: #DCFCE7;
-  --color-warning: #B45309;
+  /* High-Contrast Semantic Status Roles */
+  --color-success: #065F46;
+  --color-status-success: #065F46;
+  --color-success-subtle: #D1FAE5;
+  --color-status-success-subtle: #D1FAE5;
+
+  --color-warning: #92400E;
+  --color-status-warning: #92400E;
   --color-warning-subtle: #FEF3C7;
-  --color-danger: #B42318;
+  --color-status-warning-subtle: #FEF3C7;
+
+  --color-danger: #991B1B;
+  --color-status-danger: #991B1B;
   --color-danger-subtle: #FEE2E2;
-  --color-info: #1D4ED8;
+  --color-status-danger-subtle: #FEE2E2;
+
+  --color-info: #1E40AF;
+  --color-status-info: #1E40AF;
   --color-info-subtle: #DBEAFE;
+  --color-status-info-subtle: #DBEAFE;
 }
 
 /* --- DARK THEME --- */
 [data-theme='dark'] {
-  --color-bg: #0B0F14;
-  --color-surface: #121820;
-  --color-surface-subtle: #182029;
-  --color-surface-raised: #1A222C;
-  --color-surface-overlay: rgba(4, 8, 12, 0.7);
+  --color-bg: #080C12;
+  --color-surface: #111822;
+  --color-surface-card: #111822;
+  --color-surface-raised: #1B2432;
+  --color-surface-subtle: #161F2C;
+  --color-surface-overlay: rgba(2, 6, 12, 0.8);
 
-  --color-border: #232C36;
-  --color-border-subtle: #1C242E;
+  --color-sidebar-bg: #05080D;
+  --color-sidebar-border: #1E293B;
+  --color-sidebar-ink: #F8FAFC;
+  --color-sidebar-muted: #94A3B8;
+  --color-sidebar-active-bg: #0F2E2C;
+  --color-sidebar-active-ink: #2DD4BF;
+
+  --color-border: #263142;
+  --color-border-subtle: #1E2836;
+  --color-border-strong: #475569;
   --color-border-focus: #2DD4BF;
 
-  --color-ink: #F4F6F8;
+  --color-ink: #F8FAFC;
+  --color-text-primary: #F8FAFC;
   --color-ink-secondary: #CBD5E1;
-  --color-ink-muted: #9AA5B1;
+  --color-text-secondary: #CBD5E1;
+  --color-ink-muted: #94A3B8;
+  --color-text-muted: #94A3B8;
 
   --color-accent: #2DD4BF;
-  --color-accent-hover: #5EEAD4;
+  --color-accent-base: #14B8A6;
+  --color-accent-hover: #0D9488;
+  --color-accent-text: #5EEAD4;
   --color-accent-contrast: #04211D;
-  --color-accent-subtle: #0E2B29;
+  --color-accent-subtle: #0D2E2B;
 
-  --color-success: #22C55E;
+  --color-success: #4ADE80;
+  --color-status-success: #4ADE80;
   --color-success-subtle: #052E16;
-  --color-warning: #F59E0B;
+  --color-status-success-subtle: #052E16;
+
+  --color-warning: #FBBF24;
+  --color-status-warning: #FBBF24;
   --color-warning-subtle: #451A03;
-  --color-danger: #EF4444;
+  --color-status-warning-subtle: #451A03;
+
+  --color-danger: #F87171;
+  --color-status-danger: #F87171;
   --color-danger-subtle: #450A0A;
-  --color-info: #3B82F6;
+  --color-status-danger-subtle: #450A0A;
+
+  --color-info: #60A5FA;
+  --color-status-info: #60A5FA;
   --color-info-subtle: #172554;
+  --color-status-info-subtle: #172554;
 }
 
 /* --- HIGH CONTRAST THEME --- */
 [data-theme='high-contrast'] {
   --color-bg: #FFFFFF;
   --color-surface: #FFFFFF;
-  --color-surface-subtle: #F0F0F0;
-  --color-surface-raised: #FFFFFF;
-  --color-surface-overlay: rgba(0, 0, 0, 0.85);
+  --color-surface-card: #FFFFFF;
+  --color-surface-raised: #F1F5F9;
+  --color-surface-subtle: #F8FAFC;
+  --color-surface-overlay: rgba(0, 0, 0, 0.9);
+
+  --color-sidebar-bg: #000000;
+  --color-sidebar-border: #FFFFFF;
+  --color-sidebar-ink: #FFFFFF;
+  --color-sidebar-muted: #E2E8F0;
+  --color-sidebar-active-bg: #FFFFFF;
+  --color-sidebar-active-ink: #000000;
 
   --color-border: #000000;
   --color-border-subtle: #000000;
+  --color-border-strong: #000000;
   --color-border-focus: #000000;
 
   --color-ink: #000000;
+  --color-text-primary: #000000;
   --color-ink-secondary: #000000;
-  --color-ink-muted: #222222;
+  --color-text-secondary: #000000;
+  --color-ink-muted: #1E293B;
+  --color-text-muted: #1E293B;
 
-  --color-accent: #005A50;
-  --color-accent-hover: #003E37;
+  --color-accent: #004D40;
+  --color-accent-base: #004D40;
+  --color-accent-hover: #00332A;
+  --color-accent-text: #004D40;
   --color-accent-contrast: #FFFFFF;
   --color-accent-subtle: #E0F2F1;
 
-  --color-success: #006020;
-  --color-success-subtle: #E8F5E9;
-  --color-warning: #804000;
-  --color-warning-subtle: #FFF3E0;
-  --color-danger: #900000;
-  --color-danger-subtle: #FFEBEE;
-  --color-info: #003399;
-  --color-info-subtle: #E3F2FD;
+  --color-success: #005018;
+  --color-status-success: #005018;
+  --color-success-subtle: #DCFCE7;
+  --color-status-success-subtle: #DCFCE7;
+
+  --color-warning: #713F12;
+  --color-status-warning: #713F12;
+  --color-warning-subtle: #FEF9C3;
+  --color-status-warning-subtle: #FEF9C3;
+
+  --color-danger: #7F1D1D;
+  --color-status-danger: #7F1D1D;
+  --color-danger-subtle: #FEE2E2;
+  --color-status-danger-subtle: #FEE2E2;
+
+  --color-info: #1E3A8A;
+  --color-status-info: #1E3A8A;
+  --color-info-subtle: #DBEAFE;
+  --color-status-info-subtle: #DBEAFE;
 }
 
 /* --- COMPACT DENSITY OVERRIDE --- */
 [data-density='compact'] {
-  --density-row-height: 38px;
-  --density-card-padding: 16px;
-  --density-gap: 16px;
+  --space-4: 16px;
+  --density-row-height: 40px;
+  --density-card-padding: 18px;
+  --density-gap: 18px;
 }

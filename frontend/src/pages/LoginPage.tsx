@@ -55,7 +55,7 @@ export const LoginPage: React.FC = () => {
             <span>IRDAI 1-Hour Cashless SLA Ready</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-white">
             "Every clinical justification cited. Zero hallucinated policy clauses."
           </h1>
 

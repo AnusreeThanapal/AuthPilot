@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #FAFAF7; }
+      .surface { fill: #FFFFFF; stroke: #E4E6E1; stroke-width: 1; rx: 16; }
+      .sidebar { fill: #FFFFFF; stroke: #E4E6E1; stroke-width: 1; }
+      .topbar { fill: #FFFFFF; stroke: #E4E6E1; stroke-width: 1; }
+      .title { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 800; fill: #0B0F14; letter-spacing: -0.015em; }
+      .body-txt { font-family: 'Inter', system-ui, sans-serif; font-size: 13px; fill: #3E4754; }
+      .meta-txt { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; fill: #5A6470; }
+      .mono-chip { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; fill: #0F766E; }
+      .active-pill { fill: #E6F4F1; rx: 6; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="900" class="bg" />
+
+  <!-- 248px Left Collapsible Sidebar -->
+  <rect x="0" y="0" width="248" height="900" class="sidebar" />
+  
+  <!-- Sidebar Header -->
+  <g transform="translate(24, 20)">
+    <rect width="32" height="32" fill="#0F766E" rx="8" />
+    <text x="44" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="16px" font-weight="800" fill="#0B0F14">AuthPilot</text>
+    <text x="44" y="34" font-family="'Inter', sans-serif" font-size="9px" font-weight="700" fill="#0F766E" letter-spacing="0.05em">INDIA CASHLESS</text>
+  </g>
+
+  <!-- Sidebar Nav Links -->
+  <g transform="translate(16, 85)">
+    <text x="8" y="10" font-family="'Inter', sans-serif" font-size="10px" font-weight="800" fill="#5A6470" letter-spacing="0.05em">WORKDESK</text>
+    
+    <rect x="0" y="20" width="216" height="36" class="active-pill" />
+    <text x="16" y="43" font-family="'Inter', sans-serif" font-size="12px" font-weight="700" fill="#0F766E">Dashboard</text>
+
+    <text x="16" y="79" font-family="'Inter', sans-serif" font-size="12px" font-weight="500" fill="#3E4754">Cases Queue (40)</text>
+    <text x="16" y="115" font-family="'Inter', sans-serif" font-size="12px" font-weight="500" fill="#3E4754">+ New Pre-Auth</text>
+
+    <text x="8" y="165" font-family="'Inter', sans-serif" font-size="10px" font-weight="800" fill="#5A6470" letter-spacing="0.05em">KNOWLEDGE</text>
+    <text x="16" y="195" font-family="'Inter', sans-serif" font-size="12px" font-weight="500" fill="#3E4754">Policies Explorer</text>
+    <text x="16" y="231" font-family="'Inter', sans-serif" font-size="12px" font-weight="500" fill="#3E4754">Desk Analytics</text>
+
+    <text x="8" y="280" font-family="'Inter', sans-serif" font-size="10px" font-weight="800" fill="#5A6470" letter-spacing="0.05em">GOVERNANCE</text>
+    <text x="16" y="310" font-family="'Inter', sans-serif" font-size="12px" font-weight="500" fill="#3E4754">Audit Trail</text>
+    <text x="16" y="346" font-family="'Inter', sans-serif" font-size="12px" font-weight="500" fill="#3E4754">System Health</text>
+  </g>
+
+  <!-- Top bar (64px) -->
+  <g transform="translate(248, 0)">
+    <rect width="1192" height="64" class="topbar" />
+    <text x="32" y="37" font-family="'Inter', sans-serif" font-size="12px" font-weight="600" fill="#5A6470">
+      AuthPilot / <tspan fill="#0B0F14" font-weight="700">Hospital Portal • DESK WORKSPACE</tspan>
+    </text>
+
+    <!-- Topbar controls -->
+    <rect x="740" y="16" width="220" height="32" fill="#F3F4F1" stroke="#E4E6E1" rx="8" />
+    <text x="755" y="36" font-family="'Inter', sans-serif" font-size="11px" fill="#5A6470">Search cases &amp; actions...</text>
+
+    <!-- SLA Badge -->
+    <rect x="975" y="16" width="130" height="32" fill="#DCFCE7" stroke="#16A34A" rx="16" />
+    <text x="990" y="36" font-family="'Inter', sans-serif" font-size="11px" font-weight="700" fill="#15803D">IRDAI 1-Hr SLA</text>
+
+    <rect x="1115" y="16" width="45" height="32" fill="#FFFFFF" stroke="#E4E6E1" rx="8" />
+    <text x="1126" y="36" font-family="'Inter', sans-serif" font-size="11px" font-weight="700" fill="#3E4754">PHI</text>
+  </g>
+
+  <!-- Main Content Area: Case Workspace Redesign -->
+  <g transform="translate(280, 88)">
+    <!-- Header Banner -->
+    <rect width="1128" height="90" class="surface" />
+    <g transform="translate(28, 24)">
+      <rect width="110" height="22" fill="#E6F4F1" stroke="#0F766E" rx="4" />
+      <text x="12" y="15" class="mono-chip">CASE_IND_001</text>
+      
+      <text x="125" y="18" class="title">Total Knee Replacement Unilateral (BM014)</text>
+      
+      <rect x="520" y="2" width="110" height="20" fill="#DCFCE7" stroke="#16A34A" rx="10" />
+      <text x="532" y="16" font-family="'Inter', sans-serif" font-size="10px" font-weight="700" fill="#15803D">READY FOR REVIEW</text>
+
+      <text x="0" y="45" class="meta-txt">
+        Patient: <tspan fill="#0B0F14" font-weight="600">SYNTHETIC-PT-01 (64/F)</tspan> • Payer: <tspan fill="#0B0F14" font-weight="600">NHA AB PM-JAY</tspan> • Package Rate: <tspan fill="#0B0F14" font-weight="700">₹80,000</tspan>
+      </text>
+    </g>
+
+    <!-- 3-Column Equal Grid (1280px+ desktop layout) -->
+    <g transform="translate(0, 114)">
+      <!-- Col 1: Clinical Facts -->
+      <g transform="translate(0, 0)">
+        <rect width="360" height="640" class="surface" />
+        <g transform="translate(24, 28)">
+          <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14px" font-weight="700" fill="#0B0F14">Extracted Clinical Facts</text>
+          <line x1="0" y1="12" x2="312" y2="12" stroke="#E4E6E1" />
+
+          <text x="0" y="38" class="meta-txt" font-weight="700">PRIMARY DIAGNOSIS</text>
+          <rect x="0" y="46" width="312" height="34" fill="#F3F4F1" stroke="#E4E6E1" rx="6" />
+          <text x="12" y="68" class="body-txt" font-weight="600">Knee Osteoarthritis (M17.11)</text>
+
+          <text x="0" y="105" class="meta-txt" font-weight="700">INVESTIGATIONS &amp; IMAGING</text>
+          <rect x="0" y="113" width="312" height="70" fill="#F3F4F1" stroke="#E4E6E1" rx="6" />
+          <text x="12" y="135" class="body-txt">• Standing AP Knee Radiographs</text>
+          <text x="12" y="153" class="body-txt">• Medial Joint Loss (KL Grade IV)</text>
+          <text x="12" y="171" class="body-txt">• Prominent Tibial Osteophytes</text>
+
+          <text x="0" y="210" class="meta-txt" font-weight="700">CONSERVATIVE THERAPY TRIAL</text>
+          <rect x="0" y="218" width="312" height="80" fill="#F3F4F1" stroke="#E4E6E1" rx="6" />
+          <text x="12" y="240" class="body-txt">Supervised 6-month physiotherapy</text>
+          <text x="12" y="258" class="body-txt">and oral NSAIDs refractory to pain</text>
+          <text x="12" y="276" class="body-txt">relief before arthroplasty election.</text>
+        </g>
+      </g>
+
+      <!-- Col 2: Policy Criteria -->
+      <g transform="translate(384, 0)">
+        <rect width="360" height="640" class="surface" />
+        <g transform="translate(24, 28)">
+          <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14px" font-weight="700" fill="#0B0F14">Coverage Criteria &amp; Grounding</text>
+          <line x1="0" y1="12" x2="312" y2="12" stroke="#E4E6E1" />
+
+          <rect x="0" y="26" width="312" height="90" fill="#F3F4F1" stroke="#E4E6E1" rx="8" />
+          <text x="12" y="48" font-family="'Inter', sans-serif" font-size="12px" font-weight="700" fill="#0B0F14">Radiological Joint Space Loss</text>
+          <text x="240" y="48" font-family="'Inter', sans-serif" font-size="10px" font-weight="700" fill="#15803D">MET ✓</text>
+          <text x="12" y="68" class="meta-txt">Kellgren-Lawrence Grade IV confirmed.</text>
+          <rect x="12" y="78" width="220" height="24" fill="#E6F4F1" stroke="#0F766E" rx="4" />
+          <text x="20" y="94" class="mono-chip">PMJAY_HBP_2022_01 (p.68)</text>
+
+          <!-- Gauge -->
+          <rect x="0" y="130" width="312" height="75" fill="#E6F4F1" stroke="#0F766E" rx="8" />
+          <text x="16" y="156" font-family="'Inter', sans-serif" font-size="12px" font-weight="700" fill="#0F766E">Approval Likelihood Score</text>
+          <text x="245" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-size="22px" font-weight="800" fill="#0F766E">88%</text>
+          <text x="16" y="185" class="meta-txt">Turnaround estimate: &lt; 35 min (IRDAI compliant)</text>
+        </g>
+      </g>
+
+      <!-- Col 3: Cited Draft & Decision -->
+      <g transform="translate(768, 0)">
+        <rect width="360" height="640" class="surface" />
+        <g transform="translate(24, 28)">
+          <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14px" font-weight="700" fill="#0B0F14">Cited Pre-Auth Request</text>
+          <line x1="0" y1="12" x2="312" y2="12" stroke="#E4E6E1" />
+
+          <text x="0" y="38" class="meta-txt" font-weight="700">CLINICAL JUSTIFICATION NARRATIVE</text>
+          <rect x="0" y="46" width="312" height="130" fill="#F3F4F1" stroke="#E4E6E1" rx="8" />
+          <text x="12" y="70" class="body-txt">"Pre-authorization is requested for</text>
+          <text x="12" y="88" class="body-txt">unilateral knee arthroplasty due to</text>
+          <text x="12" y="106" class="body-txt">Grade IV osteoarthritis refractory</text>
+          <text x="12" y="124" class="body-txt">to 6 months conservative care."</text>
+          <rect x="12" y="138" width="160" height="22" fill="#E6F4F1" stroke="#0F766E" rx="4" />
+          <text x="18" y="153" class="mono-chip">§4.2.1 [Verifiable]</text>
+
+          <rect x="0" y="190" width="312" height="40" fill="#DCFCE7" stroke="#16A34A" rx="8" />
+          <text x="12" y="215" font-family="'Inter', sans-serif" font-size="11px" font-weight="600" fill="#15803D">✓ 100% Sentences Cited (Zero Fabrication)</text>
+
+          <!-- Buttons -->
+          <rect x="0" y="245" width="200" height="40" fill="#0F766E" rx="8" />
+          <text x="100" y="270" font-family="'Inter', sans-serif" font-size="12px" font-weight="700" fill="#FFFFFF" text-anchor="middle">Approve &amp; Finalize</text>
+
+          <rect x="210" y="245" width="102" height="40" fill="#FFFFFF" stroke="#B42318" rx="8" />
+          <text x="261" y="270" font-family="'Inter', sans-serif" font-size="12px" font-weight="700" fill="#B42318" text-anchor="middle">Reject</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

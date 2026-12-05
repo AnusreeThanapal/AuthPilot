@@ -1,6 +1,19 @@
 import React from 'react';
 
-export type StatusType = 'draft' | 'in_progress' | 'ready_for_review' | 'approved' | 'rejected' | 'flagged' | 'high' | 'medium' | 'low';
+export type StatusType =
+  | 'draft'
+  | 'in_progress'
+  | 'ready_for_review'
+  | 'awaiting_review'
+  | 'approved'
+  | 'rejected'
+  | 'flagged'
+  | 'met'
+  | 'not_met'
+  | 'unknown'
+  | 'high'
+  | 'medium'
+  | 'low';
 
 export interface StatusPillProps {
   status: StatusType | string;
@@ -12,30 +25,32 @@ export const StatusPill: React.FC<StatusPillProps> = ({ status, label, size = 's
   const norm = status.toLowerCase();
 
   let bg = 'var(--color-surface-raised)';
-  let text = 'var(--color-text-secondary)';
-  let border = 'var(--color-border-subtle)';
-  let dot = 'var(--color-text-muted)';
+  let text = 'var(--color-ink-secondary)';
+  let border = 'var(--color-border)';
+  let dot = 'var(--color-ink-muted)';
+  let pulse = false;
 
-  if (norm.includes('ready') || norm.includes('progress')) {
-    bg = 'var(--color-status-info-subtle)';
-    text = 'var(--color-status-info)';
-    border = 'var(--color-border-subtle)';
-    dot = 'var(--color-status-info)';
-  } else if (norm.includes('approved') || norm.includes('high') || norm.includes('success')) {
-    bg = 'var(--color-status-success-subtle)';
-    text = 'var(--color-status-success)';
-    border = 'var(--color-status-success)';
-    dot = 'var(--color-status-success)';
-  } else if (norm.includes('reject') || norm.includes('flag') || norm.includes('danger')) {
-    bg = 'var(--color-status-danger-subtle)';
-    text = 'var(--color-status-danger)';
-    border = 'var(--color-status-danger)';
-    dot = 'var(--color-status-danger)';
-  } else if (norm.includes('medium') || norm.includes('pending') || norm.includes('warning')) {
-    bg = 'var(--color-status-warning-subtle)';
-    text = 'var(--color-status-warning)';
-    border = 'var(--color-status-warning)';
-    dot = 'var(--color-status-warning)';
+  if (norm.includes('progress') || norm === 'started') {
+    bg = 'var(--color-info-subtle)';
+    text = 'var(--color-info)';
+    border = 'var(--color-info)';
+    dot = 'var(--color-info)';
+    pulse = true;
+  } else if (norm.includes('awaiting') || norm.includes('ready') || norm.includes('medium') || norm.includes('pending') || norm.includes('warning')) {
+    bg = 'var(--color-warning-subtle)';
+    text = 'var(--color-warning)';
+    border = 'var(--color-warning)';
+    dot = 'var(--color-warning)';
+  } else if (norm.includes('approved') || norm === 'met' || norm.includes('high') || norm.includes('success')) {
+    bg = 'var(--color-success-subtle)';
+    text = 'var(--color-success)';
+    border = 'var(--color-success)';
+    dot = 'var(--color-success)';
+  } else if (norm.includes('reject') || norm.includes('not_met') || norm.includes('flag') || norm.includes('danger') || norm === 'low') {
+    bg = 'var(--color-danger-subtle)';
+    text = 'var(--color-danger)';
+    border = 'var(--color-danger)';
+    dot = 'var(--color-danger)';
   }
 
   const displayText = label || status.replace(/_/g, ' ');
@@ -46,25 +61,28 @@ export const StatusPill: React.FC<StatusPillProps> = ({ status, label, size = 's
       style={{
         display: 'inline-flex',
         alignItems: 'center',
-        gap: '5px',
-        padding: size === 'sm' ? '2px 8px' : '4px 10px',
-        fontSize: size === 'sm' ? 'var(--font-size-xs, 0.75rem)' : 'var(--font-size-sm, 0.875rem)',
-        fontWeight: 600,
+        gap: '6px',
+        padding: size === 'sm' ? '4px 10px' : '6px 12px',
+        fontSize: size === 'sm' ? '0.75rem' : '0.8125rem',
+        fontWeight: 700,
         borderRadius: 'var(--radius-full, 9999px)',
         backgroundColor: bg,
         color: text,
-        border: `1px solid ${border}`,
+        border: `1px solid color-mix(in srgb, ${border} 35%, transparent)`,
         textTransform: 'capitalize',
-        lineHeight: 1.2,
+        lineHeight: 1.1,
+        whiteSpace: 'nowrap',
       }}
     >
       <span
+        className={pulse ? 'animate-pulse' : undefined}
         style={{
-          width: 6,
-          height: 6,
+          width: 7,
+          height: 7,
           borderRadius: '50%',
           backgroundColor: dot,
           display: 'inline-block',
+          flexShrink: 0,
         }}
         aria-hidden="true"
       />
@@ -72,4 +90,3 @@ export const StatusPill: React.FC<StatusPillProps> = ({ status, label, size = 's
     </span>
   );
 };
-

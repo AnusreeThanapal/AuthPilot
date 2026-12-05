@@ -1,39 +1,58 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Command } from 'cmdk';
 import { motion, AnimatePresence } from 'motion/react';
-import { Search, FolderKanban, ShieldCheck, Sun, Moon, EyeOff, FileText, CheckCircle2 } from 'lucide-react';
+import {
+  Search,
+  FolderKanban,
+  ShieldCheck,
+  Sun,
+  Moon,
+  EyeOff,
+  LayoutDashboard,
+  PlusCircle,
+  BookOpen,
+  BarChart3,
+  FileCheck2,
+  Users,
+  Settings,
+} from 'lucide-react';
 import { springPresets } from '../../design/motion.ts';
 
 export interface CommandPaletteProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  onSelectCase?: (id: string) => void;
   onTogglePhi?: () => void;
   onToggleTheme?: () => void;
-  onToggleDensity?: () => void;
-  onRunActiveCase?: () => void;
   phiBlurEnabled?: boolean;
   currentTheme?: string;
-  currentDensity?: string;
 }
 
 export const CommandPalette: React.FC<CommandPaletteProps> = ({
   open,
   onOpenChange,
-  onSelectCase,
   onTogglePhi,
   onToggleTheme,
-  onToggleDensity,
-  onRunActiveCase,
   phiBlurEnabled = false,
   currentTheme = 'light',
-  currentDensity = 'comfortable',
 }) => {
+  const navigate = useNavigate();
+
   React.useEffect(() => {
     const down = (e: KeyboardEvent) => {
-      if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || e.key === '/') {
+      const target = e.target as HTMLElement | null;
+      const isInput =
+        target?.tagName === 'INPUT' ||
+        target?.tagName === 'TEXTAREA' ||
+        target?.tagName === 'SELECT' ||
+        target?.isContentEditable;
+
+      if (e.key === 'k' && (e.metaKey || e.ctrlKey)) {
         e.preventDefault();
         onOpenChange(!open);
+      } else if (e.key === '/' && !isInput && !open) {
+        e.preventDefault();
+        onOpenChange(true);
       } else if (e.key === 'Escape' && open) {
         e.preventDefault();
         onOpenChange(false);
@@ -44,6 +63,11 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     return () => document.removeEventListener('keydown', down);
   }, [open, onOpenChange]);
 
+  const go = (path: string) => {
+    navigate(path);
+    onOpenChange(false);
+  };
+
   if (!open) return null;
 
   return (
@@ -53,237 +77,124 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
         style={{
           position: 'fixed',
           inset: 0,
-          backgroundColor: 'rgba(15, 23, 42, 0.45)',
+          backgroundColor: 'var(--color-surface-overlay)',
           backdropFilter: 'blur(4px)',
           zIndex: 100,
           display: 'flex',
           alignItems: 'flex-start',
           justifyContent: 'center',
-          paddingTop: '15vh',
+          paddingTop: '14vh',
+          paddingLeft: '16px',
+          paddingRight: '16px',
         }}
         onClick={() => onOpenChange(false)}
       >
         <motion.div
-          initial={{ opacity: 0, scale: 0.95, y: -10 }}
+          initial={{ opacity: 0, scale: 0.96, y: -8 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
-          exit={{ opacity: 0, scale: 0.95, y: -10 }}
+          exit={{ opacity: 0, scale: 0.96, y: -8 }}
           transition={springPresets.press}
           onClick={(e) => e.stopPropagation()}
           style={{
             width: '100%',
-            maxWidth: '560px',
-            backgroundColor: 'var(--color-surface-card)',
-            border: '1px solid var(--color-border-subtle)',
-            borderRadius: 'var(--radius-lg, 10px)',
+            maxWidth: '580px',
+            backgroundColor: 'var(--color-surface)',
+            border: '1px solid var(--color-border)',
+            borderRadius: 'var(--radius-xl, 16px)',
             boxShadow: 'var(--shadow-xl)',
             overflow: 'hidden',
           }}
         >
-          <Command
-            label="Global Command Menu"
-            style={{
-              display: 'flex',
-              flexDirection: 'column',
-              width: '100%',
-            }}
-          >
-            <div
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                padding: '12px 16px',
-                borderBottom: '1px solid var(--color-border-subtle)',
-                gap: '8px',
-              }}
-            >
-              <Search size={18} style={{ color: 'var(--color-text-muted)' }} />
+          <Command label="Global Command Menu" className="flex flex-col w-full">
+            <div className="flex items-center px-5 py-4 border-b border-[var(--color-border)] gap-3">
+              <Search size={18} className="text-[var(--color-ink-muted)] shrink-0" />
               <Command.Input
-                placeholder="Type a command or jump to case (e.g. Knee, Cataract)..."
+                placeholder="Jump to page, open a case, or trigger an action..."
                 autoFocus
-                style={{
-                  width: '100%',
-                  background: 'transparent',
-                  border: 'none',
-                  outline: 'none',
-                  fontSize: 'var(--font-size-sm, 0.875rem)',
-                  color: 'var(--color-text-primary)',
-                  fontFamily: 'inherit',
-                }}
+                className="w-full bg-transparent border-none outline-none text-sm text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)]"
               />
-              <span
-                style={{
-                  fontSize: '11px',
-                  color: 'var(--color-text-muted)',
-                  border: '1px solid var(--color-border-subtle)',
-                  borderRadius: '4px',
-                  padding: '1px 5px',
-                  fontFamily: 'var(--font-mono)',
-                }}
-              >
+              <kbd className="text-[11px] font-mono text-[var(--color-ink-muted)] border border-[var(--color-border)] rounded px-1.5 py-0.5 bg-[var(--color-surface-subtle)]">
                 ESC
-              </span>
+              </kbd>
             </div>
 
-            <Command.List
-              style={{
-                maxHeight: '320px',
-                overflowY: 'auto',
-                padding: '8px',
-              }}
-            >
-              <Command.Empty
-                style={{
-                  padding: '24px 16px',
-                  textAlign: 'center',
-                  fontSize: 'var(--font-size-xs, 0.75rem)',
-                  color: 'var(--color-text-muted)',
-                }}
-              >
-                No matching results found.
+            <Command.List className="max-h-80 overflow-y-auto p-3 space-y-2">
+              <Command.Empty className="py-8 text-center text-xs text-[var(--color-ink-muted)]">
+                No matching pages or actions found.
               </Command.Empty>
 
-              <Command.Group heading="Fast Case Jumps" style={{ fontSize: '11px', color: 'var(--color-text-muted)', padding: '6px 8px' }}>
-                <Command.Item
-                  onSelect={() => {
-                    onSelectCase?.('demo-knee-001');
-                    onOpenChange(false);
-                  }}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '10px',
-                    padding: '8px 10px',
-                    borderRadius: '6px',
-                    cursor: 'pointer',
-                    fontSize: '13px',
-                    color: 'var(--color-text-primary)',
-                  }}
-                >
-                  <FolderKanban size={15} style={{ color: 'var(--color-accent-text)' }} />
-                  <span>Knee Replacement (PM-JAY)</span>
-                </Command.Item>
+              <Command.Group heading="Pages & Operations" className="text-[11px] font-bold uppercase tracking-wider text-[var(--color-ink-muted)] px-2 py-1">
+                {[
+                  { label: 'Dashboard Overview', path: '/app/dashboard', icon: LayoutDashboard },
+                  { label: 'Cases Queue (40+ Pre-Auth Cases)', path: '/app/cases', icon: FolderKanban },
+                  { label: 'Create New Pre-Auth Case', path: '/app/cases/new', icon: PlusCircle },
+                  { label: 'Policies & PM-JAY Packages Explorer', path: '/app/policies', icon: BookOpen },
+                  { label: 'Turnaround Analytics', path: '/app/analytics', icon: BarChart3 },
+                  { label: 'Audit Trail Explorer', path: '/app/audit', icon: FileCheck2 },
+                  { label: 'User & Role Management', path: '/app/admin/users', icon: Users },
+                  { label: 'System Health & Models', path: '/app/admin/system', icon: ShieldCheck },
+                  { label: 'Workspace Settings', path: '/app/settings', icon: Settings },
+                ].map((item) => {
+                  const Icon = item.icon;
+                  return (
+                    <Command.Item
+                      key={item.path}
+                      onSelect={() => go(item.path)}
+                      className="flex items-center gap-3 px-3 py-2.5 rounded-xl cursor-pointer text-xs font-semibold text-[var(--color-ink)] aria-selected:bg-[var(--color-accent-subtle)] aria-selected:text-[var(--color-accent)]"
+                    >
+                      <Icon size={15} className="text-[var(--color-accent)]" />
+                      <span>{item.label}</span>
+                    </Command.Item>
+                  );
+                })}
+              </Command.Group>
 
+              <Command.Group heading="Quick Case Jumps" className="text-[11px] font-bold uppercase tracking-wider text-[var(--color-ink-muted)] px-2 py-1">
                 <Command.Item
-                  onSelect={() => {
-                    onSelectCase?.('demo-cataract-002');
-                    onOpenChange(false);
-                  }}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '10px',
-                    padding: '8px 10px',
-                    borderRadius: '6px',
-                    cursor: 'pointer',
-                    fontSize: '13px',
-                    color: 'var(--color-text-primary)',
-                  }}
+                  onSelect={() => go('/app/cases/CASE_IND_001')}
+                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl cursor-pointer text-xs font-semibold text-[var(--color-ink)] aria-selected:bg-[var(--color-accent-subtle)] aria-selected:text-[var(--color-accent)]"
                 >
-                  <FolderKanban size={15} style={{ color: 'var(--color-accent-text)' }} />
-                  <span>Cataract Surgery (Star Health)</span>
+                  <FolderKanban size={15} className="text-[var(--color-accent)]" />
+                  <span>CASE_IND_001 — Total Knee Replacement (PM-JAY)</span>
+                </Command.Item>
+                <Command.Item
+                  onSelect={() => go('/app/cases/CASE_IND_002')}
+                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl cursor-pointer text-xs font-semibold text-[var(--color-ink)] aria-selected:bg-[var(--color-accent-subtle)] aria-selected:text-[var(--color-accent)]"
+                >
+                  <FolderKanban size={15} className="text-[var(--color-accent)]" />
+                  <span>CASE_IND_002 — Cataract Phaco (Star Health)</span>
                 </Command.Item>
               </Command.Group>
 
-              <Command.Group heading="Actions" style={{ fontSize: '11px', color: 'var(--color-text-muted)', padding: '6px 8px' }}>
-                <Command.Item
-                  onSelect={() => {
-                    onRunActiveCase?.();
-                    onOpenChange(false);
-                  }}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '10px',
-                    padding: '8px 10px',
-                    borderRadius: '6px',
-                    cursor: 'pointer',
-                    fontSize: '13px',
-                    color: 'var(--color-text-primary)',
-                  }}
-                >
-                  <CheckCircle2 size={15} style={{ color: 'var(--color-status-success)' }} />
-                  <span>Run Pipeline for Selected Case</span>
-                </Command.Item>
-
+              <Command.Group heading="Preferences" className="text-[11px] font-bold uppercase tracking-wider text-[var(--color-ink-muted)] px-2 py-1">
                 <Command.Item
                   onSelect={() => {
                     onTogglePhi?.();
                     onOpenChange(false);
                   }}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '10px',
-                    padding: '8px 10px',
-                    borderRadius: '6px',
-                    cursor: 'pointer',
-                    fontSize: '13px',
-                    color: 'var(--color-text-primary)',
-                  }}
+                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl cursor-pointer text-xs font-semibold text-[var(--color-ink)] aria-selected:bg-[var(--color-accent-subtle)]"
                 >
-                  <EyeOff size={15} style={{ color: 'var(--color-status-warning)' }} />
-                  <span>Toggle PHI Privacy Mask ({phiBlurEnabled ? 'Disable' : 'Enable'})</span>
+                  <EyeOff size={15} className="text-[var(--color-warning)]" />
+                  <span>{phiBlurEnabled ? 'Disable PHI Privacy Mask' : 'Enable PHI Privacy Mask'}</span>
                 </Command.Item>
-              </Command.Group>
-
-              <Command.Group heading="Preferences" style={{ fontSize: '11px', color: 'var(--color-text-muted)', padding: '6px 8px' }}>
                 <Command.Item
                   onSelect={() => {
                     onToggleTheme?.();
                     onOpenChange(false);
                   }}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '10px',
-                    padding: '8px 10px',
-                    borderRadius: '6px',
-                    cursor: 'pointer',
-                    fontSize: '13px',
-                    color: 'var(--color-text-primary)',
-                  }}
+                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl cursor-pointer text-xs font-semibold text-[var(--color-ink)] aria-selected:bg-[var(--color-accent-subtle)]"
                 >
                   {currentTheme === 'light' ? <Moon size={15} /> : <Sun size={15} />}
-                  <span>Switch Theme (Current: {currentTheme})</span>
-                </Command.Item>
-
-                <Command.Item
-                  onSelect={() => {
-                    onToggleDensity?.();
-                    onOpenChange(false);
-                  }}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '10px',
-                    padding: '8px 10px',
-                    borderRadius: '6px',
-                    cursor: 'pointer',
-                    fontSize: '13px',
-                    color: 'var(--color-text-primary)',
-                  }}
-                >
-                  <FileText size={15} />
-                  <span>Toggle Density (Current: {currentDensity})</span>
+                  <span>Switch Color Theme (Current: {currentTheme})</span>
                 </Command.Item>
               </Command.Group>
             </Command.List>
 
-            <div
-              style={{
-                padding: '8px 16px',
-                borderTop: '1px solid var(--color-border-subtle)',
-                backgroundColor: 'var(--color-surface-raised)',
-                display: 'flex',
-                justifyContent: 'space-between',
-                fontSize: '11px',
-                color: 'var(--color-text-muted)',
-              }}
-            >
-              <span>Navigation: ↑ ↓ Enter</span>
-              <span style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
-                <ShieldCheck size={12} style={{ color: 'var(--color-accent-text)' }} />
-                <span>IRDAI / NHA AB PM-JAY Compliant</span>
+            <div className="px-5 py-3 border-t border-[var(--color-border)] bg-[var(--color-surface-subtle)] flex justify-between text-[11px] text-[var(--color-ink-muted)]">
+              <span>Navigate: ↑ ↓ Enter</span>
+              <span className="flex items-center gap-1.5 font-semibold text-[var(--color-accent)]">
+                <ShieldCheck size={13} />
+                <span>IRDAI / NHA AB PM-JAY</span>
               </span>
             </div>
           </Command>
@@ -292,4 +203,3 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     </AnimatePresence>
   );
 };
-

@@ -29,50 +29,50 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
   ) => {
     const sizeStyles = {
       sm: {
-        padding: '0.25rem 0.5rem',
-        fontSize: 'var(--font-size-xs, 0.75rem)',
-        height: '28px',
-        gap: '4px',
-      },
-      md: {
-        padding: '0.5rem 0.875rem',
-        fontSize: 'var(--font-size-sm, 0.875rem)',
-        height: '36px',
+        padding: '0.45rem 0.875rem',
+        fontSize: '0.8125rem',
+        minHeight: '34px',
         gap: '6px',
       },
-      lg: {
-        padding: '0.625rem 1.25rem',
-        fontSize: 'var(--font-size-base, 1rem)',
-        height: '42px',
+      md: {
+        padding: '0.625rem 1.125rem',
+        fontSize: '0.875rem',
+        minHeight: '42px',
         gap: '8px',
+      },
+      lg: {
+        padding: '0.75rem 1.5rem',
+        fontSize: '0.9375rem',
+        minHeight: '48px',
+        gap: '10px',
       },
     }[size];
 
     const variantStyles: Record<string, React.CSSProperties> = {
       primary: {
-        backgroundColor: 'var(--color-accent-base)',
-        color: '#ffffff',
-        border: '1px solid transparent',
+        backgroundColor: 'var(--color-accent)',
+        color: 'var(--color-accent-contrast)',
+        border: '1px solid var(--color-accent)',
       },
       secondary: {
-        backgroundColor: 'var(--color-surface-raised)',
-        color: 'var(--color-text-primary)',
-        border: '1px solid var(--color-border-subtle)',
+        backgroundColor: 'var(--color-surface-subtle)',
+        color: 'var(--color-ink)',
+        border: '1px solid var(--color-border)',
       },
       outline: {
-        backgroundColor: 'transparent',
-        color: 'var(--color-text-primary)',
+        backgroundColor: 'var(--color-surface)',
+        color: 'var(--color-ink)',
         border: '1px solid var(--color-border-strong)',
       },
       ghost: {
         backgroundColor: 'transparent',
-        color: 'var(--color-text-primary)',
+        color: 'var(--color-ink-secondary)',
         border: '1px solid transparent',
       },
       danger: {
-        backgroundColor: 'var(--color-status-danger)',
+        backgroundColor: 'var(--color-danger)',
         color: '#ffffff',
-        border: '1px solid transparent',
+        border: '1px solid var(--color-danger)',
       },
     };
 
@@ -80,7 +80,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       <motion.button
         ref={ref}
         disabled={disabled || isLoading}
-        whileTap={{ scale: disabled || isLoading ? 1 : 0.97 }}
+        whileTap={{ scale: disabled || isLoading ? 1 : 0.98 }}
         whileHover={{ scale: disabled || isLoading ? 1 : 1.01 }}
         transition={springPresets.press}
         style={{
@@ -88,13 +88,14 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
           alignItems: 'center',
           justifyContent: 'center',
           fontFamily: 'inherit',
-          fontWeight: 500,
-          borderRadius: 'var(--radius-md, 6px)',
+          fontWeight: 600,
+          borderRadius: 'var(--radius-md, 10px)',
           cursor: disabled || isLoading ? 'not-allowed' : 'pointer',
-          opacity: disabled ? 0.6 : 1,
-          boxShadow: variant === 'primary' ? 'var(--shadow-sm)' : 'none',
+          opacity: disabled ? 0.55 : 1,
+          boxShadow: variant === 'primary' || variant === 'danger' ? 'var(--shadow-sm)' : 'none',
           outline: 'none',
           userSelect: 'none',
+          whiteSpace: 'nowrap',
           ...sizeStyles,
           ...variantStyles[variant],
           ...style,
@@ -116,13 +117,12 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
             }}
           />
         )}
-        {!isLoading && leftIcon && <span>{leftIcon}</span>}
+        {!isLoading && leftIcon && <span style={{ display: 'inline-flex', alignItems: 'center' }}>{leftIcon}</span>}
         <span>{children}</span>
-        {!isLoading && rightIcon && <span>{rightIcon}</span>}
+        {!isLoading && rightIcon && <span style={{ display: 'inline-flex', alignItems: 'center' }}>{rightIcon}</span>}
       </motion.button>
     );
   }
 );
 
 Button.displayName = 'Button';
-
