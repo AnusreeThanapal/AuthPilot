@@ -152,6 +152,10 @@ AuthPilot/
 
 ### 1. Backend Setup
 ```powershell
+# Clone repository
+git clone https://github.com/AnusreeThanapal/AuthPilot.git
+cd AuthPilot
+
 # Create and activate virtual environment (Windows PowerShell)
 python -m venv venv
 .\venv\Scripts\Activate.ps1
